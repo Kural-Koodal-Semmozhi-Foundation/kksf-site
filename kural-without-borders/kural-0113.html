@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 113 — Impartiality | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 113</h1>
+<p class="adhikaram"><a href="adhikaram-012.html">Impartiality</a> &middot; Naduvu Nilaimai &middot; <span class="tamil">நடுவு நிலைமை</span></p>
+
+<div class="tamil-text">நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை
+அன்றே யொழிய விடல்.</div>
+<div class="translit">Nandre tharinum naduvikandhaam aakkaththai
+Andre yozhiya vidal.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Even if it seems to bring only good, give up any gain that comes from being unfair, that very same day.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Suppose you find out you won a prize only because the judge was your uncle and cheated for you. Even though the prize is nice, the right thing is to give it back right away.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet anticipates the objection that injustice might sometimes pay: நன்றே தரினும் (“even if it yields only good”). Valluvar’s answer is categorical. Gain acquired by நடு இகந்து (“transgressing the middle/the just mean”) must be relinquished அன்றே (“that very day”), with no waiting to see whether it turns out well. The emphasis on immediacy suggests a psychological insight: ill-gotten advantage becomes harder to renounce the longer one holds it. The ethic parallels Socrates’ insistence in the Apology that wealth pursued at the cost of the soul is shameful, the Qur’anic ban on consuming others’ property unjustly, and Hesiod’s warning that seized wealth stays only “for a little time.” Philosophically it is a deontological stance: the injustice of the means cannot be redeemed by the goodness of the outcome.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;Bound by a network of hundreds of thousands of desires and absorbed in lust and anger, they secure money by illegal means for sense gratification.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad Gita 16.12</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">In describing the “demoniac” nature, Krishna names gathering wealth by unjust means (anyāyena, literally “by non-justice”) as a defining mark.</div>
+  <div class="tieback">The Gita condemns exactly what the Kural tells us to drop: wealth gathered by departing from justice.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;For what shall it profit a man, if he shall gain the whole world, and lose his own soul?&rdquo;</div>
+  <div class="cite">&mdash; Mark 8:36 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Jesus asks what any gain is worth if it costs a person their soul.</div>
+  <div class="tieback">Both say that no gain, however great or “good,” is worth the moral loss involved in getting it wrongly.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And do not consume one another’s wealth unjustly or send it [in bribery] to the rulers in order that [they might aid] you [to] consume a portion of the wealth of the people in sin, while you know [it is unlawful].&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 2:188 (Saheeh International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Qur’an forbids taking others’ wealth unjustly, including bribing judges to rule in one’s favour.</div>
+  <div class="tieback">Gain won by corrupting fair judgment is exactly the “gain beyond the middle” the Kural says to reject.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Better is a little with righteousness than great revenues without right.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 16:8 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The proverb says a small income gained justly is worth more than a large one gained unjustly.</div>
+  <div class="tieback">Same trade-off as the Kural: prefer less with justice over more without it.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;He is indeed virtuous, wise, and righteous who neither for his own sake nor for the sake of another (does any wrong), who does not crave for sons, wealth, or kingdom, and does not desire success by unjust means.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 84 (trans. Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Dhammapada defines the righteous person as one who does not seek success by unjust means, whether for himself or for others.</div>
+  <div class="tieback">Both refuse success that comes through injustice, however attractive it looks.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;The consequences of violence, falsehood, stealing, unchastity and attachment are calamity and reproach in this world and in the next birth.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://jainworld.com/scripture/tattvarth-sutra/chapter-7/" target="_blank" rel="noopener">Tattvārtha Sūtra 7.9 (English rendering on jainworld.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Umāsvāti teaches that whatever is gained by breaching the vows, including taking what is not rightly one&#x27;s own, brings disaster and disgrace both now and hereafter.</div>
+  <div class="tieback">Valluvar says gain won by abandoning fairness must be given up that very day even if it seems to bring only good, and the Tattvārtha Sūtra explains why: such gain carries calamity in this life and the next.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;To take what rightfully belongs to another, is like a Muslim eating pork, or a Hindu eating beef.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 141, Raag Maajh, Maajh ki Vaar, Salok Mahala 1, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Nanak makes taking another&#x27;s due, haq paraia, as abhorrent as the strongest taboo of each community.</div>
+  <div class="tieback">The Kural tells us to give up at once any gain won by abandoning fairness, however good it looks; Guru Nanak treats such gain as utterly forbidden food.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote">&ldquo;Wealth should not be seized: god-given wealth is much better; for if a man take great wealth violently and perforce, or if he steal it through his tongue, as often happens when gain deceives men’s sense and dishonour tramples down honour, the gods soon blot him out and make that man’s house low, and wealth attends him only for a little time.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days 320–326 (trans. Evelyn-White)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Hesiod warns that wrongly seized wealth, “when gain deceives men’s sense,” is soon destroyed by the gods.</div>
+  <div class="tieback">The phrase “gain deceives men’s sense” matches the Kural’s “even if it seems to give good”: the benefit is an illusion that will not last.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;are you not ashamed of heaping up the greatest amount of money and honour and reputation, and caring so little about wisdom and truth and the greatest improvement of the soul, which you never regard or heed at all?&rdquo;</div>
+  <div class="cite">&mdash; Plato, Apology 29d–e (trans. Jowett) <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">At his trial Socrates says his mission is to shame Athenians who pile up money and reputation while neglecting their souls.</div>
+  <div class="tieback">Both put the integrity of the self above material gain.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Eugenio Monti lends his bolt to his rivals</div>
+  <div class="rle-meta">1964 &middot; Igls, near Innsbruck, Austria (Winter Olympic Games)</div>
+  <div class="quote is-paraphrase">During the two-man bobsleigh competition at the 1964 Innsbruck Winter Olympics, a bolt on the sled of British rivals Tony Nash and Robin Dixon broke, threatening to put them out of the event. Italy&#x27;s Eugenio Monti, one of the world&#x27;s leading drivers, gave them a replacement bolt from his own equipment, and Nash and Dixon went on to win the Olympic title. Monti also had his team help repair the sled of the Canadian four-man crew, who won that event, and the International Olympic Committee later honoured him with its first Pierre de Coubertin fair-play award.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Monti could have gained a medal simply by staying silent, but he refused to profit from a rival&#x27;s misfortune.</div>
+  <div class="tieback">The kural says any gain that comes from abandoning fairness should be given up at once; Monti gave up a likely advantage on the spot rather than win by his rivals&#x27; accident.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-12/" target="_blank" rel="noopener">Thirukkural Chapter 12: நடுவு நிலைமை / Impartiality (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar commentaries, Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-012.html" target="_blank" rel="noopener">நடுவு நிலைமை - அதிகாரம் 12 - திருக்குறள்</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html" target="_blank" rel="noopener">Tirukkural of Tiruvalluvar (Tamil script, Unicode e-text)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-4"><a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad-gita As It Is (A.C. Bhaktivedanta Swami Prabhupada)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://jainworld.com/scripture/tattvarth-sutra/chapter-7/" target="_blank" rel="noopener">Tattvārtha Sūtra of Umāsvāti, chapters 6-7 (Sanskrit with English rendering)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days, translated by Hugh G. Evelyn-White (Loeb Classical Library, 1914)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Apology (Plato (recording Socrates)) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.teamgb.com/article/remembering-tony-nash/54NK77HFktlRTSa137b1lJ" target="_blank" rel="noopener">Remembering Tony Nash (Team GB)</a> <span class="tier">[web source]</span></li>
+<li id="cite-13"><a href="https://www.ibsf.org/en/news/detail/honoring-a-legend-eugenio-montis-gear-showcased-at-popular-cortina-restaurant" target="_blank" rel="noopener">Honoring a Legend: Eugenio Monti&#x27;s Gear Showcased at Popular Cortina Restaurant (Brian Pinelli)</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0112.html">&larr; Kural 112</a>
+  <a href="kural-0114.html">Kural 114 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-012.html">Impartiality</a>
+  <a class="skip-btn" href="kural-0121.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

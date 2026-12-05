@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 1167 — Complaint | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 1167</h1>
+<p class="adhikaram"><a href="adhikaram-117.html">Complaint</a> &middot; Padar Melindhirankal &middot; <span class="tamil">படர் மெலிந்திரங்கல்</span></p>
+
+<div class="tamil-text">காமக் கடும்புனல் நீந்திக் கரைகாணேன்
+யாமத்தும் யானே உளேன்.</div>
+<div class="translit">Kaamak kadumpunal neendhik karaikaanaen
+yaamaththum yaanae ulaen.</div>
+
+<h2 class="section">Meaning</h2>
+<p>I swim the wild flood of love but see no shore. Even in the middle of the night, I am the only one awake.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine swimming and swimming in a huge lake at night, looking for the edge, and never finding it, while everyone else is fast asleep in bed. That is how the wife feels: her missing-him feeling seems to have no end, and at midnight she is the only one still awake.</p>
+
+<h2 class="section">University</h2>
+<p>Kaṭum puṉal (கடும்புனல்) is a ‘fierce flood’ or torrent, extending the sea of 1164 and 1166 into a current she must swim; karai kāṇēṉ (கரைகாணேன்) is ‘I see no shore’. Yāmam (யாமம்) is the midnight watch, and yāṉē uḷēṉ (யானே உளேன்), ‘I alone am’, is read by all four modern glossators as ‘I alone remain awake’, while Pope’s commentary-based prose adds ‘still I live’, catching the other shade of uḷēṉ (‘I exist, I survive’). The couplet introduces the night theme that the next two couplets develop. Pope’s verse: ‘I swim the cruel tide of love, and can no shore descry, / In watches of the night, too, ’mid the waters, only I!’ The text is identical on both base sources.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">When Nala abandons Damayanti while she sleeps in the forest, she wakes alone in the night, searches for him in vain, and wanders through the wilderness crying out his name.</div>
+  <div class="cite">&mdash; Mahabharata, Vana Parva, Nalopakhyana (paraphrase) <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Damayanti’s night of waking to find herself alone is one of the great scenes of separation in the Mahabharata.</div>
+  <div class="tieback">Like the Kural’s heroine, Damayanti is the one left awake and alone in the night, with no end to her searching in sight.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Deep calleth unto deep at the noise of thy waterspouts: all thy waves and thy billows are gone over me.&rdquo;</div>
+  <div class="cite">&mdash; Psalms 42:7 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">The psalmist, longing for God, feels himself overwhelmed by wave after wave.</div>
+  <div class="tieback">The Kural’s heroine also feels herself under a flood of longing that has no end.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Or [they are] like darknesses within an unfathomable sea which is covered by waves, upon which are waves, over which are clouds - darknesses, some of them upon others. When one puts out his hand [therein], he can hardly see it.&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 24:40 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur’an describes a person without light as lost in a deep, dark sea, wave on wave, with nothing visible.</div>
+  <div class="tieback">The heroine’s midnight flood with no shore in sight is the same picture of being lost in dark waters.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;By night on my bed I sought him whom my soul loveth; I sought him, but I found him not.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/" target="_blank" rel="noopener">Song of Songs 3:1 (JPS 1917, via Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The beloved in the Song lies awake at night searching for her absent lover without finding him.</div>
+  <div class="tieback">This is the Kural’s heroine at midnight: awake, searching, and unable to reach the end of her longing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;The misguided man in whom the thirty-six currents of craving strongly rush toward pleasurable objects, is swept away by the flood of his passionate thoughts.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 339 (tr. Acharya Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Dhammapada pictures craving as a set of currents that carry the mind away like a flood.</div>
+  <div class="tieback">The heroine’s ‘fierce flood of love’ is this same current, and she, too, finds no shore.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;The flood is old age and death, which carry away living beings; Law is the island, the firm ground, the refuge, the most excellent shelter.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 23.68 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Asked whether there is any firm ground for beings swept off by the great flood, Gautama names the Law as the island.</div>
+  <div class="tieback">The heroine swims a flood and sees no shore; the Jain text names a shore, but for the flood of birth and death rather than love.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;I cannot endure the night, and sleep does not come, without the Sight of the Beloved Guru&#x27;s Court.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 97, Raag Maajh, Guru Arjan (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Arjan writes of nights that will not end and sleep that will not come while he is parted from his Beloved Guru; Sikh tradition holds that these verses were sent as letters to his father, Guru Ram Das, while he was kept away in Lahore.</div>
+  <div class="tieback">The Kural&#x27;s heroine swims a flood of love that has no shore and lies alone awake through the midnight watch; Guru Arjan likewise describes the sleepless night of one parted from the beloved.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Leander swims the Hellespont each night to reach Hero, guided by her lamp, until one stormy night the lamp is blown out and he drowns before reaching the shore.</div>
+  <div class="cite">&mdash; Ovid, Heroides 18-19 (Leander and Hero) (paraphrase) <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">The story of Hero and Leander makes love literally a night swim through a dangerous sea.</div>
+  <div class="tieback">The Kural’s heroine swims love’s flood at midnight and sees no shore, just as Leander fails to reach his.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">In The Anatomy of Melancholy, Robert Burton lists among the symptoms of love-melancholy that lovers cannot sleep, but lie awake through the night sighing and thinking of the absent beloved.</div>
+  <div class="cite">&mdash; Robert Burton, The Anatomy of Melancholy, Part 3, Section 2 (Love-Melancholy) (paraphrase) <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Burton’s encyclopaedic study treats sleeplessness as a classic sign of love-sickness.</div>
+  <div class="tieback">The Kural’s heroine, alone and awake at midnight, shows exactly this symptom.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Pliny the Younger&#x27;s letter to his absent wife Calpurnia</div>
+  <div class="rle-meta">early 2nd century CE &middot; Rome, Italy</div>
+  <div class="quote is-paraphrase">The Roman senator and author Pliny the Younger wrote a short letter to his wife Calpurnia while she was away from Rome. He told her that he missed her intensely, that he stayed awake through much of the night thinking of her, and that at the hours when he used to visit her his feet carried him to her room, only for him to turn away from the empty doorway. He added that his only relief was his work in the law courts.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Pliny&#x27;s letter is one of the earliest surviving descriptions, in a husband&#x27;s own words, of sleepless longing for an absent spouse.</div>
+  <div class="tieback">The kural&#x27;s heroine swims a flood of love with no shore in sight and is the only one awake in the middle of the night, which is the state Pliny described in his letter.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-117/" target="_blank" rel="noopener">Thirukkural Chapter 117: படர்மெலிந்திரங்கல் / Complainings (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-117.html" target="_blank" rel="noopener">படர்மெலிந்திரங்கல் - அதிகாரம் 117 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3">Mahabharata, Vana Parva: the story of Nala and Damayanti (Nalopakhyana) <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10">Ovid, Heroides <span class="tier">[primary source]</span></li>
+<li id="cite-11">Robert Burton, The Anatomy of Melancholy (1621) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://camws.org/filebrowser/download/1078" target="_blank" rel="noopener">Pliny&#x27;s Elegiac Experimentation (handout, with Radice translation of Letter 7.5) (Mariah Elaine Smith)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.thelatinlibrary.com/pliny.ep7.html" target="_blank" rel="noopener">C. Plinius Caecilius Secundus, Epistularum Liber Septimus (Pliny the Younger)</a> <span class="tier">[primary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-1166.html">&larr; Kural 1166</a>
+  <a href="kural-1168.html">Kural 1168 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-117.html">Complaint</a>
+  <a class="skip-btn" href="kural-1171.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

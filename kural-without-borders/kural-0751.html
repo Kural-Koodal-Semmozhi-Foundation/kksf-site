@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 751 — Wealth Accumulation | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 751</h1>
+<p class="adhikaram"><a href="adhikaram-076.html">Wealth Accumulation</a> &middot; Porul Seyalvakai &middot; <span class="tamil">பொருள் செயல்வகை</span></p>
+
+<div class="tamil-text">பொருளல் லவரைப் பொருளாகச் செய்யும்
+பொருளல்லது இல்லை பொருள்.</div>
+<div class="translit">Porulal lavaraip porulaakach cheyyum
+porulalladhu illai porul.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Nothing but money can make people who count for nothing into people who count for something. There is nothing else like it.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine a boy nobody picks for the team. One day he brings a brand-new football, and suddenly everyone wants to play with him. He is the same boy, but now people notice him. Valluvar says money works like that ball: it makes people who were ignored get noticed.</p>
+
+<h2 class="section">University</h2>
+<p>The chapter opens the Kural’s treatment of koozh (கூழ், treasury or wealth), one of the six limbs of the state named in kural 381, and it begins with a deliberately startling claim. The couplet plays on three senses of porul: ‘thing of account’, ‘worth’, and ‘wealth’, so that porulallavar are ‘those who are no-thing’, and the second line says there is no porul (thing) except porul (wealth). Parimelazhagar treats the verse as a plain statement of how the world behaves rather than a moral endorsement, and Mu. Varadarasanar and Kalaignar likewise read it as a description of social esteem, not of true merit. The ytamizh text divides பொருளல்லது இல்லை, while the sandhi-joined text at thirukkural-thamizh reads பொருளல்ல தில்லை; the words are the same.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;He that has wealth has friends. He that has wealth has kinsmen. He that has wealth is regarded as a true man in the world. He that has wealth is regarded as a learned man.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/hin/m12/m12a008.htm" target="_blank" rel="noopener">Mahabharata, Shanti Parva, Section VIII (trans. K. M. Ganguli)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Arjuna urges the grieving Yudhishthira not to renounce the kingdom, arguing that wealth is what makes a person count in the eyes of the world.</div>
+  <div class="tieback">Arjuna and Valluvar make the same observation: wealth makes a person be seen as someone of worth.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;The poor is hated even of his own neighbour: but the rich hath many friends.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 14:20 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">The proverb observes that the poor are shunned even by those nearest them, while the rich attract a crowd of friends.</div>
+  <div class="tieback">Like the Kural, it describes how wealth turns an ignored person into a sought-after one.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And He found you poor and made [you] self-sufficient.&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 93:8 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">God reminds the Prophet that he once lacked means and that God raised him to sufficiency, as one of several favours listed in the sura.</div>
+  <div class="tieback">The verse shares the Kural’s picture of someone raised from nothing by provision, but it credits God rather than wealth itself.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;They make a banquet for revelry; wine makes life merry, and money answers every need.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">Ecclesiastes 10:19 (JPS Tanakh, Revised JPS 2023, via Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Kohelet notes, with his usual dry realism, that money is what meets every demand of life.</div>
+  <div class="tieback">Kohelet and the Kural share the same unsentimental claim that wealth is the one thing that answers for everything else.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;The second thing, having got wealth by legitimate means, is the wish: ‘May fame come to me, together with my family and mentors.’&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://suttacentral.net/an4.61/en/sujato" target="_blank" rel="noopener">Anguttara Nikaya 4.61, Pattakamma Sutta (trans. Bhikkhu Sujato)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha tells Anathapindika that the second hard-won desire of a householder is fame, which follows once wealth has been legitimately gained.</div>
+  <div class="tieback">The sutta, like the Kural, sees standing and reputation as things that come after wealth.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;The value of penance has become visible, birth appears of no value! Look at the holy Harikêśa, the son of a Śvapâka, whose power is so great.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra 12.37 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">After the outcaste-born monk Harikesa is first despised and then revered, the onlookers conclude that worth comes from austerity and virtue, not from birth or outward standing.</div>
+  <div class="tieback">The Kural says only wealth can turn people of no account into people of account; the Jain story makes the opposite claim, that it is penance that raised a man counted as nothing into one honoured by all.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Nanak seeks the company of the lowest of the low class, the very lowest of the low. Why should he try to compete with the great?&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 15, Siree Raag, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Nanak deliberately turns away from the esteem the world gives to the wealthy and powerful, and places himself among those whom society counts as nothing.</div>
+  <div class="tieback">The Kural observes that only wealth turns people of no account into people who count; Guru Nanak answers that observation by choosing the company of those who count for nothing in the world&#x27;s eyes.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote">&ldquo;But if you work, the idle will soon envy you as you grow rich, for fame and renown attend on wealth.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days (trans. H. G. Evelyn-White)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Hesiod tells his brother Perses that honest work leads to riches, and that riches bring fame and renown with them.</div>
+  <div class="tieback">Hesiod gives the same reason as Valluvar: esteem goes wherever wealth goes.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">In The Theory of Moral Sentiments, Adam Smith describes how people are naturally disposed to admire and almost worship the rich and great while neglecting persons of poor and mean condition, and he calls this disposition the great cause of the corruption of our moral sentiments.</div>
+  <div class="cite">&mdash; <a href="https://oll.libertyfund.org/titles/smith-the-theory-of-moral-sentiments-and-on-the-origins-of-languages-stewart-ed" target="_blank" rel="noopener">Adam Smith, The Theory of Moral Sentiments, Part I, Section III, Chapter 3</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Smith explains that we tend to honour the wealthy because we sympathise more easily with their good fortune, even when they do not deserve it.</div>
+  <div class="tieback">Smith explains why the Kural’s observation holds, while warning that the esteem wealth brings is not moral worth.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Jacques Coeur, a furrier&#x27;s son, is ennobled by Charles VII</div>
+  <div class="rle-meta">1441 &middot; Bourges, France</div>
+  <div class="quote is-paraphrase">Jacques Coeur, born around 1395 in Bourges as the son of a furrier, built a great trading business that dealt in salt, silks and many other goods. He became argentier (steward of royal expenditure) to King Charles VII, sat on the king&#x27;s council, was put in charge of tax collection, and was ennobled in 1441. His fortune helped fund the king&#x27;s reconquest of Normandy in 1450.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">A merchant&#x27;s son with no rank of his own was raised by his wealth into the king&#x27;s council and the nobility of France.</div>
+  <div class="tieback">The kural says nothing but wealth turns those who count for nothing into people who count, and Coeur&#x27;s fortune carried him from a furrier&#x27;s household to the king&#x27;s side.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-76/" target="_blank" rel="noopener">Thirukkural Chapter 76: பொருள்செயல்வகை / Way of Accumulating Wealth (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="http://thirukkural-thamizh.org/html/A076.html" target="_blank" rel="noopener">76. பொருள்செயல்வகை (பொருள் தேடும் முறை) — Thirukkural, sandhi-joined text</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://sacred-texts.com/hin/m12/m12a008.htm" target="_blank" rel="noopener">The Mahabharata, Book 12: Santi Parva, Section VIII (Arjuna on wealth), trans. Kisari Mohan Ganguli</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">The JPS Tanakh: Gender-Sensitive Edition (Revised JPS, 2023)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://suttacentral.net/an4.61/en/sujato" target="_blank" rel="noopener">Anguttara Nikaya 4.61, Pattakamma Sutta (Fitting Deeds), trans. Bhikkhu Sujato</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days, translated by Hugh G. Evelyn-White (Loeb Classical Library, 1914)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://oll.libertyfund.org/titles/smith-the-theory-of-moral-sentiments-and-on-the-origins-of-languages-stewart-ed" target="_blank" rel="noopener">Adam Smith, The Theory of Moral Sentiments (1759)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/summary/Jacques-Coeur" target="_blank" rel="noopener">Jacques Coeur summary (The Editors of Encyclopaedia Britannica)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.economie.gouv.fr/saef/document-du-mois/les-grandes-figures-de-lhistoire-economique-et-financiere-notre-coup-de-coeur-du-mois" target="_blank" rel="noopener">Les grandes figures de l&#x27;histoire economique et financiere: Jacques Coeur</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://www.universalis.fr/encyclopedie/jacques-coeur/" target="_blank" rel="noopener">COEUR JACQUES (1395 env.-1456)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0750.html">&larr; Kural 750</a>
+  <a href="kural-0752.html">Kural 752 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-076.html">Wealth Accumulation</a>
+  <a class="skip-btn" href="kural-0761.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 1105 — Delight in Union | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 1105</h1>
+<p class="adhikaram"><a href="adhikaram-111.html">Delight in Union</a> &middot; Punarchi Makizhthal &middot; <span class="tamil">புணர்ச்சி மகிழ்தல்</span></p>
+
+<div class="tamil-text">வேட்ட பொழுதின் அவையவை போலுமே
+தோட்டார் கதுப்பினாள் தோள்.</div>
+<div class="translit">Vetta pozhudhin avaiyavai polume
+thottaar kadhuppinaal thol.</div>
+
+<h2 class="section">Meaning</h2>
+<p>The shoulders of the girl with flowers in her hair give me joy, just like each thing I long for gives joy at the moment I want it.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine a magic lunchbox that always holds exactly what you are hungry for: soup when you are cold, ice cream when you are hot. The lover says that being close to the one he loves is like that box: it always gives the right happiness at the right time.</p>
+
+<h2 class="section">University</h2>
+<p>Vēṭṭa poḻutiṉ avaiyavai pōlumē says that her shoulders (tōḷ, standing for her embrace) are ‘like each of those things at the time they are desired’: the comparison is with any object of desire enjoyed exactly when wished for. Tōṭṭār katuppiṉāḷ (தோட்டார் கதுப்பினாள்) is ‘she whose tresses (katuppu) are full of petals or flowers (tōṭu)’, an epithet of the adorned beloved. Mu. Varadarasanar and Solomon Pappaiah both read it as ‘whenever one unites with her, she gives the delight of whatever one desires’, and Kalaignar compares it to a wished-for thing arriving whenever wished; the image recalls the wish-granting tree and cow of Indian lore, though the Kural does not name them. Pope: ‘In her embrace, whose locks with flowery wreaths are bound, / Each varied form of joy the soul can wish is found.’ Text identical on both source sites.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">The Chandogya Upanishad teaches that one who has come to know the Self moves freely in all worlds: if he desires the world of the fathers, or of mothers, or of song, or of fragrance and garlands, by his mere wish it rises up for him.</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/hin/sbe01/index.htm" target="_blank" rel="noopener">Chandogya Upanishad 8.2.1-10 (tr. F. Max Müller, SBE 1)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">For the knower of the Self, every desired joy appears the moment it is wished for.</div>
+  <div class="tieback">The Kural gives the beloved this same power to supply each wished-for joy at the moment of wishing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;How fair and how pleasant art thou, O love, for delights!&rdquo;</div>
+  <div class="cite">&mdash; Song of Solomon 7:6 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">The lover exclaims that the beloved is beautiful and pleasant, made for delights.</div>
+  <div class="tieback">Like the Kural, the Song finds every kind of delight in the beloved.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Circulated among them will be plates and vessels of gold. And therein is whatever the souls desire and [what] delights the eyes, and you will abide therein eternally.&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 43:71 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur’an describes Paradise as a place where every soul finds whatever it desires.</div>
+  <div class="tieback">The Kural gives the beloved’s embrace this Paradise-like quality of answering every desire.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">The Talmud teaches that the manna in the wilderness was a single food in which the Israelites could taste whatever flavour they wished, as an infant finds every taste in its mother’s milk.</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Yoma.75a" target="_blank" rel="noopener">Babylonian Talmud, Yoma 75a</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">One gift from heaven held every desired taste for each person who ate it.</div>
+  <div class="tieback">The Kural’s beloved is like this manna: one source that gives each longed-for sweetness.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;There is no satisfying sensual desires, even with the rain of gold coins. For sensual pleasures give little satisfaction and much pain.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 186-187 (tr. Acharya Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha teaches that no amount of pleasure can ever fill sensual desire.</div>
+  <div class="tieback">The Kural claims the beloved satisfies each desire as it arises; Buddhism denies that any pleasure can truly satisfy desire.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;As the fruit of the Kimpâka is beautiful in taste and colour, when eaten; but destroys the life when digested, (being) poison; similar in their effect are pleasures.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 32.20 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Mahavira compares pleasures to a fruit that tastes delicious but turns to poison.</div>
+  <div class="tieback">The Kural praises a delight that answers every wish; Jainism warns that every such delight is sweet only at first.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;The Guru is the Sacred Shrine of Pilgrimage, the Guru is the Wish-fulfilling Elysian Tree.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 52, Sri Raag, Guru Arjan (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In Sri Raag, Guru Arjan calls the Guru the parjat, the wish-granting tree of Indian legend, which gives whatever one desires.</div>
+  <div class="tieback">The Kural says the beloved&#x27;s embrace gives each desired joy exactly when it is wished for, an image the commentators link to the wish-granting tree; Guru Arjan uses that same tree for the Guru.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">The horn of the goat Amalthea, which nursed the infant Zeus, was said to supply meat or drink in abundance, whatever one might wish.</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/Apollodorus1.html" target="_blank" rel="noopener">Apollodorus, Library 2.7.5, citing Pherecydes (tr. J. G. Frazer)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">The horn of plenty gives each person exactly what they wish for.</div>
+  <div class="tieback">The Kural’s beloved is like this horn, giving each desired joy at the moment it is wished.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Aristotle teaches that friendships based on pleasure last only while the pleasure lasts, because such friends love one another not for their character but because each finds the other pleasant.</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Aristotle/nicomachaen.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics VIII.3, 1156a (tr. W. D. Ross)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">For Aristotle, love that rests only on pleasure is the least stable kind of friendship.</div>
+  <div class="tieback">The Kural celebrates the pleasure of the beloved; Aristotle would add that lasting love needs more than pleasure.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Marc Chagall paints Birthday after Bella&#x27;s visit</div>
+  <div class="rle-meta">7 July 1915 &middot; Vitebsk, Russian Empire (now Belarus)</div>
+  <div class="quote is-paraphrase">On Marc Chagall&#x27;s birthday, 7 July 1915, Bella Rosenfeld, the young woman he was about to marry, came to his room in Vitebsk bringing flowers and food as birthday gifts. Chagall painted the scene as Birthday, in which he floats up from the floor and bends backwards through the air to kiss her while she holds the bouquet. The couple married later that same month, and the painting is now in the Museum of Modern Art, New York.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">The painting became one of the best-known images of joyful love in modern art, showing a happiness so complete that it lifts the lover off the ground.</div>
+  <div class="tieback">The kural says the beloved&#x27;s embrace gives delight just as each longed-for thing does at the very moment it is wanted, and Bella arrived on Chagall&#x27;s birthday with exactly the gifts of the day, filling his room with a joy he could only paint as flight.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-111/" target="_blank" rel="noopener">Thirukkural Chapter 111: புணர்ச்சிமகிழ்தல் / Rejoicing in the Embrace (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-111.html" target="_blank" rel="noopener">புணர்ச்சி மகிழ்தல் - அதிகாரம் 111 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://sacred-texts.com/hin/sbe01/index.htm" target="_blank" rel="noopener">Chandogya Upanishad, tr. F. Max Müller, The Upanishads Part I (Sacred Books of the East vol. 1, 1879)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Yoma.75a" target="_blank" rel="noopener">Babylonian Talmud, Yoma 75a (William Davidson Edition, Koren-Steinsaltz)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.theoi.com/Text/Apollodorus1.html" target="_blank" rel="noopener">Apollodorus, The Library and Epitome, tr. Sir James George Frazer (Loeb, 1921)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://classics.mit.edu/Aristotle/nicomachaen.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics, tr. W. D. Ross</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.moma.org/collection/works/79360" target="_blank" rel="noopener">Marc Chagall. Birthday. 1915</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.phaidon.com/agenda/art/articles/2015/july/06/how-marc-chagall-painted-his-own-birthday-inspired-the-love-and-gifts-of-his-muse-bella/" target="_blank" rel="noopener">How Marc Chagall painted his own birthday, inspired by the love and gifts of his muse Bella</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://www.moma.org/docs/press_archives/1366/releases/MOMA_1949_0080_1949-09-20_490920-74.pdf" target="_blank" rel="noopener">Museum of Modern Art press release, 20 September 1949 (Chagall acquisitions)</a> <span class="tier">[primary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-1104.html">&larr; Kural 1104</a>
+  <a href="kural-1106.html">Kural 1106 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-111.html">Delight in Union</a>
+  <a class="skip-btn" href="kural-1111.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

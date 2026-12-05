@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 1042 — Poverty | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 1042</h1>
+<p class="adhikaram"><a href="adhikaram-105.html">Poverty</a> &middot; Nalkuravu &middot; <span class="tamil">நல்குரவு</span></p>
+
+<div class="tamil-text">இன்மை எனவொரு பாவி மறுமையும்
+இம்மையும் இன்றி வரும்.</div>
+<div class="translit">Inmai enavoru paavi maRumaiyum
+immaiyum indri varum.</div>
+
+<h2 class="section">Meaning</h2>
+<p>The evil thing called poverty, when it comes, takes away a person&#x27;s happiness in this life and in the next life too.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Think of a villain in a story who sneaks in and takes away both your lunch today and your treat for tomorrow. Valluvar calls poverty a villain like that: it takes away the good things you could enjoy now, and also the good you could do for others, which helps you later.</p>
+
+<h2 class="section">University</h2>
+<p>Valluvar personifies inmai as oru paavi (ஒரு பாவி), ‘a sinner, a wicked one’, a vivid figure for an abstract condition. The second line says it comes so that maRumai (மறுமை, the next world) and immai (இம்மை, this world) are both lost. Solomon Pappaiah spells out the logic the commentators share: the poor cannot give to others, so they lose the merit that secures the next world, and they have nothing to enjoy themselves, so they lose this world too; Puliyur Kesikan likewise speaks of losing worldly pleasure here and the bliss of heaven hereafter. Sivayogi Sivakumar instead reads the pair temporally (present and future), and Kalaignar secularises it as loss of peace now and later. The Kural thus ties wealth to aram (virtue) through the duty of giving, a link developed in the Arathuppaal chapters on Eekai (giving) and Oppuravu (helpfulness). The text is identical on ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;He that is without wealth hath neither this world, nor the next, O best of men!&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">Mahabharata, Santi Parva, Section VIII (tr. K.M. Ganguli)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Arjuna argues that without wealth a person can neither enjoy life nor perform the religious acts that secure the hereafter.</div>
+  <div class="tieback">This is almost word for word the Kural’s claim that poverty takes away both this world and the next.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;So shall thy poverty come as one that travelleth, and thy want as an armed man.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 6:11 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Proverbs pictures poverty arriving like a traveller or an armed robber who overpowers the idle.</div>
+  <div class="tieback">Like the Kural’s ‘wicked one’, poverty is personified as an intruder that comes and takes away.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And He found you poor and made [you] self-sufficient.&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 93:8 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">God reminds the Prophet that he too was once poor, and that his poverty did not cut him off from divine favour.</div>
+  <div class="tieback">The verse quietly counters the Kural: in Islam poverty need not cost a person the next world.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Three classes of people do not see the face of Gehenna... Those suffering the depths of extreme poverty, those afflicted with intestinal disease, and those oppressed by creditors.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Eruvin.41b" target="_blank" rel="noopener">Talmud Bavli, Eruvin 41b (William Davidson Edition, Koren-Steinsaltz)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Talmud teaches that the suffering of extreme poverty atones for sin, so the very poor are spared Gehenna.</div>
+  <div class="tieback">Where the Kural says poverty loses the next world, the rabbis hold that it can secure it, a pointed contrast on the same question.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;But one with confidence, living at home, making gifts of his belongings, righteously-gained, wins both goals: advantage in the here-&amp;-now, &amp; happiness in the world beyond.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/an/an06/an06.045.than.html" target="_blank" rel="noopener">Ina Sutta, AN 6.45 (tr. Thanissaro Bhikkhu)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha describes the householder who gives from rightly earned wealth as winning benefit both now and hereafter.</div>
+  <div class="tieback">This is the mirror image of the Kural: wealth used for giving wins both worlds, so its absence forfeits both.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;He will sink through anger; he will go down through pride; delusion will block up his path; through greed he will incur dangers in both worlds.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 9.54 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Nami tells Indra that it is greed, not lack of wealth, that endangers a person in this world and the next.</div>
+  <div class="tieback">The Jain sage relocates the Kural’s threat to both worlds from poverty to the craving for possessions.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;I am so hungry, I cannot perform devotional worship service. Here, Lord, take back Your mala.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 656, Raag Sorath, Bhagat Kabir (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Bhagat Kabir tells God bluntly that a starving man cannot pray, and goes on to ask only for simple flour, ghee, lentils and bedding so that he can worship with love. Gurbani here recognises that grinding want blocks both worldly life and spiritual life.</div>
+  <div class="tieback">The Kural says poverty robs a person of the joys of this life and the good of the next; Kabir confesses that hunger has made even his devotion, his path to the next world, impossible.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In Aristophanes’ comedy Wealth (Plutus), Poverty (Penia) appears in person as a fearsome goddess, and Chremylus resolves to drive her out of Greece as the source of men’s miseries, while she argues that she is what keeps men industrious.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0038" target="_blank" rel="noopener">Aristophanes, Plutus (Wealth), the Penia scene</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Greek imagination, like Valluvar’s, turned poverty into a personified being who stalks human households.</div>
+  <div class="tieback">Penia as a menacing figure parallels the Kural’s ‘poverty, a wicked one’ who comes and takes everything.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;For it is better to die with hunger, exempt from grief and fear, than to live in affluence with perturbation.&rdquo;</div>
+  <div class="cite">&mdash; Epictetus, Enchiridion 12 (tr. Elizabeth Carter) <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Epictetus insists that peace of mind matters more than material security, even at the cost of hunger.</div>
+  <div class="tieback">The Stoic denies the Kural’s premise that losing wealth means losing life’s good.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Germany&#x27;s hyperinflation wipes out a lifetime of savings</div>
+  <div class="rle-meta">1923 &middot; Germany</div>
+  <div class="quote is-paraphrase">During 1923 the German paper mark collapsed as the government printed ever more banknotes, and by November it took about 4.2 trillion marks to buy a single US dollar. Middle-class Germans who lived on savings, pensions, investments or rents saw the provision they had built up over a lifetime become almost worthless, and the crisis was ended only by the introduction of the Rentenmark late in 1923.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">The hyperinflation reduced respectable, provident families to want almost overnight, and historians link the experience to a lasting loss of trust in money and in the Weimar Republic.</div>
+  <div class="tieback">The kural calls poverty a wicked thing that robs a person of both this life and the next, and the hyperinflation took from savers at a stroke both their comfort in the present and the security they had stored up for the years ahead.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-105/" target="_blank" rel="noopener">Thirukkural Chapter 105: நல்குரவு / Poverty (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-105.html" target="_blank" rel="noopener">நல்குரவு - அதிகாரம் 105 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">The Mahabharata of Krishna-Dwaipayana Vyasa, Book 18: Svargarohanika Parva</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Eruvin.41b" target="_blank" rel="noopener">Talmud Bavli, Eruvin 41b (William Davidson Edition, Koren Noé Talmud with commentary by Rabbi Adin Even-Israel Steinsaltz)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/an/an06/an06.045.than.html" target="_blank" rel="noopener">Ina Sutta: Debt (AN 6.45), tr. Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0038" target="_blank" rel="noopener">Aristophanes, Plutus (Wealth)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Enchiridion, Chapter 5 (Epictetus) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/place/Germany/Years-of-crisis-1920-23" target="_blank" rel="noopener">Germany - Years of crisis, 1920-23</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://alphahistory.com/weimarrepublic/1923-hyperinflation/" target="_blank" rel="noopener">The 1923 hyperinflation</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-1041.html">&larr; Kural 1041</a>
+  <a href="kural-1043.html">Kural 1043 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-105.html">Poverty</a>
+  <a class="skip-btn" href="kural-1051.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 943 — Medicine | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 943</h1>
+<p class="adhikaram"><a href="adhikaram-095.html">Medicine</a> &middot; Marundhu &middot; <span class="tamil">மருந்து</span></p>
+
+<div class="tamil-text">அற்றால் அறவறிந்து உண்க அஃதுடம்பு
+பெற்றான் நெடிதுய்க்கும் ஆறு.</div>
+<div class="translit">Atraal aravarindhu unga ahdhudambu
+petraan nedidhuykkum aaru.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Once your last meal is digested, eat only the right amount. That is the way to keep the body you were given going for a long time.</p>
+
+<h2 class="section">Elementary</h2>
+<p>A car runs far if you fill the tank properly and do not overflow it. Valluvar says your body is a gift you have been given, and eating the right amount at the right time is how you make it last a long, long time.</p>
+
+<h2 class="section">University</h2>
+<p>Atraal (அற்றால், &#x27;when it has been digested&#x27;) picks up the condition of 942, and adds aravarindhu (அறவறிந்து, அற + அறிந்து): Varadarasanar and Pappaiah read it as knowing the needed quantity, Puliyur Kesikan simply as eating in measure. The second line names the payoff: udambu petraan (உடம்பு பெற்றான், &#x27;he who has obtained a body&#x27;) can nedidhu uykkum (நெடிது உய்க்கும், &#x27;carry it on long&#x27;). Kesikan glosses the body as &#x27;this human frame so hard to obtain&#x27; (பெறுவதற்கரியதான இந்த மானிட யாக்கை), an Indian commonplace that human birth is rare and should not be wasted through gluttony. Parimelazhagar&#x27;s line of interpretation thus links diet to longevity, not merely to comfort. Some editions print the first line as அற்றால் அளவறிந்து; ytamizh.com and thirukkural.net both read அறவறிந்து.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;He who is temperate in his habits of eating, sleeping, working and recreation can mitigate all material pains by practicing the yoga system.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad Gita 6.17 (tr. A. C. Bhaktivedanta Swami Prabhupada, As It Is, 1972)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Krishna teaches that regulated eating (yuktahara), along with regulated sleep and work, is the ground of a pain-free yogic life.</div>
+  <div class="tieback">The Kural&#x27;s &#x27;eat knowing the measure&#x27; is the Gita&#x27;s yuktahara, here tied to long life rather than to yoga.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;By surfeiting have many perished; but he that taketh heed prolongeth his life.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/bib/apo/sir037.htm" target="_blank" rel="noopener">Sirach (Ecclesiasticus) 37:31 (KJV Apocrypha)</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Ben Sira warns that overeating has killed many, while the one who is careful about food lengthens his days.</div>
+  <div class="tieback">It is a near paraphrase of the Kural: measured eating is the way to keep the body long.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;O children of Adam, take your adornment [i.e., wear your clothing] at every masjid, and eat and drink, but be not excessive. Indeed, He likes not those who commit excess.&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 7:31 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur&#x27;an permits eating and drinking but forbids going beyond measure.</div>
+  <div class="tieback">Both texts allow food freely while insisting that its measure be known and kept.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;One should not eat until his stomach is full. Rather, [he should stop when] he has eaten to close to three quarter&#x27;s of full satisfaction.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.4" target="_blank" rel="noopener">Maimonides, Mishneh Torah, Hilchot De&#x27;ot 4:2 (tr. Eliyahu Touger)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Maimonides gives a concrete measure: stop eating at about three quarters of fullness.</div>
+  <div class="tieback">This is the Kural&#x27;s &#x27;knowing the measure&#x27;, given an actual number.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;When a man is always mindful, knowing moderation in eating, his discomfort fades, and he ages slowly, taking care of his life.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://suttacentral.net/sn3.13/en/sujato" target="_blank" rel="noopener">Donapaka Sutta, Samyutta Nikaya 3.13 (tr. Bhikkhu Sujato)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha spoke this verse to King Pasenadi, who was panting after eating rice by the bucketful; the king had it recited at every meal and slimmed down.</div>
+  <div class="tieback">Knowing the measure in eating so that one &#x27;ages slowly, taking care of his life&#x27; is the Kural&#x27;s promise of long life almost exactly.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;He who takes less food than he usually does, in the extreme case but one mouthful, performs abstinence with regard to substance.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 30.15 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Avamodarika, eating less than one&#x27;s full measure, is one of the six external austerities in Jain discipline.</div>
+  <div class="tieback">Jainism, like the Kural, makes the measure of food a matter of deliberate knowledge, though it sets the measure below fullness to burn off karma rather than to prolong life.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;This human body has been given to you.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 12, Raag Aasaa, So Purakh, Guru Arjan (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In So Purakh, part of the evening prayer Rehras, Guru Arjan reminds the listener that a human body is a rare gift and the chance it offers should not be wasted.</div>
+  <div class="tieback">The Kural&#x27;s commentators gloss &#x27;one who has obtained a body&#x27; as one granted this hard-won human frame, and urge measured eating so that it lasts; Gurbani shares the sense that the body is a gift to be cared for.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">The maxim &#x27;Nothing in excess&#x27; (meden agan) was inscribed at Apollo&#x27;s temple at Delphi, which Plato says the sages dedicated as the first fruits of their wisdom.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DProt.%3Apage%3D325" target="_blank" rel="noopener">Plato, Protagoras 343b (tr. Benjamin Jowett), paraphrase</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">The Delphic god&#x27;s own precinct carried a warning against excess in all things.</div>
+  <div class="tieback">The Kural applies the Delphic rule to the dinner plate.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;...both excessive and defective exercise destroys the strength, and similarly drink or food which is above or below a certain amount destroys the health, while that which is proportionate both produces and increases and preserves it.&rdquo;</div>
+  <div class="cite">&mdash; <a href="http://classics.mit.edu/Aristotle/nicomachaen.4.iv.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics II.2 (tr. W. D. Ross)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Aristotle uses diet as his model for the mean: the right amount of food produces, increases and preserves health.</div>
+  <div class="tieback">Proportionate food that &#x27;preserves&#x27; health is the Kural&#x27;s measured eating that keeps the body long.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Alvise Cornaro writes his Treatise on the Sober Life</div>
+  <div class="rle-meta">1558 &middot; Padua, Republic of Venice (now Italy)</div>
+  <div class="quote is-paraphrase">Alvise (Luigi) Cornaro, a businessman and patron of the arts in Padua, became critically ill around the age of forty after years of intemperate living and resolved to follow strict rules on the quantity and quality of what he ate and drank. He recovered, and in 1558 published his Treatise on the Sober Life, describing his measured diet as the source of his health and recommending moderation as the way to live to a great age. He revised and added to the work in the following years, lived into his eighties, and died in 1566; the book became an international success and was translated into English many times.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Cornaro&#x27;s book is one of the earliest and most widely read personal accounts of measured eating as a path to long life.</div>
+  <div class="tieback">The kural says that one who eats in the right measure after digestion keeps the body going for a long time, which is exactly the regimen and result Cornaro described.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-95/" target="_blank" rel="noopener">Thirukkural Chapter 95: மருந்து / Medicine (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://thirukkural.net/ta/kural/adhigaram-095.html" target="_blank" rel="noopener">மருந்து - அதிகாரம் 95 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad-gita As It Is (A.C. Bhaktivedanta Swami Prabhupada)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4"><a href="https://sacred-texts.com/bib/apo/sir037.htm" target="_blank" rel="noopener">The Apocrypha (King James Version): Sirach / Ecclesiasticus</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.4" target="_blank" rel="noopener">Maimonides, Mishneh Torah, Hilchot De&#x27;ot (Human Dispositions) ch. 4, tr. Eliyahu Touger (Moznaim)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://suttacentral.net/sn3.13/en/sujato" target="_blank" rel="noopener">Donapaka Sutta (A Bucketful of Rice), Samyutta Nikaya 3.13, tr. Bhikkhu Sujato</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DProt.%3Apage%3D325" target="_blank" rel="noopener">Plato, Protagoras 325c–d (trans. W. R. M. Lamb, Loeb Classical Library)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="http://classics.mit.edu/Aristotle/nicomachaen.4.iv.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics, Book IV</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.gutenberg.org/ebooks/30660" target="_blank" rel="noopener">Discourses on a Sober and Temperate Life (Luigi Cornaro)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-13"><a href="https://muse.jhu.edu/book/106491" target="_blank" rel="noopener">Writings on the Sober Life: The Art and Grace of Living Long (Alvise Cornaro; trans. Hiroko Fudemoto; intro. Marisa Milani)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0942.html">&larr; Kural 942</a>
+  <a href="kural-0944.html">Kural 944 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-095.html">Medicine</a>
+  <a class="skip-btn" href="kural-0951.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

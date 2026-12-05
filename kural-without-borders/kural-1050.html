@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 1050 — Poverty | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 1050</h1>
+<p class="adhikaram"><a href="adhikaram-105.html">Poverty</a> &middot; Nalkuravu &middot; <span class="tamil">நல்குரவு</span></p>
+
+<div class="tamil-text">துப்புர வில்லார் துவரத் துறவாமை
+உப்பிற்கும் காடிக்கும் கூற்று.</div>
+<div class="translit">Thuppura villaar thuvarath thuRavaamai
+uppiRkum kaadikkum koottru.</div>
+
+<h2 class="section">Meaning</h2>
+<p>If very poor people do not fully give up worldly life, they become like death to other people&#x27;s salt and rice-water (thin rice soup), only eating up what others have.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine someone who has nothing and keeps taking a little salt and soup from the neighbours, but does nothing else with his life. Valluvar says that person should either change his life completely or choose a simple life of giving things up, instead of just using up what others need.</p>
+
+<h2 class="section">University</h2>
+<p>Thuppuravu (துப்புரவு) means the things one enjoys or lives by, so thuppuravillaar are ‘those without any means’. Thuvara (‘completely’) thuRavaamai (‘not renouncing’) is the fault named: Puliyur Kesikan and Mu. Varadarasanar say the only course left to such people is full renunciation, and failing it they are merely koottru (கூற்று, Yama, death) to uppu (salt) and kaadi (காடி, sour rice-water or gruel; Pope’s ‘vinegar’). Solomon Pappaiah sharpens the social point: by staying in household life they consume the salt and gruel in other people’s homes. Kalaignar reads thuppuravu as orderliness, so the subject becomes those impoverished by disorderly living. The chapter thus ends by pointing toward thuRavu (renunciation), linking the Porutpaal back to the Thuravaraviyal of the first book, and leads into Iravu (begging) in ch. 106. The Tamil text matches on ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;...said that poverty is for recluses. Making no provision for the morrow is a practice that suits Rishis.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">Mahabharata, Santi Parva, Section VIII (tr. K.M. Ganguli)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Arjuna reports Nahusha’s verdict that a life without possessions suits only ascetics who have renounced the world.</div>
+  <div class="tieback">This matches the Kural’s point: total want is fitting only for those who fully renounce.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;For even when we were with you, this we commanded you, that if any would not work, neither should he eat.&rdquo;</div>
+  <div class="cite">&mdash; 2 Thessalonians 3:10 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Paul tells the Thessalonians that those who will not work should not live off others.</div>
+  <div class="tieback">Both texts object to the person who simply consumes others’ food, though Paul’s remedy is work, the Kural’s is renunciation.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;An ignorant [person] would think them self-sufficient because of their restraint, but you will know them by their [characteristic] sign. They do not ask people persistently [or at all].&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 2:273 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur’an praises the dignified poor who, through restraint, refrain from begging and burdening others.</div>
+  <div class="tieback">Like the Kural, it holds that the destitute should not become a drain on others, commending restraint instead.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Skin a carcass in the market and take payment, but do not say: I am a priest, or: I am a great man, and this matter disgusts me.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Pesachim.113a" target="_blank" rel="noopener">Talmud Bavli, Pesachim 113a (William Davidson Edition, Koren-Steinsaltz)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Rav tells Rav Kahana to take even the lowliest paid work rather than become dependent on others.</div>
+  <div class="tieback">The Kural condemns living off others’ salt and gruel; the Talmud insists on any honest labour to avoid dependence.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Health is the most precious gain and contentment the greatest wealth.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 204 (tr. Acharya Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Dhammapada teaches that contentment with little is itself the highest form of wealth.</div>
+  <div class="tieback">The Kural tells the destitute to renounce fully; the Buddhist answer is that contentment turns having little into true riches.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;An ascetic should not lay by any store, not even so little as the grease (sticking to his alms-bowl); but as a bird with its plumage, so he with his alms-bowl should wander about without desires.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 6.15 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Jain monk owns only his bowl, stores nothing, and lives on what is freely given for his bare survival.</div>
+  <div class="tieback">This is the complete renunciation (thuvarath thuRavu) the Kural says the destitute should embrace instead of lingering as a burden.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;But better than these is dry bread, if one sings the Glorious Praises of the Lord in the Society of the Saints.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 1372, Saloks of Bhagat Kabir (salok 150) (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Bhagat Kabir says that alms-bread eaten while praising God in holy company is better than royal wealth and pleasures. The Sikh Gurus, however, reject living by begging and ask even renunciants to earn by honest work.</div>
+  <div class="tieback">The Kural says the utterly destitute should renounce fully rather than live off other people&#x27;s salt and gruel; Kabir likewise prefers a bare, devotional life to grasping, but Sikh teaching as a whole rejects the renunciant path the Kural recommends.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote">&ldquo;Both gods and men are angry with a man who lives idle, for in nature he is like the stingless drones...&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days ll. 303-304 (tr. H.G. Evelyn-White)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Hesiod compares the idle man to drones who eat the honey that worker bees produce.</div>
+  <div class="tieback">The drone that consumes others’ stores is the Kural’s destitute man who is death to his neighbours’ salt and gruel.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;Provide things relating to the body no further than mere use; as meat, drink, clothing, house, family. But strike off and reject everything relating to show and delicacy.&rdquo;</div>
+  <div class="cite">&mdash; Epictetus, Enchiridion 33 (tr. Elizabeth Carter) <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Epictetus counsels limiting one’s bodily needs to bare use and rejecting everything beyond it.</div>
+  <div class="tieback">The Stoic minimalism approaches the Kural’s call to renounce rather than to lean on others for more than one needs.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Gandhi adopts the loincloth at Madurai</div>
+  <div class="rle-meta">22 September 1921 &middot; Madurai, Tamil Nadu, India</div>
+  <div class="quote is-paraphrase">On his tour of South India in 1921, while urging people to boycott foreign cloth, Gandhi met many who said they were too poor to buy khadi to replace what they wore. In Madurai on 22 September 1921 he gave up his shirt and cap and adopted the simple loincloth (some accounts say dhoti and shawl), explaining that he hesitated to advise anything he was not prepared to follow himself and wanted to make the change easier for those who could not afford new clothes.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Gandhi chose to reduce his own needs to the level of the poorest rather than ask more of them, and the simple dress became his lasting symbol.</div>
+  <div class="tieback">The kural says that those who have nothing should embrace full renunciation rather than linger as a burden on others, and Gandhi&#x27;s decision at Madurai was a voluntary renunciation that identified him with India&#x27;s poorest.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-105/" target="_blank" rel="noopener">Thirukkural Chapter 105: நல்குரவு / Poverty (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-105.html" target="_blank" rel="noopener">நல்குரவு - அதிகாரம் 105 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">The Mahabharata of Krishna-Dwaipayana Vyasa, Book 18: Svargarohanika Parva</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Pesachim.113a" target="_blank" rel="noopener">Talmud Bavli, Pesachim 113a (William Davidson Edition, Koren Noé Talmud with commentary by Rabbi Adin Even-Israel Steinsaltz)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days, translated by Hugh G. Evelyn-White (Loeb Classical Library, 1914)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Enchiridion, Chapter 5 (Epictetus) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://mkgandhi.org/articles/how-Madurai-Inspired-Gandhis-loincloth-attire.php" target="_blank" rel="noopener">How Madurai Inspired Gandhi&#x27;s Loincloth Attire</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.gandhiheritageportal.org/gandhi_heritage_site/writeup/MjQ=" target="_blank" rel="noopener">Gandhi Memorial Museum, Madurai, Tamil Nadu</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-1049.html">&larr; Kural 1049</a>
+  <a href="kural-1051.html">Kural 1051 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-105.html">Poverty</a>
+  <a class="skip-btn" href="kural-1051.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

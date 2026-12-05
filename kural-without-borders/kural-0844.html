@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 844 — Ignorance of Fools | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 844</h1>
+<p class="adhikaram"><a href="adhikaram-085.html">Ignorance of Fools</a> &middot; Pullarivaanmai &middot; <span class="tamil">புல்லறிவாண்மை</span></p>
+
+<div class="tamil-text">வெண்மை எனப்படுவ தியாதெனின் ஒண்மை
+உடையம்யாம் என்னும் செருக்கு.</div>
+<div class="translit">Venmai enappaduva dhiyaadhenin onmai
+udaiyamyaam ennum serukku.</div>
+
+<h2 class="section">Meaning</h2>
+<p>What is stupidity? It is the proud belief that says, “We are the wise ones.”</p>
+
+<h2 class="section">Elementary</h2>
+<p>A kid who says “I already know everything, I don’t need to listen” stops learning right there. The poet says that feeling of being sure you are the smartest is exactly what being foolish means.</p>
+
+<h2 class="section">University</h2>
+<p>The kural defines folly by a pair of light-words: venmai (வெண்மை, literally ‘whiteness’, i.e. blankness, emptiness of mind) is set against onmai (ஒண்மை, ‘brightness’, i.e. keen intelligence). Folly is not mere blankness but the serukku (செருக்கு, conceit, intoxicated pride) that claims brightness: ‘udaiyam yaam’, ‘we possess it’, with the royal or self-inflating plural. Mu. Varadarasanar equates venmai with pullarivu, the chapter’s key term; Pappaiah calls it a ‘delusion’ (mayakkam) and Kalaignar ‘arrogance’ (aanavam). Structurally the kural mirrors 831 in the preceding chapter (‘pedhaimai enbadhondru yaadhenin…’), giving a definition in question-and-answer form. Text identical in both sources.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;Fools dwelling in darkness, wise in their own conceit, and puffed up with vain knowledge, go round and round, staggering to and fro, like blind men led by the blind.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/hin/sbe15/sbe15011.htm" target="_blank" rel="noopener">Katha Upanishad 1.2.5 (Max Müller)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Yama describes those who think themselves learned while remaining in ignorance.</div>
+  <div class="tieback">‘Wise in their own conceit’ is precisely Valluvar’s definition of folly.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Seest thou a man wise in his own conceit? there is more hope of a fool than of him.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 26:12 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Proverbs ranks the self-satisfied ‘wise man’ below even the plain fool.</div>
+  <div class="tieback">Both texts locate the worst folly in thinking oneself wise.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;[They are] those whose effort is lost in worldly life, while they think that they are doing well in work.&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 18:104 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur’an describes people who are confidently wrong about the worth of their own deeds.</div>
+  <div class="tieback">Their false certainty is the same conceit the kural names as folly.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Ah, / Those who are so wise— / In their own opinion; / So clever— / In their own judgment!&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">Isaiah 5:21 (JPS Tanakh, Gender-Sensitive Edition)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Isaiah pronounces woe on those whose wisdom exists only in their own eyes.</div>
+  <div class="tieback">Self-assessed brilliance is exactly the serukku Valluvar condemns.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;A fool who knows his foolishness is wise at least to that extent, but a fool who thinks himself wise is a fool indeed.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 63 (Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha says that self-awareness redeems a fool, but the conceit of wisdom seals his folly.</div>
+  <div class="tieback">This is the same definition: real folly is believing oneself wise.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Clever talking will not work salvation; how should philosophical instruction do it? Fools, though sinking lower and lower through their sins, believe themselves to be wise men.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra 6.10 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Mahavira mocks people who rely on fine words and doctrine without right conduct, and names as the mark of the fool his belief that he is wise.</div>
+  <div class="tieback">Valluvar defines folly as the conceit that says &#x27;we are wise&#x27;, and the Uttarādhyayana gives the same definition: the fool sinks while he believes himself wise.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;O Nanak! Everyone speaks of Him, each one wiser than the rest. … O Nanak! One who claims to know everything shall not be decorated in the world hereafter.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 5, Japji Sahib (pauri 21), Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In Japji Sahib Guru Nanak notes that everyone holds forth as wiser than the next, and warns that whoever claims to know everything will not be honoured hereafter.</div>
+  <div class="tieback">The Kural defines folly as the conceit that says &#x27;we are the wise ones&#x27;; Guru Nanak likewise names the claim to know everything as the mark that disgraces.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Arachne, a gifted weaver, boasts that her skill surpasses Minerva’s and refuses the goddess’s warning to be humble; she loses the contest of pride and is turned into a spider.</div>
+  <div class="cite">&mdash; Ovid, Metamorphoses 6 <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Her downfall comes from overrating herself and dismissing counsel.</div>
+  <div class="tieback">The pride that says ‘we are the wise ones’ is the folly Valluvar defines.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;For he knows nothing, and thinks that he knows. I neither know nor think that I know.&rdquo;</div>
+  <div class="cite">&mdash; Plato, Apology 21d (Jowett) <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Socrates finds that his only advantage over a reputed wise man is that he does not mistake ignorance for knowledge.</div>
+  <div class="tieback">The kural’s folly is the reputed wise man’s condition: claiming a wisdom he lacks.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">General Braddock spurns Native allies and is defeated at the Monongahela</div>
+  <div class="rle-meta">9 July 1755 &middot; Monongahela River, near present-day Pittsburgh, Pennsylvania, United States</div>
+  <div class="quote is-paraphrase">In 1755 General Edward Braddock led a British army trained in European parade-ground drill against the French at Fort Duquesne. He had very few Native American guides, a shortage sources link to his own treatment of the Native leaders he met, and he appears to have ignored intelligence on the French position offered through a Mohawk ally. On 9 July 1755 his advance column was attacked near the Monongahela River by a smaller French and Native force, more than half his men were killed or wounded, and Braddock was mortally wounded.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">The defeat kept the Ohio Valley in French hands for three more years and made Braddock a lasting example of a commander undone by confidence in his own methods.</div>
+  <div class="tieback">The kural defines folly as the arrogance that says we are the wise ones, and Braddock&#x27;s reliance on his own European ways over local knowledge led his army into disaster.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-85/" target="_blank" rel="noopener">Thirukkural Chapter 85: புல்லறிவாண்மை / Ignorance (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-085.html" target="_blank" rel="noopener">புல்லறிவாண்மை - அதிகாரம் 85 - திருக்குறள் (with Puliyur Kesigan, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://sacred-texts.com/hin/sbe15/sbe15011.htm" target="_blank" rel="noopener">Katha Upanishad, trans. F. Max Müller, Sacred Books of the East vol. 15</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">The JPS Tanakh: Gender-Sensitive Edition (Revised JPS, 2023)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10">Metamorphoses, Book VI (the myth of Arachne) (Ovid) <span class="tier">[primary source]</span></li>
+<li id="cite-11">Apology (Plato (recording Socrates)) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/edward-braddock" target="_blank" rel="noopener">Edward Braddock (Eugene Van Sickle)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.britannica.com/biography/Edward-Braddock" target="_blank" rel="noopener">Edward Braddock (Britannica Editors)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://www.battlefields.org/learn/articles/battle-monongahela-july-9-1755" target="_blank" rel="noopener">The Battle of the Monongahela, July 9, 1755 (American Battlefield Trust)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0843.html">&larr; Kural 843</a>
+  <a href="kural-0845.html">Kural 845 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-085.html">Ignorance of Fools</a>
+  <a class="skip-btn" href="kural-0851.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

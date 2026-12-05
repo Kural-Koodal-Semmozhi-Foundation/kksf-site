@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 393 — Learning | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 393</h1>
+<p class="adhikaram"><a href="adhikaram-040.html">Learning</a> &middot; Kalvi &middot; <span class="tamil">கல்வி</span></p>
+
+<div class="tamil-text">கண்ணுடையர் என்பவர் கற்றோர் முகத்திரண்டு
+புண்ணுடையர் கல்லா தவர்.</div>
+<div class="translit">Kannudaiyar enbavar katror mugaththirandu
+Punnudaiyar kallaa thavar.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Only educated people can truly be said to have eyes. People without learning just have two sores on their face.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Two holes in your face are not the same as seeing. If you never learn anything, your eyes look at the world but understand nothing. Valluvar says a person who learns has real eyes.</p>
+
+<h2 class="section">University</h2>
+<p>Continuing the eye metaphor of Kural 392, Valluvar reaches one of the harshest images in the chapter. The unlearned person&#x27;s eyes are புண் (pun), wounds or sores: openings in the face that do nothing and may even be painful. The contrast rests on the difference between physical sight and understanding. Kalaignar&#x27;s commentary draws the corollary that a learned person without physical sight still &#x27;has eyes&#x27;, while an unlearned person with sight does not. The rhetoric is deliberately provocative. It belongs to a statecraft section meant to push kings and citizens toward education, and the following chapter, Kallaamai (Ignorance), develops the same harshness. Similar contrasts between seeing eyes and a seeing mind run through the Gospels, the Qur&#x27;an and Plato.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">A famous verse of Bhartrhari&#x27;s Nitishataka says that a person without literature, music and the arts is a beast in plain sight, only lacking a tail and horns.</div>
+  <div class="cite">&mdash; <a href="https://www.hindisahityadarpan.in/2020/04/dhan-ki-teen-gatiyan-in-hindi.html" target="_blank" rel="noopener">Bhartrhari, Nitishataka (verse beginning “sāhitya-saṅgīta-kalā-vihīnaḥ”)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Bhartrhari, the Sanskrit poet-grammarian, uses shock imagery to insist that culture and learning are what make someone fully human.</div>
+  <div class="tieback">Same rhetorical strategy as the Kural: the unlearned person keeps an outwardly human form but lacks what that form is for, just as a face may carry &#x27;sores&#x27; instead of eyes.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Therefore speak I to them in parables: because they seeing see not; and hearing they hear not, neither do they understand.&rdquo;</div>
+  <div class="cite">&mdash; Matthew 13:13 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Jesus describes people whose eyes work perfectly but who still fail to perceive the truth in front of them.</div>
+  <div class="tieback">Like the Kural, it separates having eyes from truly seeing. Understanding is what turns sight into vision.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;For indeed, it is not eyes that are blinded, but blinded are the hearts which are within the breasts.&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 22:46 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur&#x27;an says that true blindness is in the heart and mind that fail to understand, not in the physical eyes.</div>
+  <div class="tieback">This strongly parallels the Kural: physical eyes do not count as sight without inner understanding.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;A brute is not sin-fearing, nor is an ignorant person pious.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Pirkei_Avot" target="_blank" rel="noopener">Pirkei Avot 2:5 (Kulp translation, Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Hillel teaches that a person with no learning at all (bur, &#x27;empty field&#x27;) cannot even reach basic moral seriousness, and an unlettered person cannot be truly pious.</div>
+  <div class="tieback">Like the Kural, it sees ignorance as a real deficiency in the person, not a neutral state. Its focus is on piety rather than &#x27;sight&#x27;.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;The man of little learning grows old like a bull. He grows only in bulk, but, his wisdom does not grow.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 152 (trans. Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha compares an unlearned person to an ox that gets bigger with age but never gets wiser.</div>
+  <div class="tieback">Like the Kural, it uses a blunt image to show that a body without learning is a diminished life.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;The saints have scriptures as their eyes; all the living beings have sense-organs as their eyes; the gods have clairvoyance as their eyes; and the Siddhas have eyes in every way.&rdquo;</div>
+  <div class="cite">&mdash; Pravacanasara III.234 (cf. III.233) (Kundakunda, tr. A.N. Upadhye; jainworld.com) <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Kundakunda ranks kinds of &#x27;eyes&#x27;. Ordinary beings see only with the senses, while the ascetic sees through scripture (agama-cakshu). The previous verse adds that a monk who lacks scriptural study &#x27;does not know his self&#x27;.</div>
+  <div class="tieback">Valluvar says only the learned truly have eyes, and the unlearned carry two sores in their face. Kundakunda likewise treats learning as the real eye and sense-sight as the lowest kind of seeing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Do not call them blind, who have no eyes in their face. They alone are blind, O Nanak, who wander away from their Lord and Master.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 954, Raag Raamkalee (Ramkali ki Vaar, salok), Guru Angad (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In a salok in Ramkali ki Vaar Guru Angad redefines blindness: the truly blind are not those without physical sight but those who have strayed from the Lord.</div>
+  <div class="tieback">The Kural says only the learned truly have eyes and the unlearned merely carry two sores on their face; Guru Angad makes the same move of denying that physical eyes are real sight.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In Sophocles&#x27; Oedipus the King, the blind prophet Tiresias sees the truth, while Oedipus, with perfect eyesight, is blind to who he is. When Oedipus finally understands, he puts out his own eyes.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0191" target="_blank" rel="noopener">Sophocles, Oedipus Tyrannus (esp. the Tiresias scene, lines 300–462, and the self-blinding)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">The tragedy is built on the reversal of sight and insight. The man with eyes cannot see, and the eyeless seer knows everything.</div>
+  <div class="tieback">This closely parallels the Kural. Eyes without understanding are useless or even wounds, and understanding is the real sight. Oedipus literally turns his eyes into wounds.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">In Plato&#x27;s Allegory of the Cave, prisoners watch shadows on a wall and take them for reality. Education is the painful turning of the soul toward the light, so that it finally sees what is real.</div>
+  <div class="cite">&mdash; Plato, Republic VII, 514a–518d <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Plato defines education not as putting sight into blind eyes but as turning the soul&#x27;s existing &#x27;eye&#x27; toward the truth.</div>
+  <div class="tieback">Like the Kural, Plato holds that the uneducated have eyes that do not truly see. Learning is what makes vision real.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Louis Braille devises a reading system for the blind</div>
+  <div class="rle-meta">1824 &middot; Royal Institute for Blind Youth, Paris, France</div>
+  <div class="quote is-paraphrase">Louis Braille, blinded as a small child, entered the Royal Institute for Blind Youth in Paris in 1819, where the library held only a few cumbersome books in embossed letters. Adapting a raised-dot system shown to the school by Charles Barbier, he worked out by the age of 15 a code of six-dot cells that blind people could read quickly with their fingertips and write with a simple tool. He published the system in 1829, and it was later adopted around the world.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Braille&#x27;s code gave blind people direct access to reading and writing, showing that the power to learn does not depend on physical sight.</div>
+  <div class="tieback">The kural says that only the learned truly have eyes, and Braille, who could not see, gave countless blind people those eyes of learning.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-40/" target="_blank" rel="noopener">Thirukkural Chapter 40: கல்வி / Learning (with commentaries by Mu. Varadarasan, Solomon Pappaiah, Kalaignar, Sivayogi Sivakumar)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/en/kural/adhigaram-040.html" target="_blank" rel="noopener">Learning: Adhigaram 40, Thirukkural</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.hindisahityadarpan.in/2020/04/dhan-ki-teen-gatiyan-in-hindi.html" target="_blank" rel="noopener">Bhartrhari, Nitishataka, v. 43 (dānaṃ bhogo nāśas tisro gatayo bhavanti vittasya)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Pirkei_Avot" target="_blank" rel="noopener">Pirkei Avot (Mishnah Yomit translation by Dr. Joshua Kulp)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8">Pravacanasāra of Ācārya Kundakunda <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0191" target="_blank" rel="noopener">Sophocles, Oedipus Tyrannus (the Tiresias scene, lines 300-462)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Republic, Book X (the Myth of Er) (Plato) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Louis-Braille" target="_blank" rel="noopener">Louis Braille</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.history.com/articles/louis-braille-reading-writing-system-blind" target="_blank" rel="noopener">How Louis Braille Invented a Reading and Writing System for the Blind (Dave Roos)</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0392.html">&larr; Kural 392</a>
+  <a href="kural-0394.html">Kural 394 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-040.html">Learning</a>
+  <a class="skip-btn" href="kural-0401.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

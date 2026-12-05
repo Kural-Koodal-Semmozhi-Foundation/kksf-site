@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 865 — The Might of Hatred | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 865</h1>
+<p class="adhikaram"><a href="adhikaram-087.html">The Might of Hatred</a> &middot; Pakai Maatchi &middot; <span class="tamil">பகை மாட்சி</span></p>
+
+<div class="tamil-text">வழிநோக்கான் வாய்ப்பன செய்யான் பழிநோக்கான்
+பண்பிலன் பற்றார்க்கு இனிது.</div>
+<div class="translit">Vazhinokkaan vaayppana seyyaan pazhinokkaan
+panbilan patraarkku inidhu.</div>
+
+<h2 class="section">Meaning</h2>
+<p>A person who does not look for the right way, does not do what is fitting, does not care about shame, and has no good character is a joy to their enemies.</p>
+
+<h2 class="section">Elementary</h2>
+<p>A kid who never reads the rules, doesn’t do his homework, doesn’t care if people think badly of him and isn’t kind is very easy for a rival to beat. His rival is actually happy to face him! Learning the right way and caring about your good name make you hard to beat.</p>
+
+<h2 class="section">University</h2>
+<p>Vazhi nokkaan (வழிநோக்கான்) is glossed by Parimelazhagar’s tradition, and by Puliyur Kesigan and Pappaiah, as one who does not study the treatises of right conduct (neethi nool); Varadarasanar and Kalaignar read it more broadly as not seeking the good path. Vaayppana seyyaan (வாய்ப்பன செய்யான்) is one who fails to do what those texts enjoin or what is fitting; pazhi nokkaan (பழிநோக்கான்) disregards blame or disgrace; panbilan (பண்பிலன்) lacks character. Patraar (பற்றார்) are ‘those who do not hold to him’, that is, enemies, and inidhu (இனிது, sweet) is deliberately ironic: such a man is a pleasure to fight. The sequence moves from knowledge to action to reputation to character. Text identical on ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">Krishna warns that one who casts aside the injunctions of scripture and acts on impulse attains neither perfection, nor happiness, nor the supreme goal, and therefore scripture should be one’s guide in what to do and what to avoid.</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad Gita 16.23-24</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The Gita insists that right action must be guided by authoritative teaching, not whim.</div>
+  <div class="tieback">Valluvar’s vazhi nokkaan and vaayppana seyyaan are exactly the man who ignores such guidance.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote is-paraphrase">Jesus compares the one who hears his sayings but does not do them to a foolish man who built his house on sand; when the storm came, it fell, and great was its fall.</div>
+  <div class="cite">&mdash; Matthew 7:26-27 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Knowing what is right without doing it leaves a person with no foundation in a crisis.</div>
+  <div class="tieback">The Kural’s man who neither seeks nor does what is fitting will likewise collapse when an enemy strikes.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote is-paraphrase">The Qur’an speaks of those who have hearts with which they do not understand, eyes with which they do not see and ears with which they do not hear, calling them heedless.</div>
+  <div class="cite">&mdash; Qur’an 7:179 <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The verse condemns people who possess every faculty for guidance but refuse to use it.</div>
+  <div class="tieback">Valluvar’s man who will not look to the right path is heedless in the same way.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">Hosea proclaims that the people are destroyed for lack of knowledge, because they have rejected knowledge and forgotten the teaching of their God.</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">Hosea 4:6 (Tanakh)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The prophet links national ruin directly to the neglect of instruction.</div>
+  <div class="tieback">As in the Kural, refusing to learn the right way leaves one open to destruction.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">The Dhammapada likens fine words not put into practice to a beautiful flower that has colour but no fragrance.</div>
+  <div class="cite">&mdash; Dhammapada 51 <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Teaching is fruitless unless it is lived.</div>
+  <div class="tieback">The Kural’s man who does not do what is fitting is all colour and no fragrance.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Benighted men of wrong faith, (though) they be renowned as heroes, exert themselves in a bad way, which will have, in all respects, evil consequences for them.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sūtrakṛtāṅga I.8.22 (tr. Hermann Jacobi, SBE 45, 1895; wisdomlib.org)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Sūtrakṛtāṅga contrasts the effort of those who lack right faith and follow a wrong path, which brings them only ruin, with the effort of the wise who follow the right path.</div>
+  <div class="tieback">The Kural says a man who does not look to the right path or do what is fitting delights his enemies, and the Jain verse likewise says that effort cut off from the right path brings about its own downfall.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Greed and sin are the king and prime minister; falsehood is the treasurer.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 468, Raag Aasaa, Asa di Vaar (salok, Guru Nanak) (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In the Asa di Vaar Guru Nanak pictures a corrupt age as a court in which greed rules, sin advises and falsehood keeps the treasury.</div>
+  <div class="tieback">The Kural says a ruler who ignores the right path, does what is unfitting, has no shame and no good character is a delight to his enemies; Guru Nanak pictures the same rule by vice in place of right conduct.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Hesiod says the best man is he who thinks things out for himself, the good man is he who listens to good advice, but the one who neither thinks for himself nor heeds another is useless.</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days 293-297</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Hesiod ranks people by how they relate to wisdom, and puts the one who ignores all counsel at the bottom.</div>
+  <div class="tieback">Valluvar’s man who does not look to the path is Hesiod’s useless man.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;Your enemy, wide awake, is constantly lying in wait to take advantage of your actions, and seeking to gain some hold on you, and keeping a constant patrol about your life …&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_capienda*.html" target="_blank" rel="noopener">Plutarch, Moralia, How to Profit by One&#x27;s Enemies (De capienda ex inimicis utilitate), ch. 3 (tr. F. C. Babbitt)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Plutarch says an enemy watches every action for a fault to seize on, and he urges that this watchfulness be turned to profit by living so carefully that the enemy finds nothing to use.</div>
+  <div class="tieback">Read from the other side, Plutarch&#x27;s point matches the Kural&#x27;s: a person who neglects right conduct, propriety and shame hands his watching enemies exactly what they want.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Honorius refuses terms and Alaric sacks Rome</div>
+  <div class="rle-meta">408-410 &middot; Ravenna and Rome, Italy</div>
+  <div class="quote is-paraphrase">The Western Roman emperor Honorius, based in Ravenna, had his leading general Stilicho arrested and executed in 408, after which many soldiers of barbarian origin defected to the Visigothic leader Alaric. Honorius repeatedly refused Alaric&#x27;s demands during sieges of Rome in 408 and 409. In August 410 Alaric&#x27;s forces entered Rome, which had not been taken by a foreign enemy for nearly 800 years, and occupied it for three days.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">An emperor who removed his ablest defender and would neither fight effectively nor negotiate gave his enemy an opportunity it could hardly have hoped for.</div>
+  <div class="tieback">The kural says one who does not follow the right path, does not do what is fitting and has no care for disgrace is a delight to his enemies, and Honorius&#x27;s conduct handed Alaric the city.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-87/" target="_blank" rel="noopener">Thirukkural Chapter 87: பகைமாட்சி / The Might of Hatred, kurals 861-870 (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-087.html" target="_blank" rel="noopener">பகைமாட்சி - அதிகாரம் 87 - திருக்குறள் (with Puliyur Kesigan, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad-gita As It Is (A.C. Bhaktivedanta Swami Prabhupada)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, composite of standard English translations <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sūtrakṛtāṅga (Sutrakritanga)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days, translated by Hugh G. Evelyn-White (Loeb Classical Library, 1914)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_capienda*.html" target="_blank" rel="noopener">How to Profit by One&#x27;s Enemies (De capienda ex inimicis utilitate), Moralia vol. II (Plutarch)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Honorius-Roman-emperor" target="_blank" rel="noopener">Honorius</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.britannica.com/biography/Alaric" target="_blank" rel="noopener">Alaric</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://www.worldhistory.org/article/1449/sack-of-rome-410-ce/" target="_blank" rel="noopener">Sack of Rome 410 CE</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0864.html">&larr; Kural 864</a>
+  <a href="kural-0866.html">Kural 866 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-087.html">The Might of Hatred</a>
+  <a class="skip-btn" href="kural-0871.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

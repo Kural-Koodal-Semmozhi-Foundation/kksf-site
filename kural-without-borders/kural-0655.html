@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 655 — Purity in Execution | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 655</h1>
+<p class="adhikaram"><a href="adhikaram-066.html">Purity in Execution</a> &middot; Vinaithooymai &middot; <span class="tamil">வினைத்தூய்மை</span></p>
+
+<div class="tamil-text">எற்றென்று இரங்குவ செய்யற்க செய்வானேல்
+மற்றன்ன செய்யாமை நன்று.</div>
+<div class="translit">Etrendru iranguva seyyarka seyvaanel
+Matranna seyyaamai nandru.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Do not do anything that will later make you cry, &#x27;What have I done!&#x27; And if you have already done such a thing, it is best not to do it again.</p>
+
+<h2 class="section">Elementary</h2>
+<p>If you ever do something that makes you think ‘Oh no, why did I do that?’, the best thing is to learn from it and never do it again. Even better is to stop and think first, so you don’t have to feel that way at all.</p>
+
+<h2 class="section">University</h2>
+<p>Eṟṟu eṉṟu is an exclamation of dismay (‘what is this!’), and iraṅkuva are deeds one will afterwards lament. The first line forbids such deeds, and the second deals with the case where one has already done one. Here the commentaries split. Mu. Varadarasanar, Solomon Pappaiah and Kalaignar read maṟṟu aṉṉa ceyyāmai as ‘not doing such things again’, so repentance means not repeating the fault. The older reading, kept in the Drew-Lazarus prose explanation printed with Pope (‘it were good that he grieved not’) and in Puliyur Kesikan, takes aṉṉa ceyyāmai as ‘not doing that (grieving) again’: a minister should not waste himself in useless regret. This reading is usually traced to Parimelazhagar. The text also varies: ytamizh.com and thirukkural.net read செய்வானேல் (‘if he does’), while thirukkural-thamizh.org prints செய்வானேன், probably a typographical variant, since the conditional -ēl is needed for the sense.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">Manu teaches that a person who has done a blameworthy deed, knowingly or not, and wishes to be freed from it, must not commit it a second time, and that the resolve ‘I will not do so again’ purifies him.</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/hinduism/book/manusmriti-with-the-commentary-of-medhatithi/d/doc199855.html" target="_blank" rel="noopener">Manusmriti 11.231-232 (trans. G. Bühler)</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">In the Laws of Manu, the heart of expiation is sincere regret together with a firm resolve never to repeat the deed.</div>
+  <div class="tieback">This matches the majority reading of the second line: if one has erred, the good course is never to repeat it.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Neither do I condemn thee: go, and sin no more.&rdquo;</div>
+  <div class="cite">&mdash; John 8:11 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Jesus sends away the woman taken in adultery without condemning her, but tells her not to repeat the sin.</div>
+  <div class="tieback">This is the same two-step logic as the Kural’s second line: once a wrong is done, the good is never to do it again.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And those who, when they commit an immorality or wrong themselves [by transgression], remember Allah and seek forgiveness for their sins - and who can forgive sins except Allah? - and [who] do not persist in what they have done while they know.&rdquo;</div>
+  <div class="cite">&mdash; Quran 3:135 (Sahih International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Quran praises those who, after doing wrong, turn back to God and do not persist in the wrong.</div>
+  <div class="tieback">‘Do not persist’ is exactly the Kural’s counsel after a regrettable deed.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">Maimonides defines complete repentance as the sinner abandoning the sin, removing it from his thoughts and resolving never to do it again, so firmly that God can testify he will not return to it.</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Mishneh_Torah,_Repentance.5.2" target="_blank" rel="noopener">Maimonides, Mishneh Torah, Hilkhot Teshuvah 2:1-2</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">In the Laws of Repentance, the proof of teshuvah is facing the same situation and not repeating the sin.</div>
+  <div class="tieback">Maimonides spells out the Kural’s second line as a full theory of repentance.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Should a person commit evil, let him not do it again and again. Let him not find pleasure therein, for painful is the accumulation of evil.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 117 (trans. Buddharakkhita) <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Dhammapada accepts that people may fall into wrong but insists they must not repeat it or take pleasure in it.</div>
+  <div class="tieback">This is almost a word-for-word match for the second line of the Kural in its common reading.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;He should not be angry with them nor do them any harm, nor say a single hard word to them, but he should promise not to commit the same sin again; for this is better than to do wrong.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sūtrakṛtāṅga I.14.9 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">When a monk is corrected for a fault, the Sutrakritanga tells him to accept it calmly and promise not to commit the same sin again.</div>
+  <div class="tieback">The kural says to avoid deeds one will regret and, if one has done one, not to do the like again; the Jain verse makes exactly that promise of non-repetition the right response to a fault.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Acting in egotism, so very many have died. After making mistakes, they later repent and regret.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 109, Raag Maajh, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Guru Nanak observes that deeds done from haumai (ego) end in regret and repentance afterwards.</div>
+  <div class="tieback">The Kural warns against doing anything that will later make one cry out in regret; Guru Nanak traces such regret to deeds done in egotism.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In Sophocles’ play, Ajax, maddened by Athena, slaughters cattle believing them to be the Greek chiefs; on waking and seeing what he has done, he is overwhelmed with shame and despair.</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Sophocles/ajax.html" target="_blank" rel="noopener">Sophocles, Ajax</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">The tragedy dwells on the horror of recognising a deed that cannot be undone.</div>
+  <div class="tieback">Ajax’s awakening is the ‘what have I done!’ moment that the Kural tells us to avoid by never acting that way to begin with.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Spinoza holds that repentance is not a virtue and does not arise from reason; one who repents of a deed is twice unhappy or weak, first in the deed and then in the sorrow.</div>
+  <div class="cite">&mdash; Spinoza, Ethics IV, Proposition 54 <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">For Spinoza, useless grief over past actions only adds a second weakness to the first.</div>
+  <div class="tieback">This supports the older commentarial reading of the second line, that a minister who has erred should not waste himself in grieving.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Canada apologises to Japanese Canadians and pledges &#x27;never again&#x27;</div>
+  <div class="rle-meta">22 September 1988 &middot; Ottawa, Canada</div>
+  <div class="quote is-paraphrase">During and after the Second World War, about 22,000 Japanese Canadians were uprooted from their homes, interned or sent to work camps, and had their property confiscated and sold, though not one was charged with disloyalty. On 22 September 1988 Prime Minister Brian Mulroney and Art Miki of the National Association of Japanese Canadians signed the Redress Agreement, and Mulroney apologised in the House of Commons, pledging that the government would ensure, to the limits of its powers, that such injustice would never occur again. The settlement included 21,000 dollars for each survivor and funds to create the Canadian Race Relations Foundation.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">The government acknowledged a wrong that its predecessors had committed and created an institution meant to keep such discrimination from happening again.</div>
+  <div class="tieback">The kural says to avoid deeds that one will later lament, and if such a deed has been done, not to do the like again, and Canada&#x27;s apology joined that admission of regret to a formal pledge against repetition.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-66/" target="_blank" rel="noopener">Thirukkural Chapter 66: வினைத்தூய்மை / Purity in Action (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-066.html" target="_blank" rel="noopener">வினைத்தூய்மை - அதிகாரம் 66 (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah and Mu. Karunanidhi commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="http://thirukkural-thamizh.org/html/A066.html" target="_blank" rel="noopener">66. வினைத்தூய்மை (Thirukkural, sandhi-joined text)</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://www.wisdomlib.org/hinduism/book/manusmriti-with-the-commentary-of-medhatithi/d/doc199855.html" target="_blank" rel="noopener">The Laws of Manu (Manusmṛti), translated by Georg Bühler, Sacred Books of the East vol. 25 (Oxford, 1886)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.sefaria.org/Mishneh_Torah,_Repentance.5.2" target="_blank" rel="noopener">Maimonides, Mishneh Torah, Laws of Repentance 5:2</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sūtrakṛtāṅga (Sutrakritanga)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://classics.mit.edu/Sophocles/ajax.html" target="_blank" rel="noopener">Sophocles, Ajax</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12">Ethics, Part IV-V (Baruch Spinoza) <span class="tier">[primary source]</span></li>
+<li id="cite-13"><a href="https://www.cbc.ca/archives/government-apologizes-to-japanese-canadians-in-1988-1.4680546" target="_blank" rel="noopener">Government apologizes to Japanese Canadians in 1988</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://crrf-fcrr.ca/2020/10/24th-anniversary-of-the-proclamation-of-the-canadian-race-relations-foundation-act/" target="_blank" rel="noopener">24th Anniversary of the Proclamation of the Canadian Race Relations Foundation Act</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0654.html">&larr; Kural 654</a>
+  <a href="kural-0656.html">Kural 656 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-066.html">Purity in Execution</a>
+  <a class="skip-btn" href="kural-0661.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

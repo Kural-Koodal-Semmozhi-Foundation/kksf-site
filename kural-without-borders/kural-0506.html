@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 506 — Selection and Confidence | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 506</h1>
+<p class="adhikaram"><a href="adhikaram-051.html">Selection and Confidence</a> &middot; Therindhu Thelithal &middot; <span class="tamil">தெரிந்து தெளிதல்</span></p>
+
+<div class="tamil-text">அற்றாரைத் தேறுதல் ஓம்புக மற்றவர்
+பற்றிலர் நாணார் பழி.</div>
+<div class="translit">Atraaraith thaerudhal ombuga matravar
+Patrilar naanaar pazhi.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Do not trust people who have no family or community ties. With no one to answer to, they feel no shame about doing wrong.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Why do people usually behave well? Partly because they don’t want to let down their family, friends and neighbours. Someone who doesn’t care about anyone might not care if they get in trouble either. So the Kural says: be careful before trusting someone who has no one they care about.</p>
+
+<h2 class="section">University</h2>
+<p>அற்றார் means ‘those who are cut off’; the standard commentary (followed by Varadarasan, Pappaiah and Pope) takes it as those without kin (சுற்றம்), who are therefore பற்றிலர், without attachments, and so நாணார் பழி, unashamed of blame. The reasoning links back to 502: shame works through the people whose opinion one values, so someone with no such bonds has no brake. Kalaignar reads அற்றார் as the unprincipled (நெறியற்றவர்), and Sivayogi Sivakumar reverses the sense, reading it as a call to raise up those who have nothing, a reading at odds with the chapter’s context. ஓம்புக here means ‘guard against, avoid’. Both sources agree on the text.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;Let him appoint seven or eight ministers whose ancestors have been royal servants, who are versed in the sciences, heroes skilled in the use of weapons and descended from (noble) families and who have been tried.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/hin/manu/manu02.htm" target="_blank" rel="noopener">Manusmṛti 7.54 (trans. G. Bühler, SBE 25)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Manu tells the king to choose ministers with deep hereditary ties to the court and to noble families, and who have been tested.</div>
+  <div class="tieback">Ministers rooted in family and loyalty are the opposite of the unattached people the Kural warns against.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;One that ruleth well his own house, having his children in subjection with all gravity; (For if a man know not how to rule his own house, how shall he take care of the church of God?)&rdquo;</div>
+  <div class="cite">&mdash; 1 Timothy 3:4-5 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Paul makes a man’s care for his own household a qualification for leading the church.</div>
+  <div class="tieback">Family bonds, well kept, show the kind of person who can be trusted with more.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote is-paraphrase">The Prophet taught that the best of people are those who are best to their families, adding that he was the best of them to his own family.</div>
+  <div class="cite">&mdash; <a href="https://sunnah.com/tirmidhi:3895" target="_blank" rel="noopener">Jami‘ at-Tirmidhi 3895</a> <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">A person’s treatment of kin is presented as a measure of goodness.</div>
+  <div class="tieback">The Kural likewise reads a person’s bonds with kin as evidence of trustworthiness.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;…one from among thy brethren shalt thou set king over thee; thou mayest not put a foreigner over thee, who is not thy brother.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">Deuteronomy 17:15 (JPS 1917)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Torah requires Israel’s king to be one of their own kin, bound to the people he rules.</div>
+  <div class="tieback">Authority goes to someone with ties to the community, as the Kural advises.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">In the Rhinoceros Horn discourse the Buddha praises the renunciant who drops all ties of children, wife, parents, wealth and kin and wanders alone like a rhinoceros horn.</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.03.than.html" target="_blank" rel="noopener">Sutta Nipāta 1.3, Khaggavisāṇa Sutta</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">For the seeker of liberation, freedom from attachment is an ideal, not a danger.</div>
+  <div class="tieback">This is a contrast: the Kural is speaking of state service, where the unattached lack the social brake of shame.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;He who has given up his former connections (with his parents, &amp;c.), with his kinsmen and relations, and who is not given to pleasure, him we call a Brâhmana.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 25.29 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">For the Jain monastic ideal, cutting ties with kin is a mark of spiritual worth rather than of untrustworthiness.</div>
+  <div class="tieback">The kural distrusts those without kin because they have nothing binding them to shame; Jainism honours the monk who has deliberately given up kin, an honest contrast in values, though it presumes he is bound instead by his vows.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Kabeer, do not associate with the faithless cynics; run far away from them.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 1371, Salok Bhagat Kabir (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Kabir warns against keeping company with the saakat, the person cut off from God, because such a one has no inner bond to hold him back from wrong.</div>
+  <div class="tieback">The Kural says not to trust those who are cut off from all ties, since without attachments they feel no shame; Kabir likewise warns against relying on those cut off from the bond that restrains.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Nestor warns the Achaean chiefs that a man who loves the horror of civil strife is clanless, lawless and hearthless (aphrētōr, athemistos, anestios).</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad 9.63-64</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Homer groups being without clan, without law and without hearth as the marks of a dangerous man.</div>
+  <div class="tieback">Being without kin and without restraint go together, just as the Kural says.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Aristotle argues that man is by nature a political animal, and that one who is by nature without a city is either a bad man or above humanity, like the ‘tribeless, lawless, hearthless one’ Homer condemns.</div>
+  <div class="cite">&mdash; <a href="http://classics.mit.edu/Aristotle/politics.1.one.html" target="_blank" rel="noopener">Aristotle, Politics 1.2 (1253a)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">For Aristotle, ties to household and city are what make ethical life possible.</div>
+  <div class="tieback">The rootless person, lacking these ties, is the one the Kural warns us not to trust.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">The Praetorian Guard sells its support to Didius Julianus</div>
+  <div class="rle-meta">March 193 CE &middot; Rome, Roman Empire (now Italy)</div>
+  <div class="quote is-paraphrase">After the Praetorian Guard killed the emperor Pertinax in 193, two men sought its backing for the throne, and the wealthy senator Didius Julianus won by promising the soldiers the larger cash payment. The Guard then proclaimed him emperor. Julianus ruled only about two months before he was deposed when Septimius Severus marched on Rome.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Soldiers whose loyalty was tied to no ruler and no community gave the empire to whoever paid most, with no apparent concern for the disgrace.</div>
+  <div class="tieback">The kural warns against trusting people with no ties, since having no attachments they feel no shame at blame, and the Guard&#x27;s sale of its support is a stark case.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-51/" target="_blank" rel="noopener">தெரிந்துதெளிதல் / Selection and Confidence, Chapter 51 (Kurals 501-510) with commentaries</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-051.html" target="_blank" rel="noopener">தெரிந்து தெளிதல் - அதிகாரம் 51 - திருக்குறள்</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://sacred-texts.com/hin/manu/manu02.htm" target="_blank" rel="noopener">The Laws of Manu, tr. Georg Bühler (Sacred Books of the East, vol. 25, 1886)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5"><a href="https://sunnah.com/tirmidhi:3895" target="_blank" rel="noopener">Jami` at-Tirmidhi 3895 — &#x27;The best of you is the best to his wives&#x27; (Chapters on Virtues; graded Sahih by Darussalam)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.03.than.html" target="_blank" rel="noopener">Sutta Nipāta 1.3, Khaggavisāṇa Sutta (The Rhinoceros Horn)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad, Book 21, translated by A. T. Murray (Loeb Classical Library, 1924)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="http://classics.mit.edu/Aristotle/politics.1.one.html" target="_blank" rel="noopener">Aristotle, Politics, Book I, trans. Benjamin Jowett</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Didius-Julianus" target="_blank" rel="noopener">Didius Julianus (The Editors of Encyclopaedia Britannica)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.worldhistory.org/Didius_Julianus/" target="_blank" rel="noopener">Didius Julianus</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0505.html">&larr; Kural 505</a>
+  <a href="kural-0507.html">Kural 507 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-051.html">Selection and Confidence</a>
+  <a class="skip-btn" href="kural-0511.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

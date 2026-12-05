@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 711 — The Knowledge of the Council Chamber | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 711</h1>
+<p class="adhikaram"><a href="adhikaram-072.html">The Knowledge of the Council Chamber</a> &middot; Avaiyarithal &middot; <span class="tamil">அவையறிதல்</span></p>
+
+<div class="tamil-text">அவையறிந்து ஆராய்ந்து சொல்லுக சொல்லின்
+தொகையறிந்த தூய்மை யவர்.</div>
+<div class="translit">Avaiyarindhu aaraaindhu solluka sollin
+Thokaiyarindha thooimai yavar.</div>
+
+<h2 class="section">Meaning</h2>
+<p>People with pure minds who know words well should first understand the group they are speaking to, and then speak with care.</p>
+
+<h2 class="section">Elementary</h2>
+<p>You talk one way to your baby cousin, another way to your friends, and another way to your teacher. A good speaker first looks at who is listening, then picks the right words for them.</p>
+
+<h2 class="section">University</h2>
+<p>The chapter opens by making knowledge of the audience (avai, the assembly or council) a precondition of speech: avaiyarindhu (having known the assembly) comes before aaraaindhu (having deliberated) and solluka (let them speak). Parimelazhagar explains that assemblies are of three grades relative to the speaker, those superior, equal, and inferior in learning (mikkaar, oththaar, thaazhndhaar), and the rest of the chapter works through how to behave before each. Sollin thokai (the aggregate of words) is glossed in the commentarial tradition, and in Solomon Pappaiah’s modern paraphrase, as the three kinds of expressive word: direct (senjol), figurative (ilakkanai-chol), and suggestive (kurippu-chol). Thooimai (purity) is a moral term, not a stylistic one: the speaker must not use this command of language to deceive the hearers. The ytamizh.com and thirukkural.net texts print the first word as “அவையறிநது”, an evident typing slip; the sandhi-joined text “அவையறிந் தாராய்ந்து” confirms the reading அவையறிந்து ஆராய்ந்து.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;He who desireth to obtain a knowledge of the customs of different countries, and also the languages of different nations, and of the usages of different orders of men, knoweth at once all that is high and low.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sacred-texts.com/hin/m05/m05033.htm" target="_blank" rel="noopener">Mahabharata, Udyoga Parva, Section 33 (Vidura Niti), trans. K. M. Ganguli</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Vidura tells King Dhritarashtra that a wise man studies how different peoples and classes speak and behave, and so understands everyone from the highest to the lowest.</div>
+  <div class="tieback">Knowing “the usages of different orders of men” is exactly the knowledge of the assembly that the Kural requires before a person speaks.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man.&rdquo;</div>
+  <div class="cite">&mdash; Colossians 4:6 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Paul tells the Colossians that their speech should be gracious and carefully seasoned, so that they can give each person the answer that fits that person.</div>
+  <div class="tieback">“How ye ought to answer every man” is the Kural’s point: fit your words to the particular hearer.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;You should preach to the people according to their mental caliber so that they may not convey wrong things about Allah and His Messenger.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sunnah.com/bukhari:127" target="_blank" rel="noopener">Sahih al-Bukhari 127 (saying of Ali)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Ali ibn Abi Talib warned teachers to speak to people at the level they can understand, so that they do not misunderstand what they hear and then spread wrong ideas. Bukhari places it under the heading of choosing some people rather than others for certain teachings.</div>
+  <div class="tieback">Ali’s rule, speak according to the listener’s capacity, is the Kural’s rule of knowing the assembly before you speak.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;A word fitly spoken is like apples of gold in pictures of silver.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 25:11 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The proverb praises a word that fits its setting. The Hebrew phrase behind “fitly” suggests a word spoken in the right circumstances.</div>
+  <div class="tieback">The Kural’s speaker who first studies the assembly is trying to produce exactly this fitting word.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">In the Lotus Sutra the Buddha explains that he teaches through skillful means (upaya), shaping his teaching with many kinds of explanations, parables, and stories to suit the different dispositions and capacities of the beings he addresses.</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/bud/lotus/lot02.htm" target="_blank" rel="noopener">Saddharma-pundarika (Lotus Sutra), Chapter 2 ‘Skilfulness’, trans. H. Kern</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Mahayana tradition holds that the Buddha adjusted how he taught to the understanding of each audience, while the truth being taught stayed the same.</div>
+  <div class="tieback">Skillful means is the Buddhist form of the Kural’s rule: understand the listeners first, then choose your words.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;(If the pupil does not understand his short explanation), he should explain at greater length. When the pupil has heard it, he will correctly understand the Truth.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sūtrakṛtāṅga I.14.24 (cf. I.14.23) (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Sutrakritanga tells the preaching monk to fit his explanation to the hearer: briefly at first, then at greater length if the listener needs it, and never with long-winded explanations of difficult passages (1.14.23).</div>
+  <div class="tieback">Like the Kural, it makes judging the audience a precondition of speaking well, so that words are weighed to suit those who hear them.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Those words are acceptable, which, when spoken, bring honor.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 15, Sri Raag, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Nanak makes the worth of speech depend on its effect: only words that bring honour are approved.</div>
+  <div class="tieback">The Kural asks the clean-minded speaker to weigh his words before speaking; Guru Nanak likewise says speech must be weighed by whether it brings honour.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">When the Greek army rushes for the ships in Iliad Book 2, Odysseus goes through the camp. To every chieftain he speaks courteously and reasons with him, but to every common soldier he speaks sharply and orders him back to his place.</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Homer/iliad.3.iii.html" target="_blank" rel="noopener">Homer, Iliad 2.188-206 (trans. Samuel Butler)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Homer shows Odysseus, the master speaker, instantly changing his manner of speech according to the rank of the person in front of him.</div>
+  <div class="tieback">Odysseus reads each audience before he speaks, which is the skill this kural asks for.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;Rhetoric may be defined as the faculty of observing in any given case the available means of persuasion.&rdquo;</div>
+  <div class="cite">&mdash; <a href="http://classics.mit.edu/Aristotle/rhetoric.html" target="_blank" rel="noopener">Aristotle, Rhetoric 1.2 (trans. W. Rhys Roberts)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Aristotle defines rhetoric as the skill of seeing what will persuade in each particular case. In the same chapter he says that persuasion depends partly on putting the hearers into the right frame of mind.</div>
+  <div class="tieback">“In any given case” captures the Kural’s demand to study this particular assembly before speaking.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">John F. Kennedy addresses the Greater Houston Ministerial Association</div>
+  <div class="rle-meta">12 September 1960 &middot; Rice Hotel, Houston, Texas, United States</div>
+  <div class="quote is-paraphrase">During the 1960 presidential campaign, Senator John F. Kennedy spoke to the Greater Houston Ministerial Association, a gathering of clergy, at the Rice Hotel in Houston, to address concerns about his Catholic faith, noting that no Catholic had ever been elected president. He set out his support for religious tolerance and the absolute separation of church and state, said he was not the Catholic candidate for president but the Democratic Party&#x27;s candidate who happened also to be a Catholic, and asked to be judged on his record of fourteen years in Congress. He then took questions from the ministers.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Kennedy chose his audience deliberately and spoke directly to the doubts that this particular assembly of clergy held about him.</div>
+  <div class="tieback">The kural asks speakers to understand the assembly in front of them before weighing their words, and Kennedy shaped his address precisely to the concerns of the ministers he faced.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-72/" target="_blank" rel="noopener">Thirukkural Chapter 72: அவையறிதல் / The Knowledge of the Council Chamber (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-072.html" target="_blank" rel="noopener">அவையறிதல் - அதிகாரம் 72 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah and Mu. Karunanidhi commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="http://thirukkural-thamizh.org/html/A072.html" target="_blank" rel="noopener">72. அவையறிதல் (அவையின் தன்மை அறிந்து பேசுதல்) — Thirukkural, sandhi-joined text</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://www.sacred-texts.com/hin/m05/m05033.htm" target="_blank" rel="noopener">The Mahabharata, Book 5: Udyoga Parva, Section XXXIII (Vidura Niti; trans. Kisari Mohan Ganguli)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://sunnah.com/bukhari:127" target="_blank" rel="noopener">Sahih al-Bukhari, Book of Knowledge, Hadith 127</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://sacred-texts.com/bud/lotus/lot02.htm" target="_blank" rel="noopener">The Saddharma-Pundarîka, or The Lotus of the True Law, Chapter 2 ‘Skilfulness’, trans. H. Kern (Sacred Books of the East, vol. 21, 1884)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sūtrakṛtāṅga (Sutrakritanga)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://classics.mit.edu/Homer/iliad.3.iii.html" target="_blank" rel="noopener">Homer, The Iliad, tr. Samuel Butler</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="http://classics.mit.edu/Aristotle/rhetoric.html" target="_blank" rel="noopener">Aristotle, Rhetoric</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.jfklibrary.org/asset-viewer/archives/jfksen-0911-027" target="_blank" rel="noopener">Greater Houston Ministerial Association, Rice Hotel, Houston, Texas, 12 September 1960 (JFKSEN-0911-027) (John F. Kennedy Presidential Library and Museum)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-13"><a href="https://millercenter.org/the-presidency/presidential-speeches/september-12-1960-address-greater-houston-ministerial" target="_blank" rel="noopener">September 12, 1960: Address to the Greater Houston Ministerial Association (Miller Center)</a> <span class="tier">[primary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0710.html">&larr; Kural 710</a>
+  <a href="kural-0712.html">Kural 712 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-072.html">The Knowledge of the Council Chamber</a>
+  <a class="skip-btn" href="kural-0721.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

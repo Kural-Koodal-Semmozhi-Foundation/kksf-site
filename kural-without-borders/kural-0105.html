@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 105 — Gratitude Recognition | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 105</h1>
+<p class="adhikaram"><a href="adhikaram-011.html">Gratitude Recognition</a> &middot; Seynnanri Arithal &middot; <span class="tamil">செய்ந்நன்றி அறிதல்</span></p>
+
+<div class="tamil-text">உதவி வரைத்தன்று உதவி உதவி
+செயப்பட்டார் சால்பின் வரைத்து.</div>
+<div class="translit">Udhavi varaiththandru udhavi udhavi
+Seyappattaar saalbin varaiththu.</div>
+
+<h2 class="section">Meaning</h2>
+<p>The worth of help is not measured by the help itself. It is measured by the goodness of the person who receives it.</p>
+
+<h2 class="section">Elementary</h2>
+<p>If a friend gives you a small gift, how much you give back is not just about the size of their gift. It is about what kind of person you are. A really good-hearted person gives back even more than they got.</p>
+
+<h2 class="section">University</h2>
+<p>Built on a fourfold repetition of உதவி (help), the couplet admits two readings. Parimelazhagar, followed by Mu. Varadarasan and Solomon Pappaiah, takes the first உதவி as the return-favour: requital is not bounded by the size of the original help but by the சால்பு (nobility, fullness of character) of the one who was helped, so a noble recipient repays abundantly. Kalaignar reads it evaluatively: the value of a help is assessed according to the recipient&#x27;s worth. Both readings converge on the claim that gratitude measures the recipient rather than balancing a ledger, linking this chapter to the later chapter on சான்றாண்மை (perfect character). Aristotle frames the same dispute, whether to measure a service by its utility to the receiver or by the benevolence of the giver (Nicomachean Ethics 8.13), and Cicero, citing Hesiod, urges us to imitate fertile fields that return more than they receive (De Officiis 1.48).</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">In the Bhagavata Purana, Krishna&#x27;s poor boyhood friend Sudama visits him bringing only a handful of flattened rice. Krishna eats it with delight, and Sudama returns home to find his hut transformed into a palace; the return is measured by Krishna&#x27;s greatness, not by the rice.</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/sb/10/81/" target="_blank" rel="noopener">Bhagavata Purana 10.80-81</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">A poor friend gave Krishna a tiny gift, and Krishna repaid it with far more than it was &#x27;worth&#x27; because of who Krishna is.</div>
+  <div class="tieback">The repayment matched the giver-back&#x27;s own greatness, not the size of the help, which is the Kural&#x27;s point about சால்பு.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Give, and it shall be given unto you; good measure, pressed down, and shaken together, and running over, shall men give into your bosom. For with the same measure that ye mete withal it shall be measured to you again.&rdquo;</div>
+  <div class="cite">&mdash; Luke 6:38 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Jesus promises that generosity returns in overflowing measure, pressed down and running over.</div>
+  <div class="tieback">The return is not limited to the original amount but overflows, much as the Kural says a noble recipient&#x27;s requital is not bounded by the original help.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And when you are greeted with a greeting, greet [in return] with one better than it or [at least] return it [in a like manner]. Indeed, Allah is ever, over all things, an Accountant.&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 4:86 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur&#x27;an tells believers to answer a greeting with a better one, or at least an equal one.</div>
+  <div class="tieback">A good person&#x27;s response is set by their own goodness and aims higher than what they received, the Kural&#x27;s standard for repaying help.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;And he said unto his daughters, And where is he? why is it that ye have left the man? call him, that he may eat bread.&rdquo;</div>
+  <div class="cite">&mdash; Exodus 2:20 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">When the fugitive Moses drove off shepherds who were bullying Jethro&#x27;s daughters at a well, Jethro scolded them for not bringing the stranger home; he took Moses in and later gave him his daughter in marriage.</div>
+  <div class="tieback">One act of help at a well was repaid with a home and a family, a return set by Jethro&#x27;s generosity rather than by the size of the favour.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;A person of integrity is grateful &amp; thankful. This gratitude, this thankfulness, is advocated by civil people. It is entirely on the level of people of integrity.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/an/an02/an02.031.than.html" target="_blank" rel="noopener">Anguttara Nikaya 2.31 (Kataññu Sutta, Thanissaro Bhikkhu trans.)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Buddha teaches that gratitude is what marks a person of integrity, while ingratitude marks a person without it.</div>
+  <div class="tieback">Like the Kural, it makes the way we respond to help a measure of our own character.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Krtajna : Grateful.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://jainworld.jainworld.com/jainbooks/antiquity/ethcjain.htm" target="_blank" rel="noopener">Hemacandra, Yogaśāstra, list of 35 qualities of the ideal śrāvaka, no. 28, as rendered in Vilas A. Sangave, &#x27;Prescription of Ethical Code&#x27; (jainworld.com)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Hemacandra&#x27;s list of thirty-five qualities of the ideal Jain householder includes kṛtajña, literally &#x27;one who knows what has been done (for him)&#x27;, alongside being ready to serve others and supporting dependents.</div>
+  <div class="tieback">Jain householder ethics treats gratitude as part of a person&#x27;s settled character, which matches Valluvar&#x27;s claim that the worth of a requital depends on the nobility of the one who received the help.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote is-paraphrase">Sikh tradition remembers that Amar Das, already an old man, became a disciple of Guru Angad and served him with extraordinary devotion for over a decade, fetching water before dawn and serving in the community kitchen; his humble service led Guru Angad to name him the third Guru in 1552.</div>
+  <div class="cite">&mdash; <a href="https://en.wikipedia.org/wiki/Guru_Amar_Das" target="_blank" rel="noopener">Wikipedia, &#x27;Guru Amar Das&#x27; (paraphrase of traditional accounts)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The episode shows a disciple whose response to the grace he received was measured not by any calculation but by the depth of his own devotion.</div>
+  <div class="tieback">It illustrates the Kural&#x27;s claim that the return for a benefit is bounded by the nobility of the one who received it rather than by the size of the benefit.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Hesiod advises taking fair measure from a neighbour and paying it back fairly with the same measure, or better if you are able, so that you may find him reliable when you are in need again.</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days 349-351 (H. G. Evelyn-White trans.)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">The old Greek poet tells farmers to repay what a neighbour lent them with at least as much, and more if they can.</div>
+  <div class="tieback">Repaying &#x27;better if you can&#x27; makes the requital depend on the character and ability of the recipient, as in the Kural.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;But if, as Hesiod bids, one is to repay with interest, if possible, what one has borrowed in time of need, what, pray, ought we to do when challenged by an unsought kindness? Shall we not imitate the fruitful fields, which return more than they receive?&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2007.01.0048" target="_blank" rel="noopener">Cicero, De Officiis 1.48 (Walter Miller trans., Loeb 1913)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Cicero says that if we repay loans with interest, we should repay an unasked-for kindness even more generously, like good soil that gives back more than was sown.</div>
+  <div class="tieback">A good person&#x27;s requital overflows the original favour, just as the Kural says it is measured by the recipient&#x27;s nobility.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Andrew Carnegie repays Colonel Anderson&#x27;s library</div>
+  <div class="rle-meta">1850s; monument unveiled 1904 &middot; Allegheny (now part of Pittsburgh), Pennsylvania, United States</div>
+  <div class="quote is-paraphrase">As a poor working boy in Allegheny, Andrew Carnegie borrowed books from Colonel James Anderson, a retired businessman who opened his personal library of about 400 volumes to working boys every Saturday. Carnegie later became one of the richest men in the world, and starting in 1881 he and later his foundation gave some $56 million to build 2,509 public libraries. In 1904 a monument by the sculptor Daniel Chester French honouring Anderson&#x27;s generosity was placed near the Carnegie library in Allegheny.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-11">[11]</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">A modest weekly loan of books was repaid on a vast scale by a recipient who never forgot it and who said he resolved to lend books to others if he ever had surplus wealth.</div>
+  <div class="tieback">The kural says the worth of a favour is set by the character of the one who receives it; Anderson&#x27;s small library became thousands of libraries because of the man who received the kindness.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-11/" target="_blank" rel="noopener">Thirukkural Chapter 11: செய்ந்நன்றி அறிதல் / Gratitude (with Mu. Varadarasan, Solomon Pappaiah, Kalaignar commentaries, Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://thirukkural.net/ta/kural/adhigaram-011.html" target="_blank" rel="noopener">செய்ந்நன்றி அறிதல் - அதிகாரம் 11 - திருக்குறள்</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://vedabase.io/en/library/sb/10/81/" target="_blank" rel="noopener">Srimad Bhagavatam, Canto 10, Chapters 80-81 (Sudama episode)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.accesstoinsight.org/tipitaka/an/an02/an02.031.than.html" target="_blank" rel="noopener">Kataññu Suttas: Gratitude (AN 2.31-32), Thanissaro Bhikkhu trans.</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://jainworld.jainworld.com/jainbooks/antiquity/ethcjain.htm" target="_blank" rel="noopener">Jaina ethics (English renderings of Jain householder texts, incl. Hemacandra&#x27;s Yogaśāstra) (Vilas A. Sangave)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-8"><a href="https://en.wikipedia.org/wiki/Guru_Amar_Das" target="_blank" rel="noopener">Guru Amar Das</a> <span class="tier">[web source]</span></li>
+<li id="cite-9"><a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days, translated by Hugh G. Evelyn-White (Loeb Classical Library, 1914)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2007.01.0048" target="_blank" rel="noopener">Cicero, De Officiis (On Duties), Book I, trans. Walter Miller (Loeb Classical Library, 1913)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://carnegie.org/article/andrew-carnegies-library-legacy/" target="_blank" rel="noopener">Andrew Carnegie&#x27;s Library Legacy: A Timeline (Carnegie Corporation of New York)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-12"><a href="https://alleghenycity.org/colonel-james-anderson-monument/" target="_blank" rel="noopener">Colonel James Anderson Monument (Allegheny City Society)</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0104.html">&larr; Kural 104</a>
+  <a href="kural-0106.html">Kural 106 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-011.html">Gratitude Recognition</a>
+  <a class="skip-btn" href="kural-0111.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

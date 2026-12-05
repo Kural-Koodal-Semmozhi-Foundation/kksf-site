@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 962 — Honour | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 962</h1>
+<p class="adhikaram"><a href="adhikaram-097.html">Honour</a> &middot; Maanam &middot; <span class="tamil">மானம்</span></p>
+
+<div class="tamil-text">சீரினும் சீரல்ல செய்யாரே சீரொடு
+பேராண்மை வேண்டு பவர்.</div>
+<div class="translit">Seerinum seeralla seyyaare seerodu
+Peraanmai vendu pavar.</div>
+
+<h2 class="section">Meaning</h2>
+<p>People who want both a good name and true greatness will not do anything shameful, even if it would make them famous.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Some people will do anything to become famous, even mean or silly things. This kural says that people who want to be both well-known and truly good will never do something shameful just to get noticed.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet plays on seer (சீர், renown, excellence): seerinum (சீரினும், &#x27;even for renown&#x27;) and seeralla (சீரல்ல, &#x27;what is not excellent&#x27;, unworthy deeds). Those who desire seerodu peraanmai (சீரொடு பேராண்மை), renown together with great &#x27;manliness&#x27; or nobility of spirit, do not do such things. Mu. Varadarasanar glosses peraanmai as பெரிய ஆண்மை and the unworthy acts as those unfit for kudi-p-perumai (family honour); Kalaignar reads it as a heroic life that will not chase fame by acts contrary to self-respect. The point sharpens the previous kural: not only necessity but even fame itself cannot justify a lowering act. Text identical on ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">In the Katha Upanishad, Yama teaches Nachiketas that the good (shreyas) and the pleasant (preyas) both come to a person; the wise examine them and choose the good, while the foolish choose the pleasant and miss the true goal.</div>
+  <div class="cite">&mdash; Katha Upanishad 1.2.1-2 <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The Upanishad separates what is truly good from what merely looks attractive, and praises choosing the good.</div>
+  <div class="tieback">The Kural&#x27;s noble person likewise refuses an attractive gain (fame) when it requires an unworthy act.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Again, the devil taketh him up into an exceeding high mountain, and sheweth him all the kingdoms of the world, and the glory of them; And saith unto him, All these things will I give thee, if thou wilt fall down and worship me. Then saith Jesus unto him, Get thee hence, Satan&rdquo;</div>
+  <div class="cite">&mdash; Matthew 4:8-10 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Jesus is offered all the glory of the world on condition of one unworthy act, and refuses.</div>
+  <div class="tieback">A vivid case of the Kural&#x27;s rule: glory is not worth an act that lowers one.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Whoever desires honor [through power] - then to Allah belongs all honor. To Him ascends good speech, and righteous work raises it. But they who plot evil deeds will have a severe punishment, and the plotting of those - it will perish.&rdquo;</div>
+  <div class="cite">&mdash; Quran 35:10 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Quran says true honour comes only through good speech and righteous work, while evil schemes come to nothing.</div>
+  <div class="tieback">Like the Kural, it teaches that real honour cannot be reached by unworthy means.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;A good name is rather to be chosen than great riches, And loving favour rather than silver and gold.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">Proverbs 22:1 (JPS 1917, via Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Proverbs ranks a good name above wealth.</div>
+  <div class="tieback">The Kural adds that a good name joined to nobility is not to be bought even with fame won unworthily.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Gains, Offerings, Fame, &amp; Status wrongly gained, and whoever would praise self &amp; disparage others. That, Namuci, is your army, the Dark One&#x27;s commando force.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://accesstoinsight.org/tipitaka/kn/snp/snp.1.04.than.html" target="_blank" rel="noopener">Sutta Nipata 3.2, Padhana Sutta (tr. Thanissaro Bhikkhu; accesstoinsight.org)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Bodhisatta names fame and status gained wrongly as part of Mara&#x27;s army that he must defeat.</div>
+  <div class="tieback">The Kural too treats fame won by unworthy deeds as something the noble refuse.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;The excellent will not do the things which will bring upon them the effects of sin in another birth, or disgrace in this birth, though it should cost them their lives.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/jainism/book/the-naladiyar" target="_blank" rel="noopener">Naladiyar, ch. 30 (மானம், &#x27;Honour&#x27;), stanza 5 (English tr. in The Indian Antiquary; wisdomlib.org)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Jain quatrain says the noble avoid any act that brings sin in the next life or disgrace in this one, whatever the cost.</div>
+  <div class="tieback">This matches the Kural&#x27;s claim that the honourable will not do unworthy deeds even for renown.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;with a good name and reputation, with praise and fame throughout the world- still, if the Lord does not bless you with His Glance of Grace, then who cares? What is the use?&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 2, Japji Sahib (pauri 7), Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In the seventh pauri of Japji Sahib, Guru Nanak says that even worldwide fame is worth nothing without God&#x27;s grace.</div>
+  <div class="tieback">The Kural says those who want true glory will not do unworthy deeds even for fame; Guru Nanak likewise puts fame below something higher.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In Prodicus&#x27; fable, the young Heracles meets two women at a crossroads: Vice offers him an easy, pleasant road, while Virtue offers a hard road of toil that leads to true and lasting glory; he chooses Virtue.</div>
+  <div class="cite">&mdash; Prodicus&#x27; Choice of Heracles, in Xenophon, Memorabilia 2.1.21-34 <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Heracles chooses the road where glory is earned honestly over an easier road of pleasure.</div>
+  <div class="tieback">Like the Kural&#x27;s seekers of renown with nobility, he wants glory only on worthy terms.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Epictetus says that if he can gain wealth while keeping himself modest, faithful and high-minded, he will; but if he must give up his own proper good so that others can gain what is not truly good, it is unjust and foolish to ask it.</div>
+  <div class="cite">&mdash; Epictetus, Enchiridion 24 <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Epictetus will accept outward gains only if they leave his character intact.</div>
+  <div class="tieback">The Kural applies the same test to fame: it is welcome only if no unworthy act is needed to get it.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Lawrence Lemieux stops racing to rescue rival sailors at the Seoul Olympics</div>
+  <div class="rle-meta">September 1988 &middot; Off Busan, South Korea (1988 Seoul Olympic Games)</div>
+  <div class="quote is-paraphrase">During a Finn-class race at the 1988 Olympic sailing regatta, held in strong winds off Busan, Canadian sailor Lawrence Lemieux was running in second place overall when he saw that two sailors from Singapore had been thrown from their capsized boat. He left the course, pulled the injured sailors from the water and stayed with them until a patrol boat arrived, then rejoined the race and finished far back, losing his chance of a medal. The International Olympic Committee awarded him the Pierre de Coubertin Medal for sportsmanship.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Lemieux showed that an Olympic medal was worth less to him than doing what was right by other competitors in danger.</div>
+  <div class="tieback">The kural says those who want true nobility will not do anything unworthy even if it would win them fame, and Lemieux would not sail on toward a medal while others were in danger.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-97/" target="_blank" rel="noopener">Thirukkural, Chapter 97: மானம் / Honour (Kurals 961-970), with commentaries of Sivayogi Sivakumar, Mu. Varadarasan, Solomon Pappaiah and Kalaignar, and G. U. Pope&#x27;s English couplets</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-097.html" target="_blank" rel="noopener">Thirukkural, Adhigaram 97 மானம் (Kurals 961-970) with commentaries of Puliyur Kesikan, Mu. Varadarasan, Solomon Pappaiah and Mu. Karunanidhi</a> <span class="tier">[web source]</span></li>
+<li id="cite-3">Katha Upanishad 1.3.3 (the chariot allegory) <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://accesstoinsight.org/tipitaka/kn/snp/snp.1.04.than.html" target="_blank" rel="noopener">Kasi Bhāradvāja Sutta: To the Plowing Bharadvaja (Sn 1.4), translated from the Pali by Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.wisdomlib.org/jainism/book/the-naladiyar" target="_blank" rel="noopener">The Nāladiyār (English translation serialised in The Indian Antiquary)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10">The Choice of Hercules (Prodicus), as recorded in Xenophon, Memorabilia 2.1.21-33 <span class="tier">[primary source]</span></li>
+<li id="cite-11">Enchiridion, Chapter 5 (Epictetus) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.cbc.ca/lite/story/1.6097928" target="_blank" rel="noopener">CBC Sports Oral Histories: How a Canadian sailor became an Olympic hero</a> <span class="tier">[web source]</span></li>
+<li id="cite-13"><a href="https://www.smithsonianmag.com/smart-news/olympic-medal-even-harder-win-gold-180960188/" target="_blank" rel="noopener">This Olympic Medal Is Even Harder to Win Than the Gold</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0961.html">&larr; Kural 961</a>
+  <a href="kural-0963.html">Kural 963 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-097.html">Honour</a>
+  <a class="skip-btn" href="kural-0971.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

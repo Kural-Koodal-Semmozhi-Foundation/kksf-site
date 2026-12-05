@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 944 — Medicine | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 944</h1>
+<p class="adhikaram"><a href="adhikaram-095.html">Medicine</a> &middot; Marundhu &middot; <span class="tamil">மருந்து</span></p>
+
+<div class="tamil-text">அற்றது அறிந்து கடைப்பிடித்து மாறல்ல
+துய்க்க துவரப் பசித்து.</div>
+<div class="translit">Atradhu arindhu kadaippidiththu maaralla
+thuykka thuvarap pasiththu.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Make sure your last meal is digested. Then stick to foods that suit your body, and eat them only when you are really hungry.</p>
+
+<h2 class="section">Elementary</h2>
+<p>A plant needs water, but only when its soil has dried, and only clean water, not juice or soda. Valluvar says eat when you are really hungry, and choose the food that suits your body.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet adds two refinements to the rule of digestion. Maaralla (மாறல்ல, &#x27;things that are not contrary&#x27;) are foods that do not disagree with one&#x27;s constitution; Pappaiah extends this to foods unsuited to the body and to the season (உடம்பிற்கும் காலத்திற்கும் ஒவ்வாத). Kadaippidiththu (கடைப்பிடித்து) means holding firmly to such foods as a fixed practice. Thuvarap pasiththu (துவரப் பசித்து), &#x27;being thoroughly hungry&#x27;, makes real hunger, not appetite or habit, the signal to eat. Pope&#x27;s translation renders the sense as &#x27;when hunger prompteth thee, with constant care, the viands choose that well agree&#x27;. The idea of wholesome and unwholesome food relative to the person (Sanskrit satmya) is shared with Ayurveda, and the Parimelazhagar tradition reads the couplet as practical dietetics. Text identical on ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;Foods in the mode of goodness increase the duration of life, purify one&#x27;s existence and give strength, health, happiness and satisfaction. Such nourishing foods are sweet, juicy, fattening and palatable.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad Gita 17.8 (tr. A. C. Bhaktivedanta Swami Prabhupada, As It Is, 1972)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The Gita classes foods by their effect, praising those that are agreeable and promote life, strength and health.</div>
+  <div class="tieback">The Kural&#x27;s &#x27;foods that agree with the body&#x27; correspond to the Gita&#x27;s sattvic foods.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote is-paraphrase">The Preacher calls a land blessed whose princes eat in due season, for strength and not for drunkenness.</div>
+  <div class="cite">&mdash; Ecclesiastes 10:17 (KJV), paraphrase <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Ecclesiastes praises rulers who eat at the proper time and for the right purpose.</div>
+  <div class="tieback">Eating in due season for strength parallels the Kural&#x27;s eating only at true hunger.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote is-paraphrase">God tells the Children of Israel to eat of the good things He has provided and not to transgress therein.</div>
+  <div class="cite">&mdash; Qur&#x27;an 20:81, paraphrase <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur&#x27;an pairs eating what is good with a warning against going beyond bounds.</div>
+  <div class="tieback">Both texts call for wholesome food taken within limits.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;They are as follows: a person should never eat unless he is hungry, nor drink unless thirsty.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.4" target="_blank" rel="noopener">Maimonides, Mishneh Torah, Hilchot De&#x27;ot 4:1 (tr. Eliyahu Touger)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Maimonides&#x27; first practical rule of health is to eat only from real hunger.</div>
+  <div class="tieback">This is the Kural&#x27;s &#x27;eat when thoroughly hungry&#x27; stated as law.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">The Buddha teaches monks to reflect wisely when they take almsfood: not for fun, intoxication or beautification, but only to sustain the body, to end the discomfort of hunger and to support the spiritual life.</div>
+  <div class="cite">&mdash; <a href="https://suttacentral.net/mn2" target="_blank" rel="noopener">Sabbasava Sutta, Majjhima Nikaya 2, paraphrase</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The daily reflection on food makes the relief of hunger and the support of the body the only proper reasons for eating.</div>
+  <div class="tieback">The Kural likewise makes real hunger, not pleasure, the occasion for eating.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;A Sramana engaged in austerities, who longs for righteousness, should eat the proper quantity of allowed food, should select a companion of right understanding, and should live in a place suited to seclusion.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 32.4 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Jain monk is to eat only permitted food, and only in the proper quantity.</div>
+  <div class="tieback">Choosing allowed food in proper quantity echoes the Kural&#x27;s choosing agreeable food at the right time, with the Jain criterion being ahimsa and discipline rather than bodily constitution.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;O Baba, the pleasures of other foods are false. Eating them, the body is ruined, and wickedness and corruption enter into the mind.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 16, Sri Raag, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In a Sri Raag hymn, Guru Nanak warns against eating for pleasure foods that harm the body and disturb the mind, setting them against the true nourishment of the Name.</div>
+  <div class="tieback">The Kural tells one to keep firmly to foods that agree with the body; Guru Nanak likewise warns against foods that, once eaten, ruin the body.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">At Alcinous&#x27; palace the grieving Odysseus says there is nothing more shameless than the belly, which commands a man to eat even in his deepest sorrow.</div>
+  <div class="cite">&mdash; Homer, Odyssey 7.215-221 (tr. Samuel Butler), paraphrase <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Homer&#x27;s hero admits that hunger rules even a hero&#x27;s heart.</div>
+  <div class="tieback">The Kural accepts hunger&#x27;s claim but tames it: eat only when hunger is real, and eat what suits you.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Xenophon reports that Socrates ate only as much as he could eat with relish, and came to his meals so ready that the appetite itself was his sauce.</div>
+  <div class="cite">&mdash; <a href="https://www.gutenberg.org/ebooks/1177" target="_blank" rel="noopener">Xenophon, Memorabilia I.3.5 (tr. E. C. Marchant), paraphrase</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Socrates let genuine hunger, not rich dishes, make food pleasant.</div>
+  <div class="tieback">This is the Kural&#x27;s rule to eat when thoroughly hungry, lived out by a philosopher.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Willem Dicke shows that wheat harms children with coeliac disease</div>
+  <div class="rle-meta">1950 &middot; Utrecht, Netherlands</div>
+  <div class="quote is-paraphrase">Dutch paediatrician Willem Karel Dicke presented a doctoral thesis at the University of Utrecht in 1950 showing that wheat flour and rye flour caused the symptoms of coeliac disease in children, while purified wheat starch did not. He had suspected wheat since the 1930s, and observations during the wartime Dutch famine of 1944-45, when bread was scarce, reinforced his view. His work, followed by the identification of gluten as the harmful part of the grain, made the gluten-free diet the standard treatment.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Dicke showed that a food that nourishes most people can be harmful to some, so that health depends on choosing foods that suit one&#x27;s own body.</div>
+  <div class="tieback">The kural tells us to keep firmly to foods that agree with the body, and Dicke&#x27;s patients recovered once a food that disagreed with their constitution was removed.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-95/" target="_blank" rel="noopener">Thirukkural Chapter 95: மருந்து / Medicine (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://thirukkural.net/ta/kural/adhigaram-095.html" target="_blank" rel="noopener">மருந்து - அதிகாரம் 95 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad-gita As It Is (A.C. Bhaktivedanta Swami Prabhupada)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, composite of standard English translations <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.4" target="_blank" rel="noopener">Maimonides, Mishneh Torah, Hilchot De&#x27;ot (Human Dispositions) ch. 4, tr. Eliyahu Touger (Moznaim)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://suttacentral.net/mn2" target="_blank" rel="noopener">Sabbasava Sutta (All the Defilements), Majjhima Nikaya 2</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10">Odyssey, Book 12 (the Sirens episode) (Homer) <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.gutenberg.org/ebooks/1177" target="_blank" rel="noopener">Xenophon, Memorabilia, Book II, ch. 7</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5350718/" target="_blank" rel="noopener">History of the discovery of the role of wheat in coeliac disease (Willem Karel Dicke)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.discovermagazine.com/health/the-grim-origins-of-gluten-free" target="_blank" rel="noopener">The Grim Origins of &#x27;Gluten-Free&#x27;</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0943.html">&larr; Kural 943</a>
+  <a href="kural-0945.html">Kural 945 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-095.html">Medicine</a>
+  <a class="skip-btn" href="kural-0951.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

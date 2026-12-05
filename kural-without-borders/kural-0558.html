@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 558 — The Cruel Sceptre | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 558</h1>
+<p class="adhikaram"><a href="adhikaram-056.html">The Cruel Sceptre</a> &middot; Kodungonmai &middot; <span class="tamil">கொடுங்கோன்மை</span></p>
+
+<div class="tamil-text">இன்மையின் இன்னாது உடைமை முறைசெய்யா
+மன்னவன் கோற்கீழ்ப் படின்.</div>
+<div class="translit">Inmaiyin innaathu udaimai muraiseyyaa
+Mannavan korkeezhp padin.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Under an unfair king, having money brings more misery than having nothing at all.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine a class where a mean monitor takes the best toy from anyone who brings one. Soon, the kids who bring nice toys are the most worried ones. Valluvar says that under a greedy king, being rich becomes more dangerous than being poor.</p>
+
+<h2 class="section">University</h2>
+<p>The paradox turns on இன்மை (having nothing) and உடைமை (possessing). Parimelazhagar explains it by describing what the covetous king does: those who own property are the ones who suffer seizures, torture and binding ‘till the hands ache’ (கைந்நோவ யாப்புண்டல்), so under such a ruler wealth is worse than poverty. He applies it to everyone (யாவர்க்கும்), not just the rich, and groups kurals 557-558 as stating the evils that fall on those who live in the tyrant’s land. Manakkudavar agrees (‘even the wealthy suffer’) and counts 557-559 as the evils of failing to do justice. கோற்கீழ்ப் படின் means ‘if one falls under the sceptre’. The text is the same across the sources consulted.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">Bhishma teaches that a king should draw revenue gently, as a bee gathers honey without harming the flower, or as one milks a cow without cutting the udder, so that the people can go on producing wealth.</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/hin/m12/index.htm" target="_blank" rel="noopener">Mahābhārata, Śānti Parva, Section LXXXVIII (trans. K. M. Ganguli)</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Greedy taxation that crushes the producers destroys the source of all wealth.</div>
+  <div class="tieback">Under a king who ignores this, wealth becomes a burden, which is exactly the Kural’s point.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote is-paraphrase">Naboth refused to sell King Ahab the vineyard he had inherited, so Queen Jezebel had false witnesses accuse him. He was stoned to death and the king took the vineyard.</div>
+  <div class="cite">&mdash; 1 Kings 21:1-16 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Naboth’s small property was exactly what brought the unjust king’s power down on him.</div>
+  <div class="tieback">It illustrates the Kural’s paradox: under an unjust king, owning something is more dangerous than owning nothing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;As for the ship, it belonged to poor people working at sea. So I intended to cause defect in it as there was after them a king who seized every [good] ship by force.&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 18:79 (Saheeh International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Al-Khidr damages the poor men’s boat to save it, because a sound boat would be taken by the tyrant king.</div>
+  <div class="tieback">This is the Kural’s paradox exactly: under an unjust king, having something good is worse than having less.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;And they covet fields, and seize them; And houses, and take them away; Thus they oppress a man and his house, Even a man and his heritage.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">Micah 2:2 (JPS 1917)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Micah condemns the powerful who take land and houses from ordinary people.</div>
+  <div class="tieback">Under such rulers, a man’s property is exactly what draws oppression, as the Kural says.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">The Buddha describes a man who works hard to gain wealth and then suffers anxiety guarding it, thinking ‘How can I keep kings and thieves from taking it?’, and grieves bitterly when kings seize it.</div>
+  <div class="cite">&mdash; <a href="https://suttacentral.net/mn13" target="_blank" rel="noopener">Majjhima Nikāya 13, Mahādukkhakkhandha Sutta</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Among the dangers of wealth, the sutta names seizure by kings as a standard source of suffering.</div>
+  <div class="tieback">It spells out why property can hurt more than poverty under a grasping ruler.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote is-paraphrase">Kumārapāla, the Caulukya king of Gujarat who became a disciple of the Jain teacher Hemacandra, is remembered for abolishing the royal right to seize the property of people who died without heirs, which had left widows and families destitute.</div>
+  <div class="cite">&mdash; <a href="https://en.wikipedia.org/wiki/Kumarapala_(Chaulukya_dynasty)" target="_blank" rel="noopener">Kumarapala (Chaulukya dynasty), Wikipedia (summarising Jain prabandha sources)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Jain tradition presents the end of this confiscation as an act of compassion inspired by Jain teaching: the king stopped preying on his subjects&#x27; property.</div>
+  <div class="tieback">The Kural says that under an unjust king owning wealth is worse than poverty, because the owners are the ones who get stripped. Kumārapāla&#x27;s reform removed one such predatory practice.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Their wealth and youthful beauty, which gave them so much pleasure, have now become their enemies.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 417, Raag Aasaa (Babarvani), Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Describing the households of Saidpur when Babar&#x27;s soldiers fell on them, Guru Nanak says the very wealth and beauty they had enjoyed now turned against them.</div>
+  <div class="tieback">The Kural says that under an unjust sceptre having wealth brings more misery than having nothing; Guru Nanak shows exactly this, wealth becoming the owner&#x27;s enemy under lawless power.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Asked for advice on ruling, the tyrant Thrasybulus led Periander’s messenger through a cornfield, silently cutting off every ear of grain that stood above the rest. Periander understood that he should do away with the most prominent citizens.</div>
+  <div class="cite">&mdash; <a href="https://www.gutenberg.org/ebooks/2456" target="_blank" rel="noopener">Herodotus, Histories V.92</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Under tyranny, standing out through wealth or distinction makes a person a target.</div>
+  <div class="tieback">It is a vivid picture of the Kural’s paradox: under the cruel sceptre, the well-off suffer most.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Aristotle notes that tyrants deliberately impoverish their subjects, through heavy taxes and great public works like the pyramids of Egypt, so that the people are too busy and poor to plot against them.</div>
+  <div class="cite">&mdash; <a href="http://classics.mit.edu/Aristotle/politics.1.one.html" target="_blank" rel="noopener">Aristotle, Politics V.11, 1313b (trans. B. Jowett)</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">He sees stripping people of property as a deliberate tool of tyranny.</div>
+  <div class="tieback">It explains why, as the Kural says, wealth becomes a misery under such a king.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Sulla&#x27;s proscriptions</div>
+  <div class="rle-meta">82-81 BCE &middot; Rome, Roman Republic</div>
+  <div class="quote is-paraphrase">After winning the civil war, the dictator Lucius Cornelius Sulla posted public lists of people declared outlaws, and the property of those named was confiscated and sold, often cheaply to his friends and supporters. Britannica describes the victims as some 520 wealthy opponents whose property went to Sulla&#x27;s veterans, and their sons and grandsons were barred from public office. Ancient writers report that some people were added to the lists simply because others wanted their estates.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">Under Sulla&#x27;s rule owning property became a danger in itself, since wealth could put a person&#x27;s name on the lists.</div>
+  <div class="tieback">The kural says that under an unjust ruler having wealth brings more misery than having nothing, and the proscriptions made riches a reason to be targeted.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-56/" target="_blank" rel="noopener">கொடுங்கோன்மை (The Cruel Sceptre), Chapter 56, with commentary by Mu. Varadarajan, Solomon Pappaiah, M. Karunanidhi and Sivayogi Sivakumar</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-056.html" target="_blank" rel="noopener">கொடுங்கோன்மை, Adhigaram 56, Thirukkural (Kurals 551-560), with commentaries by Puliyur Kesikan, Mu. Varadarasan, Solomon Pappaiah and Mu. Karunanidhi</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="http://www.thirukkural.com/2009/02/blog-post_4597.html" target="_blank" rel="noopener">கொடுங்கோன்மை (Kurals 551-560), with the commentaries of Parimelazhagar, Manakkudavar, Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and V. Munisamy</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://sacred-texts.com/hin/m12/index.htm" target="_blank" rel="noopener">The Mahabharata, trans. K. M. Ganguli, Book 12: Santi Parva, Section LXXXVIII (on taxation)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://suttacentral.net/mn13" target="_blank" rel="noopener">Mahādukkhakkhandha Sutta: The Greater Discourse on the Mass of Suffering (MN 13)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://en.wikipedia.org/wiki/Kumarapala_(Chaulukya_dynasty)" target="_blank" rel="noopener">Kumarapala (Chaulukya dynasty) (Wikipedia contributors)</a> <span class="tier">[web source]</span></li>
+<li id="cite-10"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.gutenberg.org/ebooks/2456" target="_blank" rel="noopener">Herodotus, The Histories, Book V.92, trans. G. C. Macaulay</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="http://classics.mit.edu/Aristotle/politics.1.one.html" target="_blank" rel="noopener">Aristotle, Politics, Book I, trans. Benjamin Jowett</a> <span class="tier">[primary source]</span></li>
+<li id="cite-13"><a href="https://www.britannica.com/topic/proscription" target="_blank" rel="noopener">Proscription (The Editors of Encyclopaedia Britannica)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100350122" target="_blank" rel="noopener">Proscription</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0557.html">&larr; Kural 557</a>
+  <a href="kural-0559.html">Kural 559 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-056.html">The Cruel Sceptre</a>
+  <a class="skip-btn" href="kural-0561.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

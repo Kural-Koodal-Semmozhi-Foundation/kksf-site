@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 449 — Seeking the Aid of Great Men | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 449</h1>
+<p class="adhikaram"><a href="adhikaram-045.html">Seeking the Aid of Great Men</a> &middot; Periyaaraith Thunaikkodal &middot; <span class="tamil">பெரியாரைத் துணைக்கோடல்</span></p>
+
+<div class="tamil-text">முதலிலார்க் கூதிய மில்லை மதலையாஞ்
+சார்பிலார்க் கில்லை நிலை.</div>
+<div class="translit">Mudhalilaark kooodhiya millai madhalaiyaanj
+Chaarbilaark killai nilai.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Just as there is no profit without money to start with, there is no steadiness for those without good people to support them.</p>
+
+<h2 class="section">Elementary</h2>
+<p>You can’t earn money from a business if you have no money to start it. In the same way, you can’t stay steady and safe in life if you have no wise people to lean on.</p>
+
+<h2 class="section">University</h2>
+<p>An economic analogy fitting the Porutpaal: ‘mudhal’ (capital) is to ‘oodhiyam’ (profit) as ‘saarbu’ (support) is to ‘nilai’ (stability). ‘Madhalai’ is a prop or supporting beam — the support of the great is the load-bearing pillar of a leader’s position. The analogy implies that alliance with the worthy is not an optional extra but the principal on which all further returns are earned.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;Sovereignty (rájatva) is possible only with assistance. A single wheel can never move.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://archive.org/details/Arthasastra_English_Translation" target="_blank" rel="noopener">Kautilya, Arthashastra 1.7 (tr. R. Shamasastry)</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Kautilya likens rule to a vehicle that cannot move on one wheel; the ruler’s helpers are the other wheel.</div>
+  <div class="tieback">Like the Kural’s prop (madhalai), assistance is the precondition of stable rule.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote is-paraphrase">Jesus compares the one who hears and does his words to a wise man who built his house on rock, which withstood the storm, and the one who does not to a foolish man who built on sand, whose house fell.</div>
+  <div class="cite">&mdash; Matthew 7:24–27 <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Stability depends on the foundation beneath.</div>
+  <div class="tieback">Like the Kural, a sound support is what keeps one standing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And hold firmly to the rope of Allah all together and do not become divided.&rdquo;</div>
+  <div class="cite">&mdash; Quran 3:103 (Sahih International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The community’s stability depends on holding together to a common support.</div>
+  <div class="tieback">Stability through a shared support, echoing the Kural’s ‘saarbu’.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;For if they fall, the one will lift up his fellow: but woe to him that is alone when he falleth; for he hath not another to help him up.&rdquo;</div>
+  <div class="cite">&mdash; Ecclesiastes 4:10 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Qoheleth warns that the person without companions has no one to raise him when he falls.</div>
+  <div class="tieback">Without support, there is no standing — the Kural’s ‘no stability’.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">The Buddha lists admirable friendship as the first prerequisite for the development of the wings to awakening, preceding virtue, right talk, persistence and discernment.</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/an/an09/an09.001.than.html" target="_blank" rel="noopener">Sambodhi Sutta, AN 9.1</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Good friendship is the foundational capital on which all further spiritual progress is built.</div>
+  <div class="tieback">Parallels the Kural’s ‘capital’ image: without the support of the worthy, nothing further can be gained.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Just as they carry off a young bird whose wings are not yet grown, so many unprincipled men will seduce a novice who has not yet mastered the Law, thinking that they can get him in their power, when they have made him leave (the Gakkha).&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sutrakritanga 1.14.3 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Sutrakritanga compares a novice who leaves the community of his teachers to a fledgling that leaves the nest too early and is snatched by birds of prey.</div>
+  <div class="tieback">The kural says there is no stability without the support of the worthy, just as there is no profit without capital. The Jain image of the unfledged bird shows how quickly a person without that support falls.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;O Nanak, without capital, no one has ever departed with profit.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 1244, Raag Saarang (Saarang ki Vaar, salok), Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Nanak uses the language of trade: without the capital of spiritual wisdom and virtue, no one leaves this world with any gain.</div>
+  <div class="tieback">The Kural says there is no profit without capital and no stability without the support of the worthy; Guru Nanak uses the same capital-and-profit image for the spiritual life.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">The giant Antaeus was invincible while touching his mother Earth, who renewed his strength; Heracles defeated him by lifting him off the ground and crushing him in the air.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022" target="_blank" rel="noopener">Apollodorus, Library 2.5.11</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Cut off from his source of support, the mightiest wrestler lost all strength.</div>
+  <div class="tieback">An image of the Kural’s point: without one’s prop, there is no standing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;For without friends no one would choose to live, though he had all other goods.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Aristotle/nicomachaen.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics VIII.1 (tr. W. D. Ross)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Aristotle says even the rich and powerful need friends most, to preserve and use their prosperity.</div>
+  <div class="tieback">Friends as the foundation that makes other goods stable and useful.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Emperor Maximilian of Mexico loses his French support</div>
+  <div class="rle-meta">1864-1867 &middot; Mexico City and Queretaro, Mexico</div>
+  <div class="quote is-paraphrase">Archduke Maximilian of Austria became emperor of Mexico in 1864, his rule upheld by French troops sent by Napoleon III. Under pressure from the United States, Napoleon agreed in 1866 to withdraw, and the last French forces left in early 1867. Left with only a small army, Maximilian was besieged and captured at Queretaro by the republican forces of Benito Juarez and was executed in June 1867.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Maximilian&#x27;s empire had no foundation of its own, and once the outside support that propped it up was removed, it fell within months.</div>
+  <div class="tieback">The kural says there is no stability for those without strong support to prop them up, just as there is no profit without capital, and Maximilian&#x27;s throne collapsed when its prop was withdrawn.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-45/" target="_blank" rel="noopener">Thirukural Chapter 45: பெரியாரைத் துணைக்கோடல் (Seeking the Aid of Great Men)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/en/kural/kural-0441.html" target="_blank" rel="noopener">Thirukkural Adhigaram 45 – Seeking the Aid of Great Men</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://ta.wikisource.org/wiki/திருக்குறள்_பரிமேலழகர்_உரை/பொருட்பால்/45.பெரியாரைத்துணைக்கோடல்" target="_blank" rel="noopener">திருக்குறள் பரிமேலழகர் உரை / பொருட்பால் / 45. பெரியாரைத்துணைக்கோடல்</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-4"><a href="https://archive.org/details/Arthasastra_English_Translation" target="_blank" rel="noopener">Kautilya&#x27;s Arthaśāstra, translated by R. Shamasastry (1915), Book II Chapter 24, &#x27;The Superintendent of Agriculture&#x27;</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/an/an09/an09.001.than.html" target="_blank" rel="noopener">Sambodhi Sutta: Self-awakening (AN 9.1), tr. Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sūtrakṛtāṅga (Sutrakritanga)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022" target="_blank" rel="noopener">Apollodorus, Bibliotheca (The Library), Book 2 — the labours and apotheosis of Heracles</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://classics.mit.edu/Aristotle/nicomachaen.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics, tr. W. D. Ross</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Maximilian-archduke-of-Austria-and-emperor-of-Mexico" target="_blank" rel="noopener">Maximilian (archduke of Austria and emperor of Mexico)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.history.com/this-day-in-history/june-19/emperor-of-mexico-executed" target="_blank" rel="noopener">Emperor of Mexico executed</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0448.html">&larr; Kural 448</a>
+  <a href="kural-0450.html">Kural 450 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-045.html">Seeking the Aid of Great Men</a>
+  <a class="skip-btn" href="kural-0451.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

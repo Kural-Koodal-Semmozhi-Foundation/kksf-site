@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 1033 — Agriculture | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 1033</h1>
+<p class="adhikaram"><a href="adhikaram-104.html">Agriculture</a> &middot; Uzhavu &middot; <span class="tamil">உழவு</span></p>
+
+<div class="tamil-text">உழுதுண்டு வாழ்வாரே வாழ்வார்மற் றெல்லாம்
+தொழுதுண்டு பின்செல் பவர்.</div>
+<div class="translit">UzhudhuNdu vaazhvaarae vaazhvaarmaR Rellaam
+thozhudhuNdu pinsel pavar.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Only those who live by farming and eating what they grow truly live. Everyone else bows to others for food and walks behind them.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine growing your own tomatoes and eating them, compared with always having to ask someone else to share. Valluvar says the farmer who grows his own food can stand tall, while people who must keep asking others for food have to follow behind them.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet sets uzhudhu uNdu (உழுது உண்டு, &#x27;ploughing, eating&#x27;) against thozhudhu uNdu (தொழுது உண்டு, &#x27;bowing, eating&#x27;), a deliberate rhyme in which a single consonant separates self-reliance from servility. Puliyur Kesikan, following Parimelazhagar, glosses those who plough as urimai vaazhvinar (உரிமை வாழ்வினர், &#x27;those who live by right&#x27;), and says the rest eat by paying court to others and pinsel (பின்செல், &#x27;follow behind&#x27;) them; Solomon Pappaiah adds that the farmer ploughs for others as well as for himself. The ideal is economic independence rather than caste or rank. The Tamil text matches on ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;Play not with dice: no, cultivate thy corn-land. Enjoy the gain, and deem that wealth sufficient.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/hin/rigveda/rv05083.htm" target="_blank" rel="noopener">Rig Veda 10.34.13 (tr. Ralph T.H. Griffith, 1896, sacred-texts.com)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">At the end of the gambler&#x27;s lament, the poet tells him to give up dice and live honourably from his own field.</div>
+  <div class="tieback">Living from one&#x27;s own tilled land, instead of a ruinous dependence, is the life the Kural calls true living.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;and to work with your own hands, as we commanded you; That ye may walk honestly toward them that are without, and that ye may have lack of nothing.&rdquo;</div>
+  <div class="cite">&mdash; 1 Thessalonians 4:11-12 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Paul tells believers to support themselves by manual work so that they owe nothing to anyone.</div>
+  <div class="tieback">Like the Kural, Paul ties self-supporting labour to an independent and dignified life.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Nobody has ever eaten a better meal than that which one has earned by working with one&#x27;s own hands. The Prophet of Allah, David used to eat from the earnings of his manual labor.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sunnah.com/bukhari:2072" target="_blank" rel="noopener">Sahih al-Bukhari 2072 (sunnah.com)</a> <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Prophet ranks food earned by one&#x27;s own hands above every other kind.</div>
+  <div class="tieback">This is close to the Kural&#x27;s uzhudhuNdu: the best life eats what its own hands have earned.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;He who tills his land shall have food in plenty, But one who pursues vanities is devoid of sense.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">Proverbs 12:11 (JPS Tanakh, Gender-Sensitive Edition 2023, via Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Proverbs contrasts the steady plenty of the person who works his own land with the folly of chasing empty things.</div>
+  <div class="tieback">Proverbs and the Kural both set the self-sufficient tiller against those who live otherwise.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;There is the case where the son of a good family has wealth earned through his efforts &amp; enterprise, amassed through the strength of his arm, and piled up through the sweat of his brow, righteous wealth righteously gained … This is called the bliss of having.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/an/an04/an04.062.than.html" target="_blank" rel="noopener">Anana Sutta, AN 4.62 (tr. Thanissaro Bhikkhu, accesstoinsight.org)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha names the joy of self-earned wealth, together with the joy of owing nothing to anyone, among a householder&#x27;s legitimate happinesses.</div>
+  <div class="tieback">The &#x27;bliss of having&#x27; and of debtlessness is the independent life the Kural reserves for those who eat by their own ploughing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote is-paraphrase">Jain householder ethics, as set out by Hemacandra, lists fifteen forbidden trades (karmādāna) for lay followers; one is sphoṭa-karma, earning a living by breaking up the earth through digging or ploughing, because it destroys countless earth- and soil-dwelling beings.</div>
+  <div class="cite">&mdash; Hemacandra, Yogaśāstra 3 (the fifteen karmādānas), as summarised in Jain ethical literature <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Jainism praises honest, self-supporting livelihood but steers lay followers away from trades that do heavy violence to living beings, and tilling the soil is among them.</div>
+  <div class="tieback">Here Jain teaching diverges from the Kural: it values self-reliance but does not hold up ploughing as the noblest way to earn it.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Fareed begs, O Lord, do not make me sit at another&#x27;s door. If this is the way you are going to keep me, then go ahead and take the life out of my body.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 1380, Saloks of Sheikh Farid (salok 42) (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Sheikh Farid, whose saloks are included in the Guru Granth Sahib, prays that he never be reduced to sitting at someone else&#x27;s door for his living; he would rather die than live as a dependant.</div>
+  <div class="tieback">The Kural says only those who eat what they plough truly live, while the rest eat by bowing to others; Farid likewise counts a life spent waiting at another&#x27;s door as no life at all.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote">&ldquo;work, high-born Perses, that Hunger may hate you, and venerable Demeter richly crowned may love you and fill your barn with food; for Hunger is altogether a meet comrade for the sluggard.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days 299-302 (tr. H.G. Evelyn-White, 1914, sacred-texts.com)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Hesiod tells his brother that only steady farm work wins Demeter&#x27;s favour and a full barn.</div>
+  <div class="tieback">Hesiod&#x27;s full barn, earned by one&#x27;s own farming, is the self-reliant life the Kural praises.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;But of all the occupations by which gain is secured, none is better than agriculture, none more profitable, none more delightful, none more becoming to a freeman.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2007.01.0048" target="_blank" rel="noopener">Cicero, De Officiis 1.151 (tr. Walter Miller, Loeb 1913, LacusCurtius)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Cicero ranks farming above every other way of earning a living, as the one most fitting for a free person.</div>
+  <div class="tieback">Cicero&#x27;s &#x27;becoming to a freeman&#x27; answers the Kural&#x27;s contrast between the farmer and those who must bow to others.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Tao Yuanming gives up office to farm his own land</div>
+  <div class="rle-meta">405 &middot; Pengze and Chaisang, Jiangxi, China</div>
+  <div class="quote is-paraphrase">The poet Tao Yuanming (Tao Qian) left his post as magistrate of Pengze in 405 after only a short term, and never returned to official service. He went back to his home to live as a farmer, and marked the decision with his poem Returning Home, which expresses his preference for poverty over the constraints of office.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Tao became the model, for later Chinese poets and painters, of the person who prefers a hard but free life on the land to a comfortable post at someone else&#x27;s beck and call.</div>
+  <div class="tieback">The kural says those who plough and eat truly live while the rest eat by bowing to others, and Tao chose the plough over a life of bowing to superiors.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-104/" target="_blank" rel="noopener">Thirukkural Chapter 104: உழவு / Farming (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-104.html" target="_blank" rel="noopener">உழவு - அதிகாரம் 104 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://sacred-texts.com/hin/rigveda/rv05083.htm" target="_blank" rel="noopener">The Rig Veda, translated by Ralph T. H. Griffith (1896)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5"><a href="https://sunnah.com/bukhari:2072" target="_blank" rel="noopener">Sahih al-Bukhari 2072 (Book of Sales and Trade, Chapter: The earnings of a person and his manual labour)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">The JPS Tanakh: Gender-Sensitive Edition (Revised JPS, 2023)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/an/an04/an04.062.than.html" target="_blank" rel="noopener">Anana Sutta: Debtless, AN 4.62, tr. Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8">Yogaśāstra of Hemacandra <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days, translated by Hugh G. Evelyn-White (Loeb Classical Library, 1914)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2007.01.0048" target="_blank" rel="noopener">Cicero, De Officiis (On Duties), Book I, trans. Walter Miller (Loeb Classical Library, 1913)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Tao-Qian" target="_blank" rel="noopener">Tao Qian</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.metmuseum.org/art/collection/search/40311" target="_blank" rel="noopener">After Qian Xuan, Ode on Returning Home</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-1032.html">&larr; Kural 1032</a>
+  <a href="kural-1034.html">Kural 1034 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-104.html">Agriculture</a>
+  <a class="skip-btn" href="kural-1041.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

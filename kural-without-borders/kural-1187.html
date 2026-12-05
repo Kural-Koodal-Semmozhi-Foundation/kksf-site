@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 1187 — The Pallid Hue | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 1187</h1>
+<p class="adhikaram"><a href="adhikaram-119.html">The Pallid Hue</a> &middot; Pasapparu Paruvaral &middot; <span class="tamil">பசப்பறு பருவரல்</span></p>
+
+<div class="tamil-text">புல்லிக் கிடந்தேன் புடைபெயர்ந்தேன் அவ்வளவில்
+அள்ளிக்கொள் வற்றே பசப்பு.</div>
+<div class="translit">pullik kidandhen pudaipeyarndhaen avvalavil
+allikkol vatre pasappu</div>
+
+<h2 class="section">Meaning</h2>
+<p>I lay held close in his arms. I turned away just a little, and in that instant the paleness rushed over me as if scooping me up.</p>
+
+<h2 class="section">Elementary</h2>
+<p>You know how a snowman starts melting the second the sun comes out? The wife says she was cuddled up safe and happy, turned over for just a moment, and in that tiny moment the sad pale colour grabbed her, like a big scoop.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet heightens the previous one by shrinking the interval to almost nothing: pullik kiṭantēṉ (புல்லிக் கிடந்தேன், ‘I lay embracing’), puṭai peyarntēṉ (புடைபெயர்ந்தேன், ‘I shifted to one side’), avvaḷavil (‘in just that much’), the pallor aḷḷik koḷvaṟṟē (அள்ளிக்கொள்வற்றே, ‘was like something scooped up in handfuls’, i.e. it came in a rush). Solomon Pappaiah frames it as a recollection of an earlier occasion, making the point a fortiori for the present long absence, while Kalaignar and Puliyur Kesikan keep it as a vivid present. Pope: ‘I lay in his embrace, I turned unwittingly; / Forthwith this hue, as you might grasp it, came on me.’ The treatment is tasteful and hyperbolic, the conventional rhetoric of the heroine’s extreme sensitivity. Text identical on ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">In the Mahabharata’s story of Nala and Damayanti, Nala, ruined and wandering in the forest with his wife, leaves her while she sleeps; Damayanti wakes to find him gone and searches the forest crying out for him, wasting with grief.</div>
+  <div class="cite">&mdash; Mahabharata, Vana Parva, Nalopakhyana (paraphrase) <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The Nalopakhyana gives the classic Indian scene of a wife who was beside her husband one moment and abandoned the next.</div>
+  <div class="tieback">Like the Kural’s heroine, Damayanti passes from closeness to desolation in the space of a single turning in sleep.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;But the days will come, when the bridegroom shall be taken away from them, and then shall they fast in those days.&rdquo;</div>
+  <div class="cite">&mdash; Mark 2:20 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Jesus says the joy of the bridegroom’s presence gives way to fasting and mourning as soon as he is taken away.</div>
+  <div class="tieback">The Kural shows the same switch in miniature: closeness, a moment’s parting, and grief at once.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;They are a clothing for you and you are a clothing for them.&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 2:187 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur’an describes husband and wife as each other’s garment, giving closeness, covering and protection.</div>
+  <div class="tieback">In the Kural, the instant that ‘garment’ of closeness slips away, the wife is left exposed to pallor.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;By night on my bed I sought him whom my soul loveth; I sought him, but I found him not.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/" target="_blank" rel="noopener">Song of Songs 3:1 (JPS 1917, via Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The bride reaches for her beloved in the night and finds he is not there.</div>
+  <div class="tieback">The Kural’s heroine also turns in the night and finds the closeness gone, with grief rushing in.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Don’t ever — regardless — be conjoined with what’s dear or undear. It’s painful not to see what’s dear or to see what’s not.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.16.than.html" target="_blank" rel="noopener">Dhammapada 210 (tr. Thanissaro Bhikkhu)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha teaches that being bound to a dear one makes even a moment of not seeing them painful.</div>
+  <div class="tieback">The Kural’s heroine shows how sharp that pain can be: a moment of not holding her husband is enough.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Pleasures bring only a moment’s happiness, but suffering for a very long time, intense suffering, but slight happiness; they are an obstacle to the liberation from existence, and are a very mine of evils.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 14.13 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The sons of Bhrigu tell their father that the happiness of pleasure is brief while the suffering it brings is long.</div>
+  <div class="tieback">The Kural shows that imbalance in a single night: a moment’s closeness, and at the slightest parting a flood of pallor.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;This night, I did not sleep with my Husband Lord, and now my body is suffering in pain.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 1379, Saloks of Sheikh Farid (salok 30) (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Sheikh Farid, whose saloks are in the Guru Granth Sahib, says that being apart from the Husband Lord for just one night leaves the body aching.</div>
+  <div class="tieback">The Kural&#x27;s wife says that she merely turned aside in his arms and the pallor swept over her at once; Farid likewise feels a single night without the Beloved at once in the body.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Psyche, forbidden to look on her unseen husband, raises a lamp over him as he sleeps; a drop of hot oil wakes Cupid, who at once flies away, leaving her alone and grieving.</div>
+  <div class="cite">&mdash; <a href="https://www.gutenberg.org/ebooks/1666" target="_blank" rel="noopener">Apuleius, Metamorphoses 5.22-24 (Cupid and Psyche) (paraphrase)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">In Apuleius’s tale a single small movement in the bridal chamber ends the lovers’ closeness in an instant.</div>
+  <div class="tieback">The Kural’s heroine also turns for a moment and finds closeness gone and grief already upon her.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">In Aristophanes’ speech, humans are halves of an original whole who, once divided, long for each other, throw their arms around each other, and pine away when apart, wishing never to be separated even for a moment.</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Plato/symposium.html" target="_blank" rel="noopener">Plato, Symposium 191a-192e (paraphrase)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Plato’s Aristophanes explains love as the desire of two halves to be whole, so that any separation is felt as a wound.</div>
+  <div class="tieback">The Kural’s heroine feels exactly that: the slightest parting from her other half brings immediate suffering.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Ida Straus stays with her husband on the Titanic</div>
+  <div class="rle-meta">15 April 1912 &middot; North Atlantic Ocean</div>
+  <div class="quote is-paraphrase">Isidor Straus, co-owner of Macy&#x27;s department store, and his wife Ida, aged 63, were passengers on the RMS Titanic. Isidor declined a place in a lifeboat under the rule of women and children first, and Ida, who had nearly entered a lifeboat, turned back to stay with him despite friends urging her to go. Both were lost in the sinking.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Ida Straus&#x27;s choice became one of the most remembered acts of devotion of the disaster.</div>
+  <div class="tieback">The kural&#x27;s wife says that even turning aside a little from her husband&#x27;s embrace let the pallor rush over her, and Ida Straus refused to be parted from her husband even for the safety of a lifeboat.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-119/" target="_blank" rel="noopener">Thirukkural Chapter 119: பசப்புறுபருவரல் / The Pallid Hue (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-119.html" target="_blank" rel="noopener">பசப்புறு பருவரல் - அதிகாரம் 119 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3">Mahabharata, Vana Parva: the story of Nala and Damayanti (Nalopakhyana) <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.16.than.html" target="_blank" rel="noopener">Dhammapada, tr. Thanissaro Bhikkhu (Piyavagga: Dear Ones, Dhp XVI)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.gutenberg.org/ebooks/1666" target="_blank" rel="noopener">Apuleius, Metamorphoses (The Golden Ass), Book 5 (Cupid and Psyche)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://classics.mit.edu/Plato/symposium.html" target="_blank" rel="noopener">Plato, Symposium, tr. Benjamin Jowett</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Isidor-Straus" target="_blank" rel="noopener">Isidor Straus (The Editors of Encyclopaedia Britannica)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.encyclopedia-titanica.org/titanic-victim/ida-straus.html" target="_blank" rel="noopener">Mrs Rosalie Ida Straus</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-1186.html">&larr; Kural 1186</a>
+  <a href="kural-1188.html">Kural 1188 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-119.html">The Pallid Hue</a>
+  <a class="skip-btn" href="kural-1191.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

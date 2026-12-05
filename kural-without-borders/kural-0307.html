@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 307 — The Not Being Angry | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 307</h1>
+<p class="adhikaram"><a href="adhikaram-031.html">The Not Being Angry</a> &middot; Vekulaamai &middot; <span class="tamil">வெகுளாமை</span></p>
+
+<div class="tamil-text">சினத்தைப் பொருளென்று கொண்டவன் கேடு
+நிலத்தறைந்தான் கைபிழையா தற்று.</div>
+<div class="translit">Sinaththaip porulendru kondavan kedu
+Nilaththaraindhaan kai pizhaiyaadhatru.</div>
+
+<h2 class="section">Meaning</h2>
+<p>A person who treats anger as something precious will surely be ruined, just as someone who hits the ground with their hand will surely hurt that hand.</p>
+
+<h2 class="section">Elementary</h2>
+<p>If you slap the floor as hard as you can, the floor doesn&#x27;t feel anything, but your hand really hurts. Using anger as your &#x27;power&#x27; is the same: the person who uses it gets hurt the most.</p>
+
+<h2 class="section">University</h2>
+<p>The target here is a specific attitude: treating anger as porul, a thing of worth or a useful tool, whether as a mark of strength, a way to command respect, or a means of getting results. The simile of striking the ground (nilaththu araindhaan) is precise: the ground is unharmed while the striker&#x27;s hand is certain to be injured, so anger&#x27;s force rebounds on its user. Kai pizhaiyaadhu (&#x27;the hand does not escape&#x27;) stresses certainty, not mere probability. The couplet enters a long-running debate, found in Aristotle and Seneca, about whether anger is a useful servant of virtue; Valluvar sides firmly with those who deny it any value.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">The sage Durvasa, enraged that King Ambarisha broke his fast before Durvasa returned, creates a fiery demon to kill the king; Vishnu&#x27;s discus destroys the demon and then pursues Durvasa through all the worlds until he humbly seeks the forgiveness of the very king he attacked.</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/sb/8/5/" target="_blank" rel="noopener">Bhagavata Purana, Canto 9, chapters 4-5</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Durvasa, famous for wielding anger as power, finds his own wrath turned back upon himself.</div>
+  <div class="tieback">A narrative version of the struck ground: the anger he valued as a weapon rebounds on its user.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Whoso diggeth a pit shall fall therein: and he that rolleth a stone, it will return upon him.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 26:27 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">The proverb states that harm aimed at others returns to its author.</div>
+  <div class="tieback">The same rebound logic as the kural&#x27;s hand striking the ground.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;...but the evil plot does not encompass except its own people.&rdquo;</div>
+  <div class="cite">&mdash; Quran 35:43 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Quran states that malicious scheming ultimately surrounds and ruins those who devise it.</div>
+  <div class="tieback">Like the kural, harm that springs from hostility returns upon its originator.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Be not hasty in thy spirit to be angry; For anger resteth in the bosom of fools.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">Ecclesiastes 7:9 (JPS 1917)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Kohelet warns against quick anger, saying it &#x27;rests&#x27; or is cherished in the bosom of fools.</div>
+  <div class="tieback">The fool who keeps anger in his bosom is the one who &#x27;takes anger as a treasure&#x27; in the kural, and both texts expect his undoing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Like fine dust thrown against the wind, evil falls back upon that fool who offends an inoffensive, pure and guiltless man.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 125 (trans. Acharya Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha compares harming the innocent to throwing dust into the wind, where it blows back into the thrower&#x27;s face.</div>
+  <div class="tieback">A near-identical physical image to the hand striking the ground: the force returns to its source.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;The ascetic jumped up angrily, thinking, ‘I’ll kill the young disciple,’ and began to run. Blind with anger, he ran against a pillar and was killed.” … “Flaming with anger like a fire with an oblation, he seized an axe with a sharp edge and ran forward … As he fell, the sharp axe fell on him and split his head in two.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/jainism/book/trishashti-shalaka-purusha-caritra" target="_blank" rel="noopener">Triṣaṣṭiśalākāpuruṣacaritra, Book X (Mahāvīracaritra), ch. 3, part 10, &#x27;Episode of Caṇḍakauśika&#x27; (tr. Helen M. Johnson; wisdomlib.org)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">This is the back-story of the serpent Caṇḍakauśika. In two successive lives a man who treated his rage as a weapon was killed by it: first he ran into a pillar, then his own axe split his head. Hemacandra comments that &#x27;anger which has a sharp continuity goes along into another birth.&#x27;</div>
+  <div class="tieback">Valluvar compares the man who prizes anger to someone who strikes the ground and only hurts his own hand. In Hemacandra&#x27;s story the angry man wields his anger, and in the end his own axe, and the blow comes back on him.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Fareed, do not turn around and strike those who strike you with their fists.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 1378, Salok Sheikh Farid (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In his saloks Sheikh Farid advises against answering blows with blows. He counsels humility instead of retaliation.</div>
+  <div class="tieback">The Kural says one who treats anger as useful will be hurt as surely as a hand that strikes the ground. Farid&#x27;s advice not to strike back rejects anger as a tool of response.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Achilles nurses his wrath against Agamemnon as a matter of honour and refuses to fight; the result is the death of his dearest friend Patroclus, after which he bitterly curses strife and anger.</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Homer/iliad.3.iii.html" target="_blank" rel="noopener">Homer, Iliad, Books 9, 16, and 18</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Achilles treats his anger as something precious, a defence of his honour, and it destroys what he loved most.</div>
+  <div class="tieback">The anger he valued rebounds on him, as the hand striking the earth cannot escape pain.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;...and very like a falling rock which breaks itself to pieces upon the very thing which it crushes.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://en.wikisource.org/wiki/Of_Anger" target="_blank" rel="noopener">Seneca, On Anger (De Ira), Book I.1 (trans. Aubrey Stewart, 1900)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Seneca&#x27;s opening description of anger compares it to a falling rock that shatters on what it hits; later he rejects Aristotle&#x27;s view that anger is a useful &#x27;weapon&#x27; for virtue.</div>
+  <div class="tieback">Both the image (force that shatters its source) and the argument (anger has no real value) match the kural.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">General Patton&#x27;s slapping incidents in Sicily</div>
+  <div class="rle-meta">August 1943 &middot; Army evacuation hospitals, Sicily, Italy</div>
+  <div class="quote is-paraphrase">During the Sicily campaign, Lieutenant General George S. Patton visited army hospitals and struck two soldiers suffering from what would today be diagnosed as combat stress, accusing them of cowardice. When the incidents became known, General Eisenhower reprimanded him and he was ordered to apologise personally to the two soldiers and to his entire Seventh Army. He lost his Mediterranean command and was passed over for command of American ground forces in the Normandy invasion, which went instead to Omar Bradley.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Patton treated harsh anger as a tool of leadership, and the episode badly damaged the career of one of the most gifted commanders of the war.</div>
+  <div class="tieback">The kural says ruin surely comes to one who treats anger as something valuable, just as the hand that strikes the ground cannot escape injury, and Patton&#x27;s blows rebounded on his own career.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-31/" target="_blank" rel="noopener">Thirukkural Chapter 31 – வெகுளாமை / Restraining Anger (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://dheivegam.com/thirukkural-vegulaamai-adhikaram/" target="_blank" rel="noopener">திருக்குறள் அதிகாரம் 31 – வெகுளாமை</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://vedabase.io/en/library/sb/8/5/" target="_blank" rel="noopener">Srimad Bhagavatam (Bhagavata Purana), Canto 8, chapters 5-8: the curse of Durvasa and the churning of the ocean of milk</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.wisdomlib.org/jainism/book/trishashti-shalaka-purusha-caritra" target="_blank" rel="noopener">Triṣaṣṭiśalākāpuruṣacaritra of Hemacandra (Lives of Sixty-Three Illustrious Persons)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://classics.mit.edu/Homer/iliad.3.iii.html" target="_blank" rel="noopener">Homer, The Iliad, tr. Samuel Butler</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://en.wikisource.org/wiki/Of_Anger" target="_blank" rel="noopener">Seneca, Of Anger (De Ira), trans. Aubrey Stewart (1900)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.nationalww2museum.org/war/articles/general-george-s-patton-world-war-ii" target="_blank" rel="noopener">General George S. Patton (Haley Guepet)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.history.com/articles/george-smith-patton" target="_blank" rel="noopener">George S. Patton (HISTORY.com Editors)</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0306.html">&larr; Kural 306</a>
+  <a href="kural-0308.html">Kural 308 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-031.html">The Not Being Angry</a>
+  <a class="skip-btn" href="kural-0311.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

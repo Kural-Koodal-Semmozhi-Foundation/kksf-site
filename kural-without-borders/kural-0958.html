@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 958 — Lineage | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 958</h1>
+<p class="adhikaram"><a href="adhikaram-096.html">Lineage</a> &middot; Kudimai &middot; <span class="tamil">குடிமை</span></p>
+
+<div class="tamil-text">நலத்தின்கண் நாரின்மை தோன்றின் அவனைக்
+குலத்தின்கண் ஐயப் படும்.</div>
+<div class="translit">Nalaththinkan naarinmai thondrin avanaik
+kulaththinkan aiyap padum.</div>
+
+<h2 class="section">Meaning</h2>
+<p>If someone who seems good shows a lack of love and kindness, people will start to doubt which family they really come from.</p>
+
+<h2 class="section">Elementary</h2>
+<p>If a boy from a famously kind family is mean to a puppy, people say, &#x27;Is he really from that kind family?&#x27; Valluvar says that being unkind makes others wonder where you came from.</p>
+
+<h2 class="section">University</h2>
+<p>Naar (நார்) is literally &#x27;fibre&#x27;, the tough strand that binds, and by extension affection or love; naarinmai (நாரின்மை) is the want of it, which Mu. Varadarasanar, Solomon Pappaiah and Puliyur Kesikan gloss as anbu-inmai or arul-inmai, lack of love or compassion. The opening word nalam (நலம்) is read in several ways: Mu. Varadarasanar takes it as one&#x27;s good qualities, Puliyur Kesikan as the family&#x27;s distinction, and Kalaignar as beauty and renown. Aiyap padum (ஐயப் படும், &#x27;will be doubted&#x27;) makes the striking claim that conduct can call ancestry itself into question, which is the hinge between this chapter&#x27;s praise of lineage and the ethical reading that says character, not birth, is the real proof. The Tamil text is identical on ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">When the serpent Nahusha asks Yudhishthira who is a true Brahmin, Yudhishthira answers that it is the one in whom truth, charity, forgiveness, good conduct, gentleness, austerity and compassion are seen, and that a Shudra with these marks is no Shudra and a Brahmin without them is no Brahmin.</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/hin/m03/index.htm" target="_blank" rel="noopener">Mahabharata, Vana Parva (Ajagara Parva, Nahusha&#x27;s questions), tr. K. M. Ganguli</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">In the Mahabharata Yudhishthira argues that conduct, not birth, is what proves a person&#x27;s standing.</div>
+  <div class="tieback">Like the Kural, he says that a lack of compassion casts doubt on any claim of high birth.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;They answered and said unto him, Abraham is our father. Jesus saith unto them, If ye were Abraham&#x27;s children, ye would do the works of Abraham.&rdquo;</div>
+  <div class="cite">&mdash; John 8:39 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">When his opponents boast of descent from Abraham, Jesus answers that their actions call that descent into question.</div>
+  <div class="tieback">This is the Kural&#x27;s logic exactly: unworthy conduct makes people doubt the lineage claimed.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you.&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 49:13 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur&#x27;an says tribes and lineages exist only so people can know one another, and that true nobility is righteousness.</div>
+  <div class="tieback">Like the Kural, it makes character, not pedigree, the real test of a person&#x27;s worth.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Anyone who has compassion for God&#x27;s creatures, it is known that he is of the descendants of Abraham, our father, and anyone who does not have compassion for God&#x27;s creatures, it is known that he is not of the descendants of Abraham, our father.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Beitzah.32b" target="_blank" rel="noopener">Babylonian Talmud, Beitzah 32b (William Davidson Edition, Koren-Steinsaltz English)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">When rich Babylonian Jews refused to help a visitor, a sage declared that their lack of compassion proved they did not truly descend from Abraham.</div>
+  <div class="tieback">This is almost word for word the Kural: lack of love makes one&#x27;s lineage doubtful.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Whosoever in this world kills living beings, once born or twice born, in whom there is no sympathy for living beings — know him as an outcast.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.07.piya.html" target="_blank" rel="noopener">Vasala Sutta, Sn 1.7, v. 2 (tr. Piyadassi Thera)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha tells a proud Brahmin that a lack of sympathy for living things, not birth, is what makes someone an outcast.</div>
+  <div class="tieback">Like the Kural, it says that the absence of love reveals what a person really is, whatever their birth.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Those who are full of anger and pride, who kill, lie, steal, and own property, are Brâhmanas without pure birth and knowledge; they are very bad fields.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 12.14 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">When Brahmins proud of their pure birth mock and beat the outcast-born monk Harikesa, the protecting Yaksha declares that their cruelty shows they lack the very birth they boast of.</div>
+  <div class="tieback">Their lack of kindness, as in the Kural, makes their claimed lineage doubtful, and the lecture ends by saying birth appears of no value beside virtue.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;His sons did not obey His Word; they turned their backs on Him as Guru.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://api.banidb.com/v2/angs/967" target="_blank" rel="noopener">Guru Granth Sahib, Ang 967, Raag Ramkali, Ramkali ki Vaar of Satta and Balwand (tr. BaniDB English)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In their Vaar in Raag Ramkali, the bards Satta and Balwand recall that Guru Nanak&#x27;s own sons would not accept his choice, so he installed his disciple Lehna as Guru Angad instead.</div>
+  <div class="tieback">The Kural says that a lack of love in someone who seems good makes people doubt his lineage; the Granth records that Guru Nanak&#x27;s sons, lacking that devotion, lost the inheritance to a disciple who had it.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Athena, disguised as Mentor, tells Telemachus that few sons are as good as their fathers, most are worse and only a few better, but that he has shown he has his father&#x27;s spirit.</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Homer/odyssey.6.vi.html" target="_blank" rel="noopener">Homer, Odyssey 2 (tr. Samuel Butler)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">The goddess treats a son&#x27;s conduct as the test of whether he truly carries his father&#x27;s line.</div>
+  <div class="tieback">Like the Kural, it implies that a son who lacks his family&#x27;s qualities makes people doubt the connection.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Seneca writes that a hall full of smoke-darkened ancestral portraits does not make a man noble, that the soul alone makes one well-born, and that the well-born man is the one fitted by nature for virtue.</div>
+  <div class="cite">&mdash; <a href="https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_44" target="_blank" rel="noopener">Seneca, Moral Letters 44 (tr. R. M. Gummere)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Seneca moves nobility from family records to character.</div>
+  <div class="tieback">Like the Kural, he implies that a man who lacks virtue has no real claim to his pedigree.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Lord Ashley carries the Mines Act of 1842</div>
+  <div class="rle-meta">1842 &middot; London, United Kingdom</div>
+  <div class="quote is-paraphrase">In 1842 a Royal Commission report on women and children working in British coal mines caused public dismay, and Lord Ashley, heir to the earldom of Shaftesbury, took up their cause in the House of Commons. He went down a coal mine himself to see the conditions, and pressed a bill through Parliament the same year. The Mines Act of 1842 banned women and girls, and boys under ten, from working underground.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Ashley used the standing of an aristocratic family on behalf of people who had no voice in Parliament, and became known as one of the great reformers of the century.</div>
+  <div class="tieback">The kural treats compassion as the mark of good birth whose absence makes people doubt a person&#x27;s lineage, and Ashley&#x27;s compassion was what made his nobility respected.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-96/" target="_blank" rel="noopener">Thirukkural Chapter 96: குடிமை / Nobility (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://thirukkural.net/ta/kural/adhigaram-096.html" target="_blank" rel="noopener">குடிமை - அதிகாரம் 96 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://sacred-texts.com/hin/m03/index.htm" target="_blank" rel="noopener">Mahabharata, Vana Parva (Ajagara Parva: Yudhishthira and Nahusha), tr. K. M. Ganguli</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Beitzah.32b" target="_blank" rel="noopener">Babylonian Talmud, Beitzah 32b (William Davidson Edition, Koren-Steinsaltz English)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.07.piya.html" target="_blank" rel="noopener">Vasala Sutta: Discourse on Outcasts (Sutta Nipata 1.7), trans. Piyadassi Thera</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://api.banidb.com/v2/angs/967" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://classics.mit.edu/Homer/odyssey.6.vi.html" target="_blank" rel="noopener">Homer, The Odyssey, tr. Samuel Butler</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_44" target="_blank" rel="noopener">Seneca, Moral Letters to Lucilius 44 (On Philosophy and Pedigrees), tr. R. M. Gummere</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Anthony-Ashley-Cooper-7th-earl-of-Shaftesbury" target="_blank" rel="noopener">Anthony Ashley Cooper, 7th earl of Shaftesbury</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/coalmines/" target="_blank" rel="noopener">Coal mines (Living Heritage)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0957.html">&larr; Kural 957</a>
+  <a href="kural-0959.html">Kural 959 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-096.html">Lineage</a>
+  <a class="skip-btn" href="kural-0961.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

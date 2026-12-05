@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 462 — Acting after Due Consideration | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 462</h1>
+<p class="adhikaram"><a href="adhikaram-047.html">Acting after Due Consideration</a> &middot; Therindhu Seyalvakai &middot; <span class="tamil">தெரிந்து செயல்வகை</span></p>
+
+<div class="tamil-text">தெரிந்த இனத்தொடு தேர்ந்தெண்ணிச் செய்வார்க்கு
+அரும்பொருள் யாதொன்றும் இல்.</div>
+<div class="translit">Therindha inaththotu therndhennich cheyvaarkku,
+Arumporul yaadhondrum il.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Nothing is too hard for people who first talk things over with carefully chosen advisers and then study the matter themselves before they act.</p>
+
+<h2 class="section">Elementary</h2>
+<p>If you pick good, trustworthy friends, talk your plan over with them, and think it through yourself too, there is almost nothing you cannot get done.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet joins two acts of discernment: தெரிந்த இனம் (a circle that has itself been tested and chosen — echoing the preceding chapters on seeking the help of the great and avoiding mean company, 44–46) and தேர்ந்து எண்ணி (having examined and reasoned). Counsel is only as good as the counsellors, so selection comes before consultation. The strong universal claim (‘no object is hard to attain’) is typical of Valluvar’s rhetoric, which states the ideal case to motivate the practice. The idea of the ruler’s council (mantra) was a central institution of classical Indian statecraft, and the Kural places it at the heart of deliberate action.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">Kautilya opens his chapter on counsel by teaching that all undertakings of state should be preceded by deliberation in a properly constituted council, and that counsel should be kept secret and taken with tested ministers.</div>
+  <div class="cite">&mdash; <a href="https://archive.org/details/Arthasastra_English_Translation" target="_blank" rel="noopener">Kautilya, Arthashastra, Book 1, Chapter 15</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">India’s classic manual of government says a king should never act on big matters alone: he should first talk them through with carefully chosen, trustworthy advisers.</div>
+  <div class="tieback">Same pairing as the Kural: chosen counsellors plus deliberation before action.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote is-paraphrase">Without counsel purposes are disappointed: but in the multitude of counsellors they are established.</div>
+  <div class="cite">&mdash; Proverbs 15:22 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Plans fail when people make them alone; they succeed when many wise advisers help shape them.</div>
+  <div class="tieback">Matches the Kural’s promise that consultation makes goals achievable.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote is-paraphrase">The Qur’an describes the believers as those “whose affair is [determined by] consultation among themselves” (shura).</div>
+  <div class="cite">&mdash; Qur’an 42:38 (Sahih International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Qur’an praises communities that decide their shared matters by talking them over together rather than by one person’s whim.</div>
+  <div class="tieback">Shura is the Islamic institution of deliberating with others before acting.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">Where no counsel is, the people fall: but in the multitude of counsellors there is safety.</div>
+  <div class="cite">&mdash; Proverbs 11:14 (Hebrew Bible; KJV rendering) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">A nation without good advice collapses; with many wise advisers it stays safe.</div>
+  <div class="tieback">Same principle as the Kural, applied to national affairs.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">When King Ajatasattu plans to attack the Vajjians, the Buddha says they will prosper and not decline so long as they meet together often, meet in harmony, and conduct their business in harmony.</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html" target="_blank" rel="noopener">Mahaparinibbana Sutta, Digha Nikaya 16</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha says a people who regularly gather and decide things together, in agreement, will be very hard to defeat.</div>
+  <div class="tieback">Collective, well-ordered deliberation makes a group strong, as in the Kural.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;This is the road to it: to serve the Gurus and the old (teachers), to avoid throughout foolish people, to apply oneself earnestly to study, and to ponder zealously on the meaning of the Sūtras.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra 32.3 (cf. 32.4–5) (tr. Hermann Jacobi, SBE 45, 1895; wisdomlib.org)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Uttaradhyayana&#x27;s path to deliverance begins with choosing one&#x27;s company: serve the teachers, shun fools, study, and reflect. The next verses tell the monk to select a companion of right understanding who equals or surpasses him in virtue (32.4–5).</div>
+  <div class="tieback">Like the Kural, it joins careful choice of counsellors with one&#x27;s own examination and reflection as the way to reach what is otherwise hard to attain.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;The chosen ones, the self-elect, are accepted and approved. The chosen ones are honored in the Court of the Lord. … The chosen ones meditate single-mindedly on the Guru.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 3, Japji Sahib (pauri 16), Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In the sixteenth pauri of Japji Sahib, Guru Nanak praises the panch, the chosen ones whose minds are fixed on the Guru, as accepted and pre-eminent. Later Sikh tradition took the five chosen Sikhs as the model for weighty collective decisions.</div>
+  <div class="tieback">The Kural says nothing is hard for those who deliberate with a well-chosen circle; Japji Sahib honours just such a tested, chosen company.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Volunteering for the night raid on the Trojan camp, Diomedes asks for a companion, saying that when two go together one sees the advantage before the other, while a man alone has thinner wit; he picks Odysseus.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad 10.222–247</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Diomedes chooses the cleverest partner he can find, because two minds notice what one would miss.</div>
+  <div class="tieback">Choosing the right companion to think with before a risky action is the Kural’s point.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;We deliberate not about ends but about means.” Aristotle adds that on important questions we call in others to help us deliberate, distrusting our own ability to decide alone.&rdquo;</div>
+  <div class="cite">&mdash; <a href="http://classics.mit.edu/Aristotle/nicomachaen.4.iv.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics III.3 (tr. W. D. Ross)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Aristotle says real deliberation is working out how to reach a goal, and for big decisions sensible people ask others for help.</div>
+  <div class="tieback">Aristotle’s deliberation with others mirrors the Kural’s deliberation with a chosen circle.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">The Delta Committee plans the Netherlands&#x27; Delta Works</div>
+  <div class="rle-meta">1953-1986 &middot; Zeeland and South Holland, Netherlands</div>
+  <div class="quote is-paraphrase">After the North Sea flood of 1 February 1953 killed more than 1,800 people in the Netherlands, the government set up a Delta Committee of experts led by the director-general of Rijkswaterstaat, A. G. Maris, within weeks. Its studies produced the Delta Plan in 1955, which became law in 1958, and over the following decades engineers built a chain of dams, sluices and storm-surge barriers, ending with the Eastern Scheldt barrier in 1986.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">A task once thought impossible, closing off the sea arms of the southwestern delta while keeping key shipping routes open, was achieved through years of study by a chosen body of specialists.</div>
+  <div class="tieback">The kural promises that nothing is too hard for those who deliberate with well-chosen counsellors and examine matters themselves, and the Delta Works grew from exactly such a committee.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/kural-461/" target="_blank" rel="noopener">Thirukural Chapter 47: தெரிந்துசெயல்வகை (Acting after due Consideration), Kurals 461–470</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/en/kural/kural-0461.html" target="_blank" rel="noopener">Thirukkural Adhigaram 47: Acting after due Consideration (Kurals 461–470)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.tamilsirukathaigal.com/thirukkural/kural/461-azhivadhooum-aavadhooum-aaki-vazhipayakkum.html" target="_blank" rel="noopener">Thirukkural 461–470, தெரிந்துசெயல்வகை</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://archive.org/details/Arthasastra_English_Translation" target="_blank" rel="noopener">Kautilya&#x27;s Arthaśāstra, translated by R. Shamasastry (1915), Book II Chapter 24, &#x27;The Superintendent of Agriculture&#x27;</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html" target="_blank" rel="noopener">Mahāparinibbāna Sutta, Dīgha Nikāya 16 (the Buddha&#x27;s last days; Ānanda&#x27;s grief), trans. Sister Vajirā and Francis Story</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad, Book 21, translated by A. T. Murray (Loeb Classical Library, 1924)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="http://classics.mit.edu/Aristotle/nicomachaen.4.iv.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics, Book IV</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="http://www.deltawerken.com/The-Deltaplan-/92.html" target="_blank" rel="noopener">The Deltaplan</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.britannica.com/event/North-Sea-flood" target="_blank" rel="noopener">North Sea flood of 1953</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0461.html">&larr; Kural 461</a>
+  <a href="kural-0463.html">Kural 463 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-047.html">Acting after Due Consideration</a>
+  <a class="skip-btn" href="kural-0471.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

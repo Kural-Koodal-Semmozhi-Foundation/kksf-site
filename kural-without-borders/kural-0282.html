@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 282 — The Absence of Fraud | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 282</h1>
+<p class="adhikaram"><a href="adhikaram-029.html">The Absence of Fraud</a> &middot; Kallaamai &middot; <span class="tamil">கள்ளாமை</span></p>
+
+<div class="tamil-text">உள்ளத்தால் உள்ளலும் தீதே பிறன்பொருளைக்
+கள்ளத்தால் கள்வேம் எனல்.</div>
+<div class="translit">Ullaththaal ullalum theethe piranporulaik,
+Kallaththaal kalvem enal.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Even thinking in your mind, “I will sneakily steal what belongs to someone else,” is wrong.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine thinking, “When no one is looking, I’ll trick my friend out of his toy.” Even if you never do it, just planning it is already a bad step, because every wrong action begins as a thought.</p>
+
+<h2 class="section">University</h2>
+<p>Valluvar moves culpability upstream from act to intention: uḷḷattāl uḷḷalum tītē — “even the thinking with the mind is evil.” The phrase kaḷḷattāl kaḷvēm (“we shall steal by craft”) specifies the content of the forbidden thought as a deliberate scheme, not a passing temptation, which is important for the ethical claim. This parallels the Tenth Commandment’s ban on coveting, the Buddhist teaching that mind precedes action, and the Gita’s account of how dwelling on objects breeds desire. Commentators note the psychological realism: fraud requires premeditation, so the only reliable defence is to refuse the premeditation itself.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;While contemplating the objects of the senses, a person develops attachment for them, and from such attachment lust develops, and from lust anger arises.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad Gita 2.62</a> <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Krishna traces a chain from mere contemplation of desirable things to attachment and then to consuming desire.</div>
+  <div class="tieback">Both texts say the danger starts in thought; dwelling on another’s wealth is the first link in the chain toward fraud.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders, Thefts, covetousness, wickedness, deceit…&rdquo;</div>
+  <div class="cite">&mdash; Mark 7:21-22 (KJV) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Jesus teaches that what defiles a person comes from inside the heart, listing thefts, covetousness and deceit among evils that start as inner thoughts.</div>
+  <div class="tieback">Same claim as the Kural: theft and deceit are born in the heart before the hand.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Whether you show what is within yourselves or conceal it, Allāh will bring you to account for it.&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 2:284 (Sahih International) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Qur’an teaches that God judges what lies hidden within a person as well as what is displayed.</div>
+  <div class="tieback">Supports the Kural’s claim that a concealed intention to defraud is already morally weighed.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Thou shalt not covet thy neighbour’s house; thou shalt not covet thy neighbour’s wife, nor his man-servant, nor his maid-servant, nor his ox, nor his ass, nor any thing that is thy neighbour’s.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">Exodus 20:14 (JPS 1917 numbering; 20:17 in Christian Bibles)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The last of the Ten Commandments forbids not an act but a desire directed at a neighbour’s property.</div>
+  <div class="tieback">Like the Kural, it makes the inner wish to take another’s goods itself a transgression.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Mind precedes all mental states. Mind is their chief; they are all mind-wrought. If with an impure mind a person speaks or acts suffering follows him like the wheel that follows the foot of the ox.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 1 (tr. Buddharakkhita) <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">The Dhammapada’s opening verse makes mind the source of every action and its consequences.</div>
+  <div class="tieback">Grounds the Kural’s claim that the fraudulent plan in the mind is already the root of the harm.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;It follows that activity actuated by impure dispositions is stealing (steya), whether external objects are taken or not.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/jainism/book/tattvartha-sutra-with-commentary" target="_blank" rel="noopener">Tattvārtha Sūtra 7.15, with Pūjyapāda&#x27;s Sarvārthasiddhi (tr. Vijay K. Jain, 2018; wisdomlib.org)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Commenting on the sutra that defines stealing as taking what is not given, Pūjyapāda holds that the guilt lies in the passion (pramatta-yoga) behind the act. A theft-minded disposition is therefore already stealing, even if nothing is actually taken.</div>
+  <div class="tieback">Valluvar says that merely thinking “I will take his property by cunning” is already a wrong. Pūjyapāda likewise places stealing in the impure disposition itself, whether or not anything is taken.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;False is the mind which covets the wealth of others.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 269, Raag Gauree, Sukhmani Sahib, Guru Arjan (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">In the Sukhmani, Guru Arjan names each faculty that goes astray: the hands that steal, the ears that slander, and here the mind that covets another&#x27;s wealth.</div>
+  <div class="tieback">The Kural finds wrong in merely thinking of taking another&#x27;s property by cunning. Guru Arjan likewise condemns the coveting mind itself, before any act.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In Glaucon’s tale in Plato’s Republic, the shepherd Gyges finds a ring that makes him invisible; secure from detection, he uses it to seduce the queen, kill the king and seize the kingdom.</div>
+  <div class="cite">&mdash; Plato, Republic II, 359c-360b (legend of the Ring of Gyges) <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">The legend asks what a person would do if he could take anything without being seen, exposing whether honesty is inner or merely fear of exposure.</div>
+  <div class="tieback">The Kural answers Gyges: the scheme formed in the unseen mind is already the wrong, detection or not.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;Nothing can possibly be conceived in the world, or even out of it, which can be called good, without qualification, except a good will.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.gutenberg.org/ebooks/5682" target="_blank" rel="noopener">Immanuel Kant, Groundwork of the Metaphysic of Morals, First Section (tr. T. K. Abbott)</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Kant opens the Groundwork by locating moral worth entirely in the will, not in outcomes.</div>
+  <div class="tieback">Converse of the Kural: if goodness lies in the will, a will set on fraud is already bad before it acts.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Judge Landis bans the Black Sox, including a player who took no money</div>
+  <div class="rle-meta">3 August 1921 &middot; Chicago, Illinois, United States</div>
+  <div class="quote is-paraphrase">Eight Chicago White Sox players were accused of conspiring with gamblers to lose the 1919 World Series, and on 2 August 1921 a jury acquitted them. The next day baseball commissioner Kenesaw Mountain Landis banned all eight for life, declaring that this applied regardless of the jury&#x27;s verdict and also to any player who sat in meetings where throwing games was discussed and did not tell his club. Third baseman Buck Weaver had accepted none of the money, but he had known of the scheme and kept silent, and his ban was never lifted.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-14">[14]</a> <a class="idx" href="#cite-15">[15]</a> <a class="idx" href="#cite-16">[16]</a></div>
+  <div class="explain">Landis treated involvement in planning a fraud, even without taking the reward, as disqualifying, which set the standard for integrity in American professional sport.</div>
+  <div class="tieback">The kural says that even forming the intention to take another&#x27;s property by cunning is already a wrong, and Landis&#x27;s ruling punished involvement in the scheme itself, not only the payoff.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-29/" target="_blank" rel="noopener">Thirukkural Chapter 29: கள்ளாமை / The Absence of Fraud (with Mu. Varadarasan, Solomon Pappaiah, Kalaignar and Sivayogi commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.tamilsurangam.in/literatures/pathinen_keezhkanakku/thirukural/thirukural29.html" target="_blank" rel="noopener">திருக்குறள் - 29.கள்ளாமை</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="http://www.thirukkural-thamizh.org/html/A029.html" target="_blank" rel="noopener">29. கள்ளாமை - களவு செய்யாமை (original sandhi text, split text and word-by-word gloss)</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://www.thirukural.ai/paal/aram/adhigaram-29" target="_blank" rel="noopener">திருக்குறள் - அறத்துப்பால் அதிகாரம் 29 | கள்ளாமை</a> <span class="tier">[web source]</span></li>
+<li id="cite-5"><a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad-gita As It Is (A.C. Bhaktivedanta Swami Prabhupada)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.wisdomlib.org/jainism/book/tattvartha-sutra-with-commentary" target="_blank" rel="noopener">Ācārya Umāsvāmī&#x27;s Tattvārthasūtra, with commentary</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12">Republic, Book X (the Myth of Er) (Plato) <span class="tier">[primary source]</span></li>
+<li id="cite-13"><a href="https://www.gutenberg.org/ebooks/5682" target="_blank" rel="noopener">Immanuel Kant, Fundamental Principles of the Metaphysic of Morals (trans. Thomas Kingsmill Abbott)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-14"><a href="https://sabr.org/research/article/judge-landis-and-baseballs-ban-hammer/" target="_blank" rel="noopener">Judge Landis and baseball&#x27;s ban hammer</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-15"><a href="https://www.britannica.com/question/What-happened-to-the-eight-players-in-the-Black-Sox-Scandal" target="_blank" rel="noopener">What happened to the eight players in the Black Sox Scandal? (The Editors of Encyclopaedia Britannica)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-16"><a href="https://www.history.com/this-day-in-history/september-28/black-sox-scandal-mlb-white-sox" target="_blank" rel="noopener">Eight MLB players indicted in Black Sox Scandal (History.com Editors)</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0281.html">&larr; Kural 281</a>
+  <a href="kural-0283.html">Kural 283 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-029.html">The Absence of Fraud</a>
+  <a class="skip-btn" href="kural-0291.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

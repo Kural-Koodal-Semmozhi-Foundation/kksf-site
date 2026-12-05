@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 701 — The Knowledge of Signals | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 701</h1>
+<p class="adhikaram"><a href="adhikaram-071.html">The Knowledge of Signals</a> &middot; Kurippu Arithal &middot; <span class="tamil">குறிப்பறிதல்</span></p>
+
+<div class="tamil-text">கூறாமை நோக்கக் குறிப்பறிவான் எஞ்ஞான்றும்
+மாறாநீர் வையக் கணி.</div>
+<div class="translit">Kooraamai nokkak kurippu-arivaan enjnjaandrum
+Maaraaneer vaiyak kani.</div>
+
+<h2 class="section">Meaning</h2>
+<p>A person who can look at someone and know what they mean without a word being said is always a jewel to this world surrounded by the sea.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine your friend comes to school looking quiet and droopy. Nobody says anything, but you notice, sit next to them, and share your snack. You understood without being told. Valluvar says a person who can do that is like a jewel the whole world wears.</p>
+
+<h2 class="section">University</h2>
+<p>The chapter opens a sequence in the Amaicciyal (section on ministers) that follows directly on ‘Conduct in the Presence of the King’ (ch. 70): having learned how near to stand, the minister must now learn to read the ruler’s unspoken kurippu (intention, inner purpose shown by outward sign). Parimelazhagar reads the subject as the minister and the object as the king: kooraamai (without his saying it) and nokka (by looking, i.e., at the face and eyes) he knows the intent, and such a man is ani (ornament, jewel) to the vaiyam (earth) whose maaraaneer (never-failing water, the ocean) surrounds it; enjnjaandrum means ‘at all times’. The hyperbole of ‘ornament to the world’ rather than ‘to the court’ signals that this faculty is rare and universally prized. The same title, Kurippu Arithal, reappears as chapter 110 in the Kamattuppal, where lovers read each other’s glances; commentators note the deliberate echo between political and amorous sign-reading. The standard text reads nokka; one online sandhi edition prints நோக்ககிக், evidently a misprint for நோக்கக் (some editions give நோக்கிக், with the same sense).</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;He shall also endeavour to read the mind and appearance of the king.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366123.html" target="_blank" rel="noopener">Kautilya, Arthashastra 5.5 (‘Time-Serving’), trans. R. Shamasastry</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">In the chapter on how a courtier serves the ruler, Kautilya makes reading the king’s mood from his looks and movements a standing duty of the minister.</div>
+  <div class="tieback">Kautilya names the same skill Valluvar praises: knowing the ruler’s intent from his appearance before he speaks.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Wherefore the king said unto me, Why is thy countenance sad, seeing thou art not sick? this is nothing else but sorrow of heart.&rdquo;</div>
+  <div class="cite">&mdash; Nehemiah 2:2 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">King Artaxerxes sees his cupbearer Nehemiah’s face and correctly reads grief in his heart before Nehemiah has said anything.</div>
+  <div class="tieback">A royal court scene in which the unspoken heart is read from the face, as the Kural describes.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;An ignorant [person] would think them self-sufficient because of their restraint, but you will know them by their [characteristic] sign. They do not ask people persistently [or at all].&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 2:273 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur’an describes needy people too dignified to beg; the careless think they are fine, but the perceptive recognise their need from outward signs.</div>
+  <div class="tieback">The praised person is the one who knows a need that is never spoken, just as the Kural praises reading the unsaid.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;And Joseph came in unto them in the morning, and saw them, and, behold, they were sad. And he asked Pharaoh’s officers ... saying: ‘Wherefore look ye so sad to-day?’&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">Genesis 40:6-7 (JPS 1917)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Joseph, a prisoner, notices from their faces that Pharaoh’s butler and baker are troubled, and that attentiveness leads to his interpreting their dreams and later to his rise at court.</div>
+  <div class="tieback">Joseph’s rise begins with reading unspoken trouble on a face, the very skill the Kural says makes a man a jewel.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;‘Such is your thinking, here is where your thinking is, thus is your mind.’ And however much he may read, that’s exactly how it is, and not otherwise.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/an/an03/an03.060.than.html" target="_blank" rel="noopener">Anguttara Nikaya 3.60, Sangarava Sutta, trans. Thanissaro Bhikkhu</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha lists reading another’s mind, first of all by means of a sign, as one of three recognised wonders, and says the accurate reader is never wrong.</div>
+  <div class="tieback">Buddhism likewise treats accurately knowing another’s unspoken mind as a rare and admired power.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;A monk who, on receiving an order from his superior, walks up to him, watching his nods and motions, is called well-behaved.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra 1.2 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Uttaradhyayana opens its lecture on discipline by defining the good disciple as one who attends to his teacher&#x27;s unspoken nods and gestures, not only to his words.</div>
+  <div class="tieback">Like the Kural, it treats reading a superior&#x27;s silent signs as the mark of the person most worth having in the presence of authority.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;He alone is a Sikh, a friend, a relative and a sibling, who walks in the Way of the Guru&#x27;s Will.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 601, Raag Sorath, Guru Amar Das (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Amar Das defines the true disciple as one who lives inside the Guru&#x27;s bhana (will), already moving with it rather than waiting to be told.</div>
+  <div class="tieback">The Kural praises the one who grasps a master&#x27;s intention without a word being said; Gurbani honours the Sikh who is so attuned that he walks within the Guru&#x27;s will.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote">&ldquo;No one noticed his distress except Alcinous, who was sitting near him, and heard the heavy sighs that he was heaving.&rdquo;</div>
+  <div class="cite">&mdash; Homer, Odyssey 8 (trans. Samuel Butler) <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Odysseus hides his tears under his cloak while the bard sings of Troy; only King Alcinous perceives his grief and tactfully ends the song.</div>
+  <div class="tieback">Alcinous is the Kural’s ornament in action: he understands a guest’s silent sorrow and acts on it without being asked.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Seneca tells Lucilius that a person’s character can be gathered from the smallest things: the way they walk, move a hand, answer, or carry their face.</div>
+  <div class="cite">&mdash; <a href="https://en.wikisource.org/wiki/Moral_letters_to_Lucilius" target="_blank" rel="noopener">Seneca, Moral Letters to Lucilius 52 (trans. R. M. Gummere)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">For the Stoic, outward signs are constant evidence of the inner man for anyone who pays attention.</div>
+  <div class="tieback">Seneca supports the Kural’s premise that the attentive can know a mind without being told.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Jane Goodall watches David Greybeard make and use a tool</div>
+  <div class="rle-meta">1960 &middot; Gombe Stream, Tanzania</div>
+  <div class="quote is-paraphrase">In mid-1960 Jane Goodall, a 26-year-old without formal scientific training, began a field study of wild chimpanzees at Gombe on Lake Tanganyika for the paleoanthropologist Louis Leakey. After months of patient watching she gained the trust of an older male she named David Greybeard, and late in 1960 she saw him strip a twig and use it to fish termites from a mound, evidence that chimpanzees make and use tools. Her long study went on to reveal chimpanzee personalities, emotions and social bonds, and she became one of the best-known naturalists in the world.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">By reading the gestures and expressions of animals that could tell her nothing in words, Goodall changed how science understood both chimpanzees and humans.</div>
+  <div class="tieback">The kural praises the person who understands what others intend without a word being said as an ornament to the world, and Goodall&#x27;s wordless understanding of the chimpanzees made her a figure honoured worldwide.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-71/" target="_blank" rel="noopener">Thirukkural Chapter 71: குறிப்பறிதல் / The Knowledge of Indications (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="http://thirukkural-thamizh.org/html/A071.html" target="_blank" rel="noopener">71. குறிப்பறிதல் — Thirukkural, sandhi-joined text</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366123.html" target="_blank" rel="noopener">Kautilya, Arthashastra, Book 5, Chapter 5: Time-Serving, trans. R. Shamasastry</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/an/an03/an03.060.than.html" target="_blank" rel="noopener">Sangarava Sutta: To Sangarava (AN 3.60), trans. Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10">Odyssey, Book 12 (the Sirens episode) (Homer) <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://en.wikisource.org/wiki/Moral_letters_to_Lucilius" target="_blank" rel="noopener">Seneca, Moral Letters to Lucilius (tr. Richard Mott Gummere, Loeb, 1917–1925)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.smithsonianmag.com/science-nature/jane-goodall-legendary-primatologist-and-anthropologist-dies-at-91-180984251/" target="_blank" rel="noopener">Jane Goodall, Legendary Primatologist and Anthropologist, Dies at 91 (Margaret Osborne)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.history.com/articles/jane-goodall-research" target="_blank" rel="noopener">How Jane Goodall Changed the Way We See Animals (Sarah Pruitt)</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0700.html">&larr; Kural 700</a>
+  <a href="kural-0702.html">Kural 702 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-071.html">The Knowledge of Signals</a>
+  <a class="skip-btn" href="kural-0711.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

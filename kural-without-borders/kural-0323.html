@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 323 — Not Killing | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 323</h1>
+<p class="adhikaram"><a href="adhikaram-033.html">Not Killing</a> &middot; Kollaamai &middot; <span class="tamil">கொல்லாமை</span></p>
+
+<div class="tamil-text">ஒன்றாக நல்லது கொல்லாமை மற்றதன்
+பின்சாரப் பொய்யாமை நன்று.</div>
+<div class="translit">Ondraaka nalladhu kollaamai matradhan
+Pinsaarap poiyaamai nandru.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Not killing stands alone as the greatest good. Right behind it, in second place, comes not lying.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Think of a race where first prize is gold and second is silver. Valluvar gives the gold medal to “never kill” and the silver medal to “never lie.” Both are winners, but not hurting any living thing comes first.</p>
+
+<h2 class="section">University</h2>
+<p>Here Valluvar explicitly ranks two virtues he has treated separately: kollaamai (non-killing) is good “as one” (oṉṟāka) — unique and incomparable — and poyyāmai (truthfulness, the subject of chapter 30) is good “following behind it.” This is notable because in chapter 30 he had praised truth in superlative terms; the commentators reconcile the two by saying truth is supreme among virtues of speech, but non-killing is supreme absolutely. The ordering precisely mirrors Patañjali’s list of yamas, where ahiṃsā precedes satya, and the Buddhist precepts, where abstaining from killing is first and false speech fourth. It also contrasts with Gandhi, who, while treating the two as inseparable, made Truth the end and ahimsa the means.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;ahiṃsā-satya-asteya-brahmacarya-aparigrahā yamāḥ” — non-violence, truthfulness, non-stealing, continence and non-possessiveness are the restraints.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/hinduism/book/the-yoga-sutras-of-patanjali" target="_blank" rel="noopener">Yoga Sutras of Patañjali 2.30</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Patañjali lists the five yamas (ethical restraints) of yoga, with ahimsa first and satya second.</div>
+  <div class="tieback">Identical ranking to the Kural: non-killing first, truthfulness immediately after.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Thou shalt do no murder, Thou shalt not commit adultery, Thou shalt not steal, Thou shalt not bear false witness,&rdquo;</div>
+  <div class="cite">&mdash; Matthew 19:18 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">When asked which commandments lead to life, Jesus lists them beginning with the prohibition on murder.</div>
+  <div class="tieback">Like the Kural, it places not killing at the head of the list, with honesty (no false witness) following.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And those who do not invoke with Allāh another deity or kill the soul which Allāh has forbidden [to be killed], except by right, and do not commit unlawful sexual intercourse.&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 25:68 (Saheeh International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Among the qualities of the servants of the Most Merciful, refraining from unjust killing is named immediately after refusing idolatry.</div>
+  <div class="tieback">Shows unjust killing ranked among the very gravest sins, near the top of the moral order as in the Kural.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Keep thee far from a false matter; and the innocent and righteous slay thou not: for I will not justify the wicked.&rdquo;</div>
+  <div class="cite">&mdash; Exodus 23:7 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Torah’s law of justice places the command to shun falsehood and the command not to kill the innocent in a single verse.</div>
+  <div class="tieback">Binds together exactly the two virtues the Kural ranks — not lying and not killing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi” — I undertake the training rule to abstain from taking life.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/kn/khp/khp.2.than.html" target="_blank" rel="noopener">Pañcasīla (Five Precepts), Khuddakapāṭha 2</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The first of the five lay precepts is abstaining from killing; abstaining from false speech (musāvādā) is the fourth.</div>
+  <div class="tieback">As in the Kural, non-killing is the first and foundational precept, with non-lying following among the core rules.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote is-paraphrase">In the Jain list of the five great vows (mahāvratas) taken by monks and the five lesser vows (aṇuvratas) of laypeople, the vow of non-killing (ahiṃsā) always stands first and the vow of truthfulness (satya) second, as in the account of Mahāvīra&#x27;s five great vows and their clauses.</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe22/index.htm" target="_blank" rel="noopener">Ācārāṅga Sūtra II.15 (the five great vows; tr. Hermann Jacobi, SBE 22, 1884)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Jainism orders its vows with non-injury at the head and abstention from falsehood immediately after it.</div>
+  <div class="tieback">Valluvar ranks non-killing as the peerless good with not-lying following close behind; the Jain sequence of vows gives precisely this order.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Truth is higher than everything; but higher still is truthful living.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 62, Siree Raag, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Nanak places truth, and above all a life lived in truth, at the very top of the spiritual life.</div>
+  <div class="tieback">The Kural ranks non-killing first and truthfulness second; Guru Nanak&#x27;s ranking differs, placing truthful living above everything, so the parallel lies in the shared high esteem for truth rather than in the order.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Hesiod names Horkos (Oath), who most afflicts men who knowingly swear falsely, while the avenging Erinyes, born from the blood of the wounded Ouranos, punish bloodshed.</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/HesiodTheogony.html" target="_blank" rel="noopener">Hesiod, Theogony 185, 231–232</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Early Greek myth assigns divine punishers to both the perjurer and the shedder of blood.</div>
+  <div class="tieback">Shows falsehood and bloodshed as twin cosmic offences, though without the Kural’s explicit ranking.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;Ahimsa and Truth are so intertwined that it is practically impossible to disentangle and separate them.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.mkgandhi.org/yeravda/chap02.php" target="_blank" rel="noopener">M. K. Gandhi, From Yeravda Mandir, ch. 2 “Ahimsa or Love”</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Gandhi likens the two to two sides of a coin, but calls ahimsa the means and Truth the end.</div>
+  <div class="tieback">Like Valluvar, Gandhi ranks and pairs non-violence and truth; interestingly he inverts the Kural’s order, placing Truth highest.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Miep Gies hides the Frank family and saves Anne Frank&#x27;s diary</div>
+  <div class="rle-meta">July 1942 - August 1944 &middot; Amsterdam, Netherlands</div>
+  <div class="quote is-paraphrase">In July 1942 Otto Frank asked his employee Miep Gies to help hide his family from deportation, and she agreed. For more than two years she, her husband Jan and several colleagues secretly brought food, supplies and news to the eight people hiding in the Secret Annex, concealing their presence from the authorities. After the hiding place was raided on 4 August 1944, Gies gathered Anne Frank&#x27;s diary and papers, kept them in her desk, and later gave them to Otto Frank, the only survivor.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">Gies and her colleagues risked their own lives and lived a long concealment to protect others, and her rescue of the diary preserved one of the most widely read books of the twentieth century.</div>
+  <div class="tieback">The kural ranks not killing first and not lying second, and Gies&#x27;s two years of necessary concealment were in the service of protecting life.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-33/" target="_blank" rel="noopener">கொல்லாமை / Not killing, Chapter 33 — Thirukural (with Mu. Varadarasan, Solomon Pappaiah, Kalaignar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukural.ai/paal/aram/adhigaram-33" target="_blank" rel="noopener">திருக்குறள் - அறத்துப்பால் அதிகாரம் 33 | கொல்லாமை</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.gunathamizh.com/2020/09/33.html" target="_blank" rel="noopener">திருக்குறள் - அதிகாரம் - 33. கொல்லாமை</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://www.wisdomlib.org/hinduism/book/the-yoga-sutras-of-patanjali" target="_blank" rel="noopener">Patañjali, Yoga Sūtras, Samādhi Pāda 1.33 (maitrī-karuṇā-muditā-upekṣāṇām)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/kn/khp/khp.2.than.html" target="_blank" rel="noopener">Khuddakapatha 2: Dasa Sikkhapada (Training Rules) / Pañcasīla</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe22/index.htm" target="_blank" rel="noopener">Ākārāṅga Sūtra (Acaranga Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.theoi.com/Text/HesiodTheogony.html" target="_blank" rel="noopener">Theogony (Hesiod)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.mkgandhi.org/yeravda/chap02.php" target="_blank" rel="noopener">From Yeravda Mandir (Ashram Observances), ch. 2 “Ahimsa or Love”</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.annefrank.org/en/anne-frank/main-characters/miep-gies/" target="_blank" rel="noopener">Miep Gies</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.britannica.com/biography/Miep-Gies" target="_blank" rel="noopener">Miep Gies (The Editors of Encyclopaedia Britannica)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://www.yadvashem.org/righteous/stories/gies.html" target="_blank" rel="noopener">Hermine (Miep) and Jan Augustus Gies</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0322.html">&larr; Kural 322</a>
+  <a href="kural-0324.html">Kural 324 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-033.html">Not Killing</a>
+  <a class="skip-btn" href="kural-0331.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

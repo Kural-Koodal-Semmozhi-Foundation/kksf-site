@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 587 — Detectives | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 587</h1>
+<p class="adhikaram"><a href="adhikaram-059.html">Detectives</a> &middot; Otraadal &middot; <span class="tamil">ஒற்றாடல்</span></p>
+
+<div class="tamil-text">மறைந்தவை கேட்கவற் றாகி அறிந்தவை
+ஐயப்பாடு இல்லதே ஒற்று.</div>
+<div class="translit">Maraindhavai kaetkavat raagi arindhavai
+Aiyappaadu illadhae otru.</div>
+
+<h2 class="section">Meaning</h2>
+<p>A spy is someone who can uncover hidden secrets and has no doubt at all about what he has found.</p>
+
+<h2 class="section">Elementary</h2>
+<p>A good detective in a mystery story does two things: she finds the hidden clues, and she checks them until she is sure before she tells anyone. Guessing isn’t enough. This kural says a real investigator uncovers secrets and makes sure they are true.</p>
+
+<h2 class="section">University</h2>
+<p>மறைந்தவை கேட்க வற்று ஆகி means ‘being able (வற்று, ‘capable’) to hear what is concealed’. அறிந்தவை ஐயப்பாடு இல்லது means ‘having no doubt about what has been learned’. Mu. Varadarasanar glosses the second half as being able to decide firmly without wavering. Pappaiah adds that the spy draws secrets ‘from the very mouth of those who did the deed’, and Kalaignar that he learns through those who are present at secret meetings. So the couplet sets two standards, access to secrets and certainty about them, and the next two couplets (588-589) add a check on that certainty from the king’s side. The text is identical across the three sources, apart from the sandhi யறிந்தவை / யையப்பா டில்லதே in thirukkural-thamizh.org.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;A skilful person capable of guessing the mind of others is a fraudulent disciple. Having encouraged such a spy with honour and money rewards, the minister shall tell him, ‘Sworn to the king and myself, thou shalt inform us of whatever wickedness thou findest in others.’&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc365589.html" target="_blank" rel="noopener">Kautilya, Arthashastra 1.11 (trans. R. Shamasastry)</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Kautilya’s first class of spy is chosen for his skill at reading hidden intentions and is bound by oath to report them.</div>
+  <div class="tieback">Reading what others hide is the Kural’s மறைந்தவை கேட்க வற்று.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;For there is nothing covered, that shall not be revealed; neither hid, that shall not be known. Therefore whatsoever ye have spoken in darkness shall be heard in the light; and that which ye have spoken in the ear in closets shall be proclaimed upon the housetops.&rdquo;</div>
+  <div class="cite">&mdash; Luke 12:2-3 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Jesus teaches that whispered secrets will eventually be heard and brought into the open.</div>
+  <div class="tieback">Secrets told ‘in the ear in closets’ are exactly the மறைந்தவை the Kural’s spy is able to hear.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And a man came from the farthest end of the city, running. He said, ‘O Moses, indeed the eminent ones are conferring over you [intending] to kill you, so leave [the city]; indeed, I am to you of the sincere advisors.’&rdquo;</div>
+  <div class="cite">&mdash; Quran 28:20 (Sahih International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">A well-wisher learns of the chiefs’ secret plot and rushes to warn Moses with a clear, certain report.</div>
+  <div class="tieback">He learns a closed council’s hidden plan and delivers it without hesitation, as the Kural’s ideal informant would.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;And one of his servants said, None, my lord, O king: but Elisha, the prophet that is in Israel, telleth the king of Israel the words that thou speakest in thy bedchamber.&rdquo;</div>
+  <div class="cite">&mdash; 2 Kings 6:12 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The king of Aram suspects a traitor because Israel always knows his plans, and learns that the prophet Elisha reveals even words spoken in his bedchamber.</div>
+  <div class="tieback">Knowing ‘the words spoken in the bedchamber’ is the furthest reach of the Kural’s hearing of hidden things.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">In the Mahā-Ummagga Jātaka, the sage Mahosadha’s trained parrot, sent to the court of King Cūḷani-Brahmadatta, overhears the king and his chaplain Kevaṭṭa secretly plotting to conquer all of India and brings the plan back to his master.</div>
+  <div class="cite">&mdash; <a href="https://www.palikanon.com/english/pali_names/maha/mahaummagga_jat_546.htm" target="_blank" rel="noopener">Mahā-Ummagga Jātaka (Jātaka 546), as summarised in the Dictionary of Pali Proper Names (paraphrase)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Jātaka shows a hidden plot being discovered and reported with certainty in time for the wise minister to act.</div>
+  <div class="tieback">The parrot overhears what was meant to stay hidden, which is the Kural’s ideal of hearing the concealed.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;(The excellence of faith depends on the following) eight points: 1. that one has no doubts (about the truth of the tenets); 2. that one has no preference (for heterodox tenets); 3. that one does not doubt its saving qualities …&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra 28.31 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The first limb of right faith in Jainism (niḥśaṅkita) is freedom from doubt about what has been rightly understood.</div>
+  <div class="tieback">The Kural&#x27;s ideal spy is left with no doubt about what he has found; Jainism likewise prizes conviction free of doubt as the first mark of sound understanding.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;O Nanak, the Creator knows everything; nothing can be hidden from Him.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 302, Raag Gauree (Gauree ki Vaar, salok), Guru Ram Das (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In a salok of Gauree ki Vaar, Guru Ram Das reminds the listener that no concealed act or intention escapes the Creator&#x27;s knowledge.</div>
+  <div class="tieback">The Kural&#x27;s spy can draw out what is hidden and is left with no doubt about it; Gurbani gives such complete and certain knowledge of hidden things to God alone.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">When Demeter searches everywhere for her stolen daughter, it is Helios, the Sun who watches over gods and men, who tells her the hidden truth: Zeus had given Persephone to Hades, who carried her off to the underworld.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0138%3Ahymn%3D2" target="_blank" rel="noopener">Homeric Hymn to Demeter 62-87 (paraphrase)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Only the all-seeing Sun knows the concealed deed, and he reports it plainly and with certainty.</div>
+  <div class="tieback">Helios has what the Kural requires: access to what is hidden and an account free of doubt.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Descartes’ first rule of method is never to accept anything as true that he does not clearly know to be so, and to include nothing in his judgments beyond what is presented to his mind so clearly and distinctly that he has no occasion to doubt it.</div>
+  <div class="cite">&mdash; <a href="https://www.gutenberg.org/ebooks/59" target="_blank" rel="noopener">René Descartes, Discourse on Method, Part 2 (paraphrase)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Descartes makes freedom from doubt the test for accepting any proposition.</div>
+  <div class="tieback">The Kural’s ஐயப்பாடு இல்லது (‘free of doubt’) applies the same standard to a spy’s findings.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Marian Rejewski breaks the German Enigma machine</div>
+  <div class="rle-meta">1932-1939 &middot; Warsaw, Poland</div>
+  <div class="quote is-paraphrase">At the end of 1932 Marian Rejewski, a young mathematician in the Polish Cipher Bureau, used mathematical methods to reconstruct the wiring of the German military Enigma machine, and with Jerzy Rozycki and Henryk Zygalski he went on to read German Enigma messages through the 1930s. In 1938 the team built a device called the bomba to help find daily settings. In July 1939, at Pyry near Warsaw, Polish intelligence handed over its methods and reconstructed Enigma machines to British and French representatives.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Rejewski drew out secrets that Germany believed to be beyond reach, and did so with mathematical rigour that left no doubt about the results.</div>
+  <div class="tieback">The kural describes the spy who can draw out what is hidden and has no doubt about what he has found, and Rejewski&#x27;s reconstruction of Enigma met both standards.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-59/" target="_blank" rel="noopener">Thirukkural Chapter 59: ஒற்றாடல் / Detectives (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-059.html" target="_blank" rel="noopener">ஒற்றாடல் - அதிகாரம் 59 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="http://thirukkural-thamizh.org/html/A059.html" target="_blank" rel="noopener">59. ஒற்றாடல் (ஒற்றரை ஆளும் திறம்) - Thirukkural text</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc365589.html" target="_blank" rel="noopener">Kautilya, Arthashastra, Book 1, Chapter 11: The Institution of Spies, trans. R. Shamasastry</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.palikanon.com/english/pali_names/maha/mahaummagga_jat_546.htm" target="_blank" rel="noopener">Mahā Ummagga Jātaka (No. 546), Dictionary of Pali Proper Names (G. P. Malalasekera)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0138%3Ahymn%3D2" target="_blank" rel="noopener">Homeric Hymn 2, To Demeter, translated by Hugh G. Evelyn-White (Loeb Classical Library, 1914)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.gutenberg.org/ebooks/59" target="_blank" rel="noopener">Discourse on the Method (Part 3) (René Descartes)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Rejewski/" target="_blank" rel="noopener">Marian Adam Rejewski (J. J. O&#x27;Connor and E. F. Robertson)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://aw.gov.pl/en/history/enigma-decryption/183,Enigma-decryption.pdf" target="_blank" rel="noopener">Enigma decryption</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0586.html">&larr; Kural 586</a>
+  <a href="kural-0588.html">Kural 588 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-059.html">Detectives</a>
+  <a class="skip-btn" href="kural-0591.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 445 — Seeking the Aid of Great Men | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 445</h1>
+<p class="adhikaram"><a href="adhikaram-045.html">Seeking the Aid of Great Men</a> &middot; Periyaaraith Thunaikkodal &middot; <span class="tamil">பெரியாரைத் துணைக்கோடல்</span></p>
+
+<div class="tamil-text">சூழ்வார்கண் ணாக ஒழுகலான் மன்னவன்
+சூழ்வாரைச் சூழ்ந்து கொளல்.</div>
+<div class="translit">Soozhvaarkan naaka ozhukalaan mannavan
+Soozhvaaraich soozhndhu kolal.</div>
+
+<h2 class="section">Meaning</h2>
+<p>A king must use his advisers as his eyes, so he should choose them only after thinking very carefully.</p>
+
+<h2 class="section">Elementary</h2>
+<p>A king can’t see everything himself, so his advisers are like his eyes. If your eyes are bad, you can’t see clearly. So this kural says a leader must think very carefully before choosing advisers.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet plays on the root ‘soozh’ (to deliberate, plan): ‘soozhvaar’ are those who deliberate, and the king must ‘soozhndhu’ (deliberate) in choosing them. The wordplay enacts the argument — deliberation is needed to choose the deliberators. ‘Kan aaka’ (as eyes) is the governing metaphor: a king perceives his realm largely through ministers’ reports and judgments, so their quality determines the accuracy of his vision. The later chapter on ministers (Amaichu, ch. 64) builds on this principle.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;Sovereignty (rájatva) is possible only with assistance. A single wheel can never move. Hence he shall employ ministers and hear their opinion.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://archive.org/details/Arthasastra_English_Translation" target="_blank" rel="noopener">Kautilya, Arthashastra 1.7 (tr. R. Shamasastry)</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Kautilya holds that no ruler can govern alone; he must appoint ministers and listen to them.</div>
+  <div class="tieback">Same premise: the ruler depends on counselors and must choose and heed them.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Where no counsel is, the people fall: but in the multitude of counsellors there is safety.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 11:14 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">A people whose leaders lack good counsel collapse; many sound advisers bring security.</div>
+  <div class="tieback">Affirms the ruler’s dependence on counselors that the Kural expresses.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;… and whose affair is [determined by] consultation among themselves.&rdquo;</div>
+  <div class="cite">&mdash; Quran 42:38 (Sahih International); cf. 3:159 <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Quran praises believers who settle their affairs by mutual consultation (shura); elsewhere (3:159) it tells the Prophet himself to consult his companions.</div>
+  <div class="tieback">Consultation as a pillar of rule parallels the Kural’s ruler who sees through his counselors.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">Jethro sees Moses judging the people alone from morning to evening and counsels him to choose able men, God-fearing, truthful and hating bribes, as judges over the people; Moses heeds him.</div>
+  <div class="cite">&mdash; Exodus 18:13–26 <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Moses accepts that a leader cannot see and judge everything himself and must select capable, upright helpers.</div>
+  <div class="tieback">Both the need for counselors and the careful criteria for choosing them echo the Kural.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">Among the conditions of welfare the Buddha gives for the Vajjian republic: they meet often in assembly, and they honor, respect, and revere their elders and deem them worthy of being listened to.</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html" target="_blank" rel="noopener">Mahaparinibbana Sutta, DN 16</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">A polity remains strong as long as it deliberates together and heeds its elders.</div>
+  <div class="tieback">Governance through heeded counsel, as in the Kural.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;So a novice who has not mastered the Law, does not know the Law, not being awakened; but afterwards he knows it well through the words of the Ginas, as with his eye (the wanderer sees the way) after sunrise.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sutrakritanga 1.14.12–13 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Sutrakritanga says the untrained novice is like a guide in the dark night, and that the teaching of the Jinas becomes his eye, letting him see the road as if the sun had risen.</div>
+  <div class="tieback">Valluvar says a king sees through his counsellors as his eyes and so must choose them with care. The Jain text likewise treats wise instruction as the eye by which one who cannot see finds the way.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;The Guru has applied the true ointment of spiritual wisdom to my eyes.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 124, Raag Maajh, Guru Amar Das (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Amar Das describes the Guru as the one who gives true sight, anointing the eyes with spiritual wisdom (gian anjan).</div>
+  <div class="tieback">The Kural says a king sees through his counsellors as his eyes and must choose them carefully; in Gurbani the Guru is the one who gives the eyes true vision.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In Iliad 10, Diomedes, asked to pick a companion for a night raid, chooses Odysseus, observing that when two go together, one sees before the other how profit may be gained.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad 10.222–247</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Diomedes deliberately chooses the shrewdest partner as a second pair of eyes.</div>
+  <div class="tieback">Almost literally the Kural’s counselor-as-eyes chosen with care.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Machiavelli writes that the first opinion one forms of a prince and of his understanding comes from observing the men he has around him; if they are capable and faithful, he may be reckoned wise.</div>
+  <div class="cite">&mdash; <a href="https://www.marxists.org/reference/archive/machiavelli/works/prince/ch23.htm" target="_blank" rel="noopener">Machiavelli, The Prince, ch. 22 (tr. W. K. Marriott)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">A ruler’s own wisdom is judged by the quality of the ministers he chooses.</div>
+  <div class="tieback">Shares the Kural’s view that selecting counselors is itself the test of a ruler.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Elizabeth I chooses William Cecil as her chief minister</div>
+  <div class="rle-meta">November 1558 &middot; England, United Kingdom</div>
+  <div class="quote is-paraphrase">On her accession to the English throne in November 1558, Elizabeth I appointed William Cecil, an experienced administrator, as her principal secretary of state. Cecil served her for about 40 years until his death in 1598, first as secretary and from 1572 as Lord Treasurer, having been made Baron Burghley in 1571. He handled almost all of the queen&#x27;s formal correspondence and was her most trusted adviser through most of her reign.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Elizabeth&#x27;s first and most lasting decision as queen was the choice of the minister through whose reports and judgement she would see her kingdom.</div>
+  <div class="tieback">The kural says a king must treat his counsellors as his eyes and therefore choose them with great care, and Elizabeth&#x27;s careful choice of Cecil served her for four decades.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-45/" target="_blank" rel="noopener">Thirukural Chapter 45: பெரியாரைத் துணைக்கோடல் (Seeking the Aid of Great Men)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/en/kural/kural-0441.html" target="_blank" rel="noopener">Thirukkural Adhigaram 45 – Seeking the Aid of Great Men</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://ta.wikisource.org/wiki/திருக்குறள்_பரிமேலழகர்_உரை/பொருட்பால்/45.பெரியாரைத்துணைக்கோடல்" target="_blank" rel="noopener">திருக்குறள் பரிமேலழகர் உரை / பொருட்பால் / 45. பெரியாரைத்துணைக்கோடல்</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-4"><a href="https://archive.org/details/Arthasastra_English_Translation" target="_blank" rel="noopener">Kautilya&#x27;s Arthaśāstra, translated by R. Shamasastry (1915), Book II Chapter 24, &#x27;The Superintendent of Agriculture&#x27;</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html" target="_blank" rel="noopener">Maha-parinibbana Sutta: Last Days of the Buddha (DN 16), tr. Sister Vajira &amp; Francis Story</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sūtrakṛtāṅga (Sutrakritanga)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad, Book 21, translated by A. T. Murray (Loeb Classical Library, 1924)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.marxists.org/reference/archive/machiavelli/works/prince/ch23.htm" target="_blank" rel="noopener">The Prince, tr. W. K. Marriott, chs. XXII–XXIII</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Elizabeth-I/Accession" target="_blank" rel="noopener">Elizabeth I: Accession</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.historyofparliamentonline.org/volume/1509-1558/member/cecil-william-152021-1598" target="_blank" rel="noopener">CECIL, William (1520/21-1598)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0444.html">&larr; Kural 444</a>
+  <a href="kural-0446.html">Kural 446 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-045.html">Seeking the Aid of Great Men</a>
+  <a class="skip-btn" href="kural-0451.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

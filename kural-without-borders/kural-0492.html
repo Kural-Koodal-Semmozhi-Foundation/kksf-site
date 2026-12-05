@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 492 — Knowledge of Location | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 492</h1>
+<p class="adhikaram"><a href="adhikaram-050.html">Knowledge of Location</a> &middot; Idanarithal &middot; <span class="tamil">இடனறிதல்</span></p>
+
+<div class="tamil-text">முரண்சேர்ந்த மொய்ம்பி னவர்க்கும் அரண்சேர்ந்தாம்
+ஆக்கம் பலவுந் தரும்.</div>
+<div class="translit">Muranserntha moimbi navarkkum aransernthaam
+Aakkam palavun tharum.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Even for people who are already strong in battle, fighting from a safe, well-protected place gives them many extra advantages.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Even the strongest kid in a snowball fight does better behind a snow wall. Being strong is good, but being strong and in a safe spot is much better.</p>
+
+<h2 class="section">University</h2>
+<p>‘Muran’ means hostility or opposition and ‘moimbu’ means strength, so the first line describes people strong enough to take on an enemy. ‘Aran’ is the fortress, one of the six limbs of the state that later gets its own chapter (74, அரண்), and ‘aakkam’ is gain or prosperity. The ‘-um’ (even) in ‘navarkkum’ is the point: position adds to strength and is no substitute for the lack of it, which is why Parimelazhagar reads the verse as saying that even the mighty gain from a secure base. Modern glosses widen ‘aran’ to any safe place of operation, not only a walled fort (thirukkural-thamizh.org: ‘the place of action is safe’). Older printings show the sandhi ‘மொய்ம்பி னவர்க்கு மரண்சேர்ந்தா மாக்கம்’.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;As enemies do not hurt these (beings, when they are) sheltered by (their) fortresses, even so foes (can) not injure a king who has taken refuge in his fort.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/hin/manu/manu02.htm" target="_blank" rel="noopener">Manusmriti 7.73 (tr. G. Bühler)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Manu lists the kinds of forts (desert, water, forest, earthwork, armed camp, hill) and compares a king in his fort to animals that are safe in their own shelters.</div>
+  <div class="tieback">Like the Kural, this makes the aran (fortified position) a source of power beyond the king’s own strength.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Upon this rock I will build my church; and the gates of hell shall not prevail against it.&rdquo;</div>
+  <div class="cite">&mdash; Matthew 16:18 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Jesus says the community he is founding will stand on a rock that no hostile power can overcome.</div>
+  <div class="tieback">The image is a secure foundation that makes its occupants hard to overcome, which is the Kural’s aran.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote is-paraphrase">At the Battle of the Trench (al-Khandaq, 627 CE), the outnumbered Muslims of Medina dug a trench across the open northern approach on Salman al-Farisi’s advice, and the confederate army could not force its way through.</div>
+  <div class="cite">&mdash; <a href="https://archive.org/details/TheLifeOfMohammedGuillaume" target="_blank" rel="noopener">Ibn Ishaq, Sirat Rasul Allah (tr. A. Guillaume), account of the Trench; cf. Quran 33:9–25</a> <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">A prepared defensive line let a much smaller force hold off a large coalition until the siege fell apart.</div>
+  <div class="tieback">The Kural says a secure position adds advantages even to fighters who are already strong, and the trench did this for Medina.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;The conies are but a feeble folk, yet make they their houses in the rocks.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 30:26 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Proverbs counts the rock-hyrax among creatures that are small but very wise, because it makes up for weakness by living among rocks.</div>
+  <div class="tieback">The hyrax is a picture of the Kural’s aran: safety comes from where you are.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">The Buddha compares a disciple to a king’s frontier fortress with a deep foundation post, a moat, a patrol road, many weapons, troops, a wise gatekeeper, high walls and ample stores. Such a fortress cannot be taken by enemies from outside.</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/an/an07/an07.063.than.html" target="_blank" rel="noopener">Aṅguttara Nikāya 7.63 (7.67 in some editions), Nagara Sutta: The Fortress</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Each part of the fortress stands for a spiritual quality that keeps the practitioner safe from Mara.</div>
+  <div class="tieback">The Kural’s point that a fortified position multiplies security is the literal basis of this simile.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Making Faith his fortress, Penance and Self-control the bolt (of its gate), Patience its strong wall, so that guarded in three ways it is impregnable; … (in this way) a sage will be the victor in battle and get rid of the Saṃsâra.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 9.20-22 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">When Indra urges King Nami to build walls, gates and a moat, Nami replies with a fortress made of virtues, guarded threefold and impregnable.</div>
+  <div class="tieback">The kural says even the strong gain greatly by fighting from a fortress; Nami agrees that a fortress brings victory, but his fortress is faith and patience and his battle is against karma.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;The Sanctuary of the Lord&#x27;s Feet is my fortress and battlement.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 742, Raag Soohee, Guru Arjan (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Guru Arjan names God&#x27;s protection as his fort and rampart, the secure position from which he faces every threat.</div>
+  <div class="tieback">The Kural says even the strong gain much by fighting from a fortified position; Guru Arjan names the one fortress Gurbani trusts above all others.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">When Athens asked Delphi about the Persian invasion, the oracle said that a ‘wooden wall’ alone would stay unconquered. Themistocles took this to mean the fleet and persuaded the Athenians to place their hope in the ships and the waters around Salamis.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126" target="_blank" rel="noopener">Herodotus, Histories 7.141–143 (tr. A. D. Godley)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Athens survived by picking the defensive position that suited it best, which was the sea, rather than trusting its city walls.</div>
+  <div class="tieback">The Kural says the right place of refuge multiplies a people’s strength, and the Athenians found theirs in the ships.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;The good fighters of old first put themselves beyond the possibility of defeat, and then waited for an opportunity of defeating the enemy.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.gutenberg.org/ebooks/132" target="_blank" rel="noopener">Sun Tzu, The Art of War IV.1 (tr. Lionel Giles)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Sun Tzu says securing yourself comes before attacking, and is something within your own control.</div>
+  <div class="tieback">The Kural’s secured base (aran) is exactly this first step of making yourself impossible to defeat.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Constantinople&#x27;s walls withstand the Arab siege of 717-718</div>
+  <div class="rle-meta">717-718 &middot; Constantinople (Istanbul), Byzantine Empire</div>
+  <div class="quote is-paraphrase">Soon after Leo III became Byzantine emperor in 717, a large Umayyad army and fleet laid siege to Constantinople, which was protected by the massive Theodosian land walls and by sea walls. Behind these fortifications, and using the incendiary weapon known as Greek fire against the enemy fleet, the defenders held out through a harsh winter while the besiegers suffered from hunger and disease. With a Bulgar force also attacking them, the Arab army withdrew in August 718.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-11">[11]</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">The victory checked the Arab advance into southeastern Europe and showed how a fortified capital multiplied the strength of its defenders.</div>
+  <div class="tieback">The kural says that even those already strong in war gain many advantages from a secure fortified position, and Leo&#x27;s forces held on because they fought from behind Constantinople&#x27;s walls.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.thirukkural.net/ta/kural/adhigaram-050.html" target="_blank" rel="noopener">இடன் அறிதல், Adhigaram 50, Thirukkural (Kurals 491–500), with commentaries by Puliyur Kesikan, Mu. Varadarasan, Solomon Pappaiah and Mu. Karunanidhi</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="http://thirukkural-thamizh.org/html/A050.html" target="_blank" rel="noopener">50. இடனறிதல் (Thirukkural with old continuous text, word-by-word gloss and commentary)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://sacred-texts.com/hin/manu/manu02.htm" target="_blank" rel="noopener">The Laws of Manu, tr. Georg Bühler (Sacred Books of the East, vol. 25, 1886)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5"><a href="https://archive.org/details/TheLifeOfMohammedGuillaume" target="_blank" rel="noopener">Ibn Ishaq, Sirat Rasul Allah, translated by A. Guillaume as The Life of Muhammad (Oxford University Press, 1955)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-6"><a href="https://www.accesstoinsight.org/tipitaka/an/an07/an07.063.than.html" target="_blank" rel="noopener">Aṅguttara Nikāya 7.63 (7.67), Nagara Sutta: The Fortress</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126" target="_blank" rel="noopener">Herodotus, The Histories, trans. A. D. Godley (1920)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.gutenberg.org/ebooks/132" target="_blank" rel="noopener">Sun Tzu, The Art of War (tr. Lionel Giles, 1910)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.britannica.com/biography/Leo-III" target="_blank" rel="noopener">Leo III (Byzantine emperor)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-12"><a href="https://www.worldhistory.org/Theodosian_Walls/" target="_blank" rel="noopener">Theodosian Walls</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0491.html">&larr; Kural 491</a>
+  <a href="kural-0493.html">Kural 493 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-050.html">Knowledge of Location</a>
+  <a class="skip-btn" href="kural-0501.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

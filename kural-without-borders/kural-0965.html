@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 965 — Honour | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 965</h1>
+<p class="adhikaram"><a href="adhikaram-097.html">Honour</a> &middot; Maanam &middot; <span class="tamil">மானம்</span></p>
+
+<div class="tamil-text">குன்றின் அனையாரும் குன்றுவர் குன்றுவ
+குன்றி அனைய செயின்.</div>
+<div class="translit">Kundrin anaiyaarum kundruvar kundruva
+Kundri anaiya seyin.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Even people as great as a mountain become small if they do something low, even something as tiny as a kunri seed (a small red bean).</p>
+
+<h2 class="section">Elementary</h2>
+<p>A big, beautiful glass of milk can be spoiled by one tiny drop of ink. This kural says even a very great person can lose respect by doing one small mean thing.</p>
+
+<h2 class="section">University</h2>
+<p>A celebrated piece of wordplay on the root kundru (குன்று): kundru as noun means &#x27;hill&#x27; (kundrin anaiyaar, those like a hill), as verb &#x27;to diminish&#x27; (kundruvar, they will be lowered), kundruva are &#x27;diminishing&#x27; (debasing) acts, and kundri (குன்றி) is the kunrimani, the small red-and-black seed of Abrus precatorius used as a jeweller&#x27;s weight. The contrast of hill and seed sets the scale: the smallest dishonour outweighs the largest standing. Mu. Varadarasanar and Solomon Pappaiah both read kundri anaiya as &#x27;even a kunrimani&#x27;s weight&#x27;. Pope keeps the botanical sense: &#x27;If meanness, slight as abrus grain, by men be wrought.&#x27; Text identical on both sources.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">At Kurukshetra, Yudhishthira, famed for never lying, tells Drona that Ashvatthama is dead, speaking the words the elephant softly so that Drona believes his son has been killed; his chariot, which had always moved a little above the ground, at once sinks to touch the earth.</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/hin/m07/index.htm" target="_blank" rel="noopener">Mahabharata, Drona Parva (the death of Drona)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">A single half-truth from a man renowned for truth brings him down from his elevated state.</div>
+  <div class="tieback">This is the Kural&#x27;s mountain brought low by a seed-sized fault.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;A little leaven leaveneth the whole lump.&rdquo;</div>
+  <div class="cite">&mdash; Galatians 5:9 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Paul warns that a small amount of corruption spreads through the whole.</div>
+  <div class="tieback">Both texts say that a small wrong is enough to spoil something great.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And whoever does an atom&#x27;s weight of evil will see it.&rdquo;</div>
+  <div class="cite">&mdash; Quran 99:8 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Quran says that no evil is too small to be counted.</div>
+  <div class="tieback">Like the Kural&#x27;s seed-sized act, even the smallest wrong matters.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Dead flies make the ointment of the perfumer fetid and putrid; So doth a little folly outweigh wisdom and honour.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">Ecclesiastes 10:1 (JPS 1917, via Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Kohelet says a small folly spoils a person&#x27;s wisdom and honour, as dead flies spoil fine perfume.</div>
+  <div class="tieback">An almost one-to-one match: a small act outweighs great honour.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Think not lightly of evil, saying, ‘It will not come to me.’ Drop by drop is the water pot filled. Likewise, the fool, gathering it little by little, fills himself with evil.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 121 (tr. Acharya Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha warns that small wrongs add up.</div>
+  <div class="tieback">Both texts warn against treating a small wrong as harmless.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote is-paraphrase">After renouncing his kingdom, Bahubali stands motionless in meditation for a year, but omniscience does not come because a trace of pride remains: he will not bow to his younger brothers who became monks before him. Only when his sisters Brahmi and Sundari tell him to get down from the elephant of pride does he let it go and attain kevala jnana.</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/jainism/book/trishashti-shalaka-purusha-caritra" target="_blank" rel="noopener">Hemachandra, Trishashti-shalaka-purusha-charitra, Book 1 (Bharata and Bahubali; tr. Helen M. Johnson)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Even a hero of great austerity is held back by a small remnant of pride (mana).</div>
+  <div class="tieback">As in the Kural, a tiny fault in a mountain-like person is enough to bring him down.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;O Kabeer, the gate of liberation is narrow, less than one-tenth of a mustard seed. The mind has become as big as an elephant; how can it pass through this gate?&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 509, Raag Gujri, Gujri ki Vaar, salok (attributed to Kabir, in the Vaar of Guru Amar Das) (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">A salok in Guru Amar Das&#x27;s Gujri ki Vaar, opening with Kabir&#x27;s name, contrasts a gate smaller than a mustard seed with a mind swollen to the size of an elephant by ego.</div>
+  <div class="tieback">The Kural sets a mountain against a tiny kunri seed to show that the smallest debasing act brings the great low; this verse sets the tiny seed against the huge elephant to show how bulk of self blocks the way.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In later tradition, Thetis dips the infant Achilles in the river Styx to make him invulnerable, holding him by the heel; that one untouched spot is where Paris&#x27; arrow later kills the greatest of the Greek warriors.</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/StatiusAchilleid1A.html" target="_blank" rel="noopener">Statius, Achilleid 1.133-134, 268-270 (the Styx dipping); not in Homer</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">One small weak point brings down the mightiest hero.</div>
+  <div class="tieback">It mirrors the Kural&#x27;s contrast between a mountain-sized man and a seed-sized flaw.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Aristotle describes shame (aidos) as a kind of fear of disrepute, and says it suits the young; the good man should not need it, because he will not voluntarily do bad actions at all.</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics 4.9 (tr. W. D. Ross)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">For Aristotle the good person avoids every disgraceful act, not just large ones.</div>
+  <div class="tieback">The Kural adds the warning that even a small disgraceful act lowers a great person.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Diego Maradona is sent home from the 1994 World Cup</div>
+  <div class="rle-meta">June 1994 &middot; Foxborough, Massachusetts, United States (1994 FIFA World Cup)</div>
+  <div class="quote is-paraphrase">Diego Maradona, captain of Argentina and one of the most celebrated footballers in history, failed a drug test after a World Cup match against Nigeria on 25 June 1994, when laboratory analysis found ephedrine-related stimulants in his sample. He was withdrawn from the tournament, and in August 1994 FIFA banned him from football for 15 months. Maradona denied taking the substance intentionally, saying he had taken a replacement diet product; he never played in a World Cup again.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">One failed test, involving a substance far smaller in scale than his achievements, ended the World Cup career of a national hero and became the lasting image of his final tournament.</div>
+  <div class="tieback">The kural says that even people as great as a mountain are brought low by a debasing act no bigger than a kunri seed, and Maradona&#x27;s fall came from a few traces of a banned stimulant.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-97/" target="_blank" rel="noopener">Thirukkural, Chapter 97: மானம் / Honour (Kurals 961-970), with commentaries of Sivayogi Sivakumar, Mu. Varadarasan, Solomon Pappaiah and Kalaignar, and G. U. Pope&#x27;s English couplets</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-097.html" target="_blank" rel="noopener">Thirukkural, Adhigaram 97 மானம் (Kurals 961-970) with commentaries of Puliyur Kesikan, Mu. Varadarasan, Solomon Pappaiah and Mu. Karunanidhi</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://sacred-texts.com/hin/m07/index.htm" target="_blank" rel="noopener">The Mahabharata, Book 7: Drona Parva (the death of Drona and Yudhishthira&#x27;s half-truth)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.wisdomlib.org/jainism/book/trishashti-shalaka-purusha-caritra" target="_blank" rel="noopener">Triṣaṣṭiśalākāpuruṣacaritra of Hemacandra (Lives of Sixty-Three Illustrious Persons)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.theoi.com/Text/StatiusAchilleid1A.html" target="_blank" rel="noopener">Statius, Achilleid, Book 1</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html" target="_blank" rel="noopener">Nicomachean Ethics, Book IV (Aristotle)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.upi.com/Archives/1994/08/24/Maradona-banned-for-15-months/3217777700800/" target="_blank" rel="noopener">Maradona banned for 15 months</a> <span class="tier">[web source]</span></li>
+<li id="cite-13"><a href="https://www.deseret.com/1994/8/24/19126852/fifa-hits-maradona-with-15-month-ban" target="_blank" rel="noopener">FIFA hits Maradona with 15-month ban</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0964.html">&larr; Kural 964</a>
+  <a href="kural-0966.html">Kural 966 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-097.html">Honour</a>
+  <a class="skip-btn" href="kural-0971.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

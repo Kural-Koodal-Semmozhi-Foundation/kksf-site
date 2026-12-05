@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 727 — Dread Avoidance | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 727</h1>
+<p class="adhikaram"><a href="adhikaram-073.html">Dread Avoidance</a> &middot; Avaiyanjaamai &middot; <span class="tamil">அவையஞ்சாமை</span></p>
+
+<div class="tamil-text">பகையகத்துப் பேடிகை ஒள்வாள் அவையகத்து
+அஞ்சு மவன்கற்ற நூல்.</div>
+<div class="translit">Pakaiyakaththup pedikai olvaal avaiyakaththu
+Anju mavankatra nool.</div>
+
+<h2 class="section">Meaning</h2>
+<p>The learning of someone who is afraid to speak in front of a group is like a shiny sword in the hand of a coward facing the enemy.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Picture a very sharp, shiny sword held by someone who is shaking too hard to lift it. It looks impressive but does nothing. Learning you’re too scared to share is just like that sword.</p>
+
+<h2 class="section">University</h2>
+<p>This couplet turns 726 into a single simile: pēṭi kai oḷ vāḷ, “the bright sword in the hand of a pēṭi.” In classical Tamil, pēṭi means a person who is neither man nor woman, traditionally glossed as a eunuch or hermaphrodite. Pope and Drew translate it “hermaphrodite,” and Pope’s verse has “sexless being.” The martial culture of the time used such a person as a stock figure for someone unfit for battle; the image reflects that period’s assumptions, not a judgement the modern reader needs to share. Varadarasanar, Pappaiah and Kalaignar all stress uselessness: the sword is fine, but the hand fails it. The couplet also repeats 723’s pakai-y-akattu / avai-y-akattu frame. The sandhi text reads “பேடிகை யொள்வா ளவையகத் / தஞ்சு மவன்கற்ற நூல்.”</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;O son of Pṛthā, do not yield to this degrading impotence. It does not become you. Give up such petty weakness of heart and arise, O chastiser of the enemy.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad Gita 2.3 (trans. A. C. Bhaktivedanta Swami Prabhupada)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Krishna rebukes Arjuna’s collapse with the word klaibya, the state of a klība, a man unfit for manly action, and tells him to stand up.</div>
+  <div class="tieback">The Gita uses the same kind of image as the Kural’s pēṭi, a warrior disarmed by fear, to shame a skilled man into using his skill.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote is-paraphrase">In the garden of Gethsemane, Peter draws his sword and cuts off the ear of the high priest’s servant. Hours later, in the high priest’s courtyard, he denies knowing Jesus when a servant girl questions him.</div>
+  <div class="cite">&mdash; John 18:10, 18:15-17 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Peter’s sword is quick, but his courage fails him the moment he has to speak before those around him.</div>
+  <div class="tieback">This is the Kural’s pairing of sword and assembly, showing that a drawn blade is no proof of courage to speak.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And whoever turns his back to them on such a day, unless swerving [as a strategy] for war or joining [another] company, has certainly returned with anger [upon him] from Allah&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 8:16 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur’an condemns the fighter who flees the battle line out of fear.</div>
+  <div class="tieback">An armed man who flees is the first half of the Kural’s simile.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;What man is there that is fearful and faint-hearted? let him go and return unto his house, lest his brethren’s heart melt as his heart.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">Deuteronomy 20:8 (JPS 1917, Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Before battle, the Torah sends fearful soldiers home, because a frightened fighter is of no use and weakens everyone else.</div>
+  <div class="tieback">An armed but fearful man is useless, which is the core of the Kural’s simile.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Firstly, one warrior falters and founders at the mere sight of a cloud of dust. He doesn’t stay firm, and fails to plunge into battle.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://suttacentral.net/an5.75/en/sujato" target="_blank" rel="noopener">Anguttara Nikaya 5.75, Yodhājīva Sutta (trans. Bhikkhu Sujato)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha describes five kinds of warrior, the first of whom loses his nerve before the fighting even starts, and compares them to monks who give up.</div>
+  <div class="tieback">An armed man who falters before battle is exactly the pēṭi’s useless sword.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;As at the time of the battle the coward looks behind him for a ditch, thicket, or other hiding-place, (thinking that) nobody knows who will win; &#x27;A moment&#x27;s moment will bring the decision; when we lose, we shall fly.&#x27; Thus thinks the coward.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sutrakritanga I.3.3.1-2 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Sutrakritanga uses the coward who plans his escape in battle as a picture of weak monks who, when tested, fall back on worldly skills instead of standing firm.</div>
+  <div class="tieback">The Kural&#x27;s learned man who fears the assembly is like a sharp sword in a coward&#x27;s hand before the enemy; the Jain text uses the same coward-in-battle figure for someone whose equipment is wasted by lack of nerve.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;He alone is known as a spiritual hero, who fights in defense of religion. He may be cut apart, piece by piece, but he never leaves the field of battle.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 1105, Raag Maru, Bhagat Kabir (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Bhagat Kabir defines the true hero as one who actually stands and fights for the right and never quits the field.</div>
+  <div class="tieback">The Kural pictures learning held by the fearful as a bright sword in the hand of one unfit to fight, never used; Kabir&#x27;s hero is the opposite, one who uses his strength and stays on the field.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">When Hector challenges any Achaean champion to single combat, the Greek chiefs sit silent, ashamed to refuse and afraid to accept, until old Nestor shames them and nine warriors finally stand up.</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Homer/iliad.3.iii.html" target="_blank" rel="noopener">Homer, Iliad 7.92-169</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Fully armed heroes are frozen by fear until they are reproached.</div>
+  <div class="tieback">Weapons in the hands of men gripped by fear are worth nothing until courage returns.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Epictetus notes that a lyre player who sings and plays well on his own becomes anxious when he walks into the theatre. The cause is not a lack of skill but his wish for applause, which is not in his control.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0236" target="_blank" rel="noopener">Epictetus, Discourses 2.13 (“On Anxiety”)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Fear of the audience, not lack of ability, is what makes a skilled performer falter.</div>
+  <div class="tieback">The skill is sharp but unusable once the performer is afraid, like the gleaming sword in the Kural.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Henry Cavendish&#x27;s electrical discoveries stay unpublished for a century</div>
+  <div class="rle-meta">1770s to 1879 &middot; London, England, and Cambridge, England</div>
+  <div class="quote is-paraphrase">Henry Cavendish published an early version of his theory of electricity in 1771, but although he continued to work on the subject he published nothing more on it. His manuscripts, recording many careful experiments, remained with his family for about a hundred years. James Clerk Maxwell acquired them in 1874 and published an edition in 1879, showing that Cavendish had anticipated results later credited to others.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Results that could have advanced the science of electricity in Cavendish&#x27;s lifetime lay hidden, so that others received the credit for rediscovering them.</div>
+  <div class="tieback">The kural compares the learning of one who will not use it before the assembly to a gleaming sword in a hand that never strikes, and Cavendish&#x27;s unpublished electrical work is a vivid case of fine learning left unused.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-73/" target="_blank" rel="noopener">Thirukkural Chapter 73: அவையஞ்சாமை / Not to dread the Council (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="http://thirukkural-thamizh.org/html/A073.html" target="_blank" rel="noopener">73. அவையஞ்சாமை (அவையில் பேச அச்சம் கொள்ளாதிருத்தல்) — Thirukkural, sandhi-joined text</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad-gita As It Is (A.C. Bhaktivedanta Swami Prabhupada)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://suttacentral.net/an5.75/en/sujato" target="_blank" rel="noopener">Anguttara Nikaya 5.75: Warriors (1st) (Paṭhamayodhājīva Sutta), trans. Bhikkhu Sujato</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sūtrakṛtāṅga (Sutrakritanga)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://classics.mit.edu/Homer/iliad.3.iii.html" target="_blank" rel="noopener">Homer, The Iliad, tr. Samuel Butler</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0236" target="_blank" rel="noopener">Epictetus, Discourses, Book 3, ch. 22: On the Cynic Calling</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Henry-Cavendish/Experiments-with-electricity" target="_blank" rel="noopener">Henry Cavendish: Experiments with electricity (Trevor H. Levere)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://ClerkMaxwellFoundation.org/Editing_Cavendish.pdf" target="_blank" rel="noopener">Editing Cavendish (James Clerk Maxwell Foundation)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0726.html">&larr; Kural 726</a>
+  <a href="kural-0728.html">Kural 728 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-073.html">Dread Avoidance</a>
+  <a class="skip-btn" href="kural-0731.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

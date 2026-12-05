@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 230 — Philanthropy | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 230</h1>
+<p class="adhikaram"><a href="adhikaram-023.html">Philanthropy</a> &middot; Eekai &middot; <span class="tamil">ஈகை</span></p>
+
+<div class="tamil-text">சாதலின் இன்னாத தில்லை இனிததூஉம்
+ஈதல் இயையாக் கடை.</div>
+<div class="translit">Saadhalin innaadhadhu illai inidhadhooum
+Eedhal iyaiyaak kadai.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Nothing is more painful than dying. But even dying feels sweet when a person can no longer give to others.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Everyone thinks the worst thing in the world is dying. But this kural says a truly kind person would feel even worse if they could never help anyone again. For them, being unable to give is the saddest thing of all.</p>
+
+<h2 class="section">University</h2>
+<p>The final couplet of the chapter uses a hyperbolic reversal: death, the ultimate இன்னாதது (painful thing), becomes இனிது (sweet) — the emphatic அதூஉம், ‘even that’ — at the point where giving is no longer possible (ஈதல் இயையாக் கடை). The claim measures the worth of a life by its capacity to give: a life without that capacity is, for the generous person, worse than no life. Commentators read it as describing either the giver who has lost his means or one who faces a suppliant with nothing left to offer. The closing hyperbole makes giving not merely a virtue among others but the very thing that makes life worth living, bringing the chapter to a climax.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">In the Mahabharata, King Shibi is tested by gods who take the form of a hawk chasing a dove. When the dove seeks refuge with him, Shibi refuses to give it up and instead offers the hawk an equal weight of his own flesh, finally placing his whole body on the scales rather than fail to give protection.</div>
+  <div class="cite">&mdash; <a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">Mahabharata, Vana Parva, story of King Shibi (Sivi)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Shibi would rather give up his life than fail to give what is asked of him.</div>
+  <div class="tieback">Embodies the Kural’s claim that for the generous, being unable to give is worse than death.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;For to me to live is Christ, and to die is gain. But if I live in the flesh, this is the fruit of my labour... Nevertheless to abide in the flesh is more needful for you.&rdquo;</div>
+  <div class="cite">&mdash; Philippians 1:21-24 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Paul says death would be gain for him; the only reason to go on living is to serve others.</div>
+  <div class="tieback">Like the Kural, life’s value is measured by what one can give to others; without that, death is preferable.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And spend [in the way of Allāh] from what We have provided you before death approaches one of you and he says, ‘My Lord, if only You would delay me for a brief term so I would give charity and be of the righteous.’&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 63:10 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur’an pictures a dying person whose deepest regret is not having given charity while they could.</div>
+  <div class="tieback">Links death and the lost chance to give, as the Kural does.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Treasures of wickedness profit nothing: but righteousness delivereth from death.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 10:2 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Proverbs says that righteousness (tzedakah, a word later used for charity) saves from death, while ill-gotten treasure is useless.</div>
+  <div class="tieback">Like the Kural, it ties giving and death together, treating righteousness/charity as what gives life its value.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">In the Sivi Jataka, King Sivi, who gives alms daily, longs to give something from his own body. When a blind brahmin (Sakka in disguise) asks for an eye, he gladly gives both eyes, and is later rewarded with divine sight.</div>
+  <div class="cite">&mdash; <a href="https://en.wikipedia.org/wiki/Jataka_tales" target="_blank" rel="noopener">Jataka No. 499, Sivi Jataka</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Bodhisatta king values the chance to give more than his own body and sight.</div>
+  <div class="tieback">Shows the Kural’s attitude that for a true giver, giving outweighs even the greatest personal loss.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote is-paraphrase">Samantabhadra defines sallekhanā, the Jain practice of voluntarily giving up the body by gradual fasting, as something undertaken for the sake of dharma. It is permitted only when calamity, famine, old age or incurable disease makes it impossible to go on living righteously.</div>
+  <div class="cite">&mdash; <a href="https://archive.org/details/TheRatnaKarandaSravakachara" target="_blank" rel="noopener">Samantabhadra, Ratnakaraṇḍa Śrāvakācāra 122 (cf. tr. Champat Rai Jain, 1917)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">In Jain householder ethics, a person may calmly accept death when life can no longer be used to practise dharma. This &#x27;wise death&#x27; is treated as a final religious act, not as a defeat.</div>
+  <div class="tieback">Valluvar says death becomes sweet when one can no longer give. Jainism also accepts death once a life can no longer serve its moral purpose, but for Jains that purpose is self-purification rather than giving.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Without meditating in remembrance on the Lord, one&#x27;s life is like that of a snake. This is how the faithless cynic lives, forgetting the Naam, the Name of the Lord.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 239, Raag Gauree, Guru Arjan (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Guru Arjan compares a life without remembrance of God to a snake&#x27;s long but harmful life.</div>
+  <div class="tieback">The Kural says death becomes sweet when one can no longer give, measuring life by its usefulness; Guru Arjan likewise judges a long life empty of its true purpose as no better than a snake&#x27;s.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In Euripides’ Alcestis, when no one else will die in place of King Admetus, his wife Alcestis gives her own life for him, choosing death over a life in which she could not give him the gift of survival.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0155" target="_blank" rel="noopener">Euripides, Alcestis</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Alcestis treats giving, even of her own life, as more important than living.</div>
+  <div class="tieback">Reflects the Kural’s scale of values in which giving outweighs life itself.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;He would prefer a short period of intense pleasure to a long one of mild enjoyment, a twelvemonth of noble life to many years of humdrum existence, and one great and noble action to many trivial ones.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Aristotle/nicomachaen.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics IX.8 (tr. W. D. Ross)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Aristotle says the good person will give up wealth and even life for friends and country, because a short noble life beats a long empty one.</div>
+  <div class="tieback">Like the Kural, it measures life by the noble giving it makes possible, not by its length.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Julius Rosenwald&#x27;s fund is required to spend itself out</div>
+  <div class="rle-meta">1917-1948 &middot; Chicago, Illinois, United States</div>
+  <div class="quote is-paraphrase">Julius Rosenwald, president of Sears, Roebuck and Company, established the Julius Rosenwald Fund in 1917, chiefly to improve education for African American students, and gave much of his fortune during his lifetime. He opposed permanent endowments and stipulated that the fund spend its assets within 25 years of his death. After he died in 1932 the fund continued its work and closed in 1948.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-11">[11]</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">Rosenwald treated wealth as something to be given away within a lifetime and a generation, not preserved for its own sake.</div>
+  <div class="tieback">The kural measures a life by its capacity to give, and Rosenwald arranged his fortune so that its whole purpose would be exhausted in giving.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-23/" target="_blank" rel="noopener">Thirukural Chapter 23: ஈகை / Giving (Tamil text, commentaries by Mu. Varadarasan, Solomon Pappaiah, Kalaignar; Pope couplet translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://murugaa.com/thirukkural/chapters/23" target="_blank" rel="noopener">திருக்குறள் 23. ஈகை — Thirukkural Chapter 23 with Meaning</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">The Mahabharata of Krishna-Dwaipayana Vyasa, Book 18: Svargarohanika Parva</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://en.wikipedia.org/wiki/Jataka_tales" target="_blank" rel="noopener">Jataka tales (overview of the Jataka collection, including the Sasa and Sivi Jatakas)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-7"><a href="https://archive.org/details/TheRatnaKarandaSravakachara" target="_blank" rel="noopener">Ratnakaraṇḍa Śrāvakācāra of Samantabhadra (The Householder&#x27;s Dharma)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0155" target="_blank" rel="noopener">Euripides, Alcestis (438 BCE), translated by David Kovacs, Loeb Classical Library</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://classics.mit.edu/Aristotle/nicomachaen.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics, tr. W. D. Ross</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.britannica.com/topic/Julius-Rosenwald-Fund" target="_blank" rel="noopener">Julius Rosenwald Fund</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-12"><a href="https://www.nps.gov/people/julius-rosenwald.htm" target="_blank" rel="noopener">Julius Rosenwald</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0229.html">&larr; Kural 229</a>
+  <a href="kural-0231.html">Kural 231 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-023.html">Philanthropy</a>
+  <a class="skip-btn" href="kural-0231.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

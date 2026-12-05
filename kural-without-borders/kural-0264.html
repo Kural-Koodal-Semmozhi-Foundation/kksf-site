@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 264 — Penance | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 264</h1>
+<p class="adhikaram"><a href="adhikaram-027.html">Penance</a> &middot; Thavam &middot; <span class="tamil">தவம்</span></p>
+
+<div class="tamil-text">ஒன்னார்த் தெறலும் உவந்தாரை ஆக்கலும்
+எண்ணின் தவத்தான் வரும்.</div>
+<div class="translit">Onnaar theralum uvandhaarai aakkalum
+Ennin thavaththaan varum.</div>
+
+<h2 class="section">Meaning</h2>
+<p>If a person who practices strict self-control wishes it, that power alone can defeat enemies and lift up friends.</p>
+
+<h2 class="section">Elementary</h2>
+<p>In old stories, people who did very long and sincere penance got special powers — like a superhero who trained for years. Valluvar says such a person could, just by wishing it, stop bad people and help good friends.</p>
+
+<h2 class="section">University</h2>
+<p>Here Valluvar adopts the widespread Indian belief that tapas generates real, even cosmic, power — the power to curse (சாபம்) and to bless (அருள்), as Parimelazhagar glosses ஆற்றல் in the neighbouring verse. The conditional எண்ணின் (‘if he wills’) is crucial: after 261 defined the ascetic as one who harms no one, the implication is that such power exists but is normally left unused. The verse thus holds a tension typical of Indian ascetic literature, where rishis like Vishvamitra or Durvasa possess destructive capacity that their own ethic ought to restrain. Modern commentators such as Kalaignar demythologize it as the practical power of resolve and self-control.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">Vishvamitra, having amassed great tapas, uses its power to raise his devotee King Trishanku bodily toward heaven and, when the gods cast him down, creates a new constellation of heavens for him.</div>
+  <div class="cite">&mdash; <a href="https://www.valmikiramayan.net/" target="_blank" rel="noopener">Valmiki Ramayana, Bala Kanda, sargas 57-60</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The Ramayana’s famous episode shows tapas as a force that can uplift a friend in defiance even of the gods.</div>
+  <div class="tieback">A textbook illustration of ‘uplifting those who love him’ through tapas; Vishvamitra elsewhere also curses his foes.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;And Elijah answered and said to the captain of fifty, If I be a man of God, then let fire come down from heaven, and consume thee and thy fifty. And there came down fire from heaven, and consumed him and his fifty.&rdquo;</div>
+  <div class="cite">&mdash; 2 Kings 1:10 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">The ascetic prophet Elijah calls down fire on the soldiers sent to seize him.</div>
+  <div class="tieback">A holy man’s spiritual standing directly destroys his enemies, as the Kural says tapas can.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Allah said, ‘I will declare war against him who shows hostility to a pious worshipper of Mine… and if he asks Me, I will give him, and if he asks My protection (Refuge), I will protect him.’&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sunnah.com/bukhari:6502" target="_blank" rel="noopener">Sahih al-Bukhari 6502 (Hadith Qudsi)</a> <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">One who draws near through extra devotions gains God’s protection against enemies and has requests granted.</div>
+  <div class="tieback">Devotional discipline yields both defeat of foes and fulfilment of wishes, though the agent is God, not the ascetic’s own power.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">After twelve years hiding in a cave in study and deprivation, Rabbi Shimon bar Yochai and his son emerged with such spiritual intensity that whatever they gazed upon was burned, until a heavenly voice sent them back.</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Shabbat.88b" target="_blank" rel="noopener">Babylonian Talmud, Shabbat 33b</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Talmud portrays ascetic withdrawal as generating a dangerous, destructive spiritual force.</div>
+  <div class="tieback">Close to the Kural’s claim that tapas can destroy; the story also criticizes its unrestrained use.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">The Buddha lists supernormal powers (iddhi) — multiplying the body, passing through walls, walking on water — as fruits of the concentrated mind of the disciplined monk, while elsewhere forbidding their display.</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/dn/dn.02.0.than.html" target="_blank" rel="noopener">Samaññaphala Sutta (DN 2)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Early Buddhism accepts that meditative discipline yields extraordinary powers but treats them as secondary and potentially dangerous.</div>
+  <div class="tieback">Agrees that discipline yields power; differs in never endorsing its use to destroy enemies.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;He is the man of great fame and might, of awful piety and power; do not injure him who cannot be injured, lest he consume you all by the fire (of his virtue).&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 12.23 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">When Brahmin youths beat the outcaste-born monk Harikesa, Bhadra warns them of his ascetic power and Yakshas strike them down, yet Harikesa himself declares, &#x27;There is not the least hatred in me&#x27; (12.32).</div>
+  <div class="tieback">The Kural credits tapas with power to crush foes and raise up friends; the Harikesa story shows that power vividly, though in Jain telling the monk himself wills no harm.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;He Himself is the Supreme Master of all; wealth and miraculous spiritual powers, and all other external tastes and pleasures, are all like beads on a string.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 6, Japji Sahib, Pauri 29, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In Japji Guru Nanak tells the yogis that God alone is Master, and that the occult powers (siddhis) they seek through austerity are only side pleasures.</div>
+  <div class="tieback">The Kural credits the ascetic with power to destroy enemies and raise friends; Guru Nanak places all such power in God and treats yogic powers as distractions.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Chryses, priest of Apollo, is insulted by Agamemnon; he prays to Apollo, who sends a plague of arrows upon the Greek army.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad 1.8-52</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">A holy man’s standing with a god becomes a weapon against those who wrong him.</div>
+  <div class="tieback">Resembles the ‘destruction of enemies’ power of the Kural’s ascetic, but grounded in priestly service, not austerity.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Plotinus argues that the sage who has turned inward to contemplation cannot be touched by magic spells and that only the irrational part of a person is subject to such forces.</div>
+  <div class="cite">&mdash; Plotinus, Enneads IV.4.43-44 <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Neoplatonism grants the contemplative a kind of invulnerability but not active power over others.</div>
+  <div class="tieback">A distant parallel: the disciplined soul gains power, but only defensive, never used to harm or promote others.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Gandhi&#x27;s fast brings calm to Calcutta</div>
+  <div class="rle-meta">1-4 September 1947 &middot; Calcutta (Kolkata), West Bengal, India</div>
+  <div class="quote is-paraphrase">When communal rioting broke out again in Calcutta soon after Independence, Gandhi began a fast on the evening of 1 September 1947, saying he would continue until the violence stopped. Within days the rioting cooled, and leaders of Hindu, Muslim, Sikh and other groups came to him pledging to prevent further violence. He broke the fast on the evening of 4 September.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">A single old man&#x27;s voluntary self-denial achieved a peace that force had not, which is why the episode is often cited as an example of the practical power of fasting and self-discipline.</div>
+  <div class="tieback">The kural says the power of penance, if the ascetic wills it, can subdue what opposes him and raise up those he loves, and Gandhi&#x27;s fast subdued the riots and protected the people he cared for.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-27/" target="_blank" rel="noopener">Thirukkural Chapter 27: தவம் / Penance (with Mu. Varadarasan, Solomon Pappaiah, Kalaignar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-027.html" target="_blank" rel="noopener">தவம் - அதிகாரம் 27 - திருக்குறள்</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.valmikiramayan.net/" target="_blank" rel="noopener">Vālmīki Rāmāyaṇa (Bāla Kāṇḍa: the putrakāmeṣṭi of Daśaratha; Ayodhyā Kāṇḍa: Kausalyā and Rāma)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5"><a href="https://sunnah.com/bukhari:6502" target="_blank" rel="noopener">Sahih al-Bukhari 6502 — Book of Ar-Riqaq, chapter on humility (hadith qudsi on hostility to a friend of God)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Shabbat.88b" target="_blank" rel="noopener">Babylonian Talmud, Tractate Shabbat (William Davidson / Koren–Steinsaltz English)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/dn/dn.02.0.than.html" target="_blank" rel="noopener">Samaññaphala Sutta: The Fruits of the Contemplative Life (DN 2), trans. Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad, Book 21, translated by A. T. Murray (Loeb Classical Library, 1924)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Enneads, I.6 (&quot;On Beauty&quot;) (Plotinus) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.mkgandhi.org/mynonviolence/chap146.php" target="_blank" rel="noopener">The Fast (My Non-Violence, chapter 146) (M. K. Gandhi)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.history.com/articles/mahatma-gandhi" target="_blank" rel="noopener">Mohandas Gandhi - Biography, Facts &amp; Beliefs (History.com Editors)</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0263.html">&larr; Kural 263</a>
+  <a href="kural-0265.html">Kural 265 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-027.html">Penance</a>
+  <a class="skip-btn" href="kural-0271.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

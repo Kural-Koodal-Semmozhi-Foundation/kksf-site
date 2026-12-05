@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 67 — The Wealth of Children | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 67</h1>
+<p class="adhikaram"><a href="adhikaram-007.html">The Wealth of Children</a> &middot; Pudhalvaraip Perudhal &middot; <span class="tamil">புதல்வரைப் பெறுதல்</span></p>
+
+<div class="tamil-text">தந்தை மகற்காற்றும் நன்றி அவையத்து
+முந்தி இருப்பச் செயல்.</div>
+<div class="translit">Thandhai Makarkaatrum Nandri Avaiyaththu,
+Mundhi Iruppach Cheyal.</div>
+
+<h2 class="section">Meaning</h2>
+<p>The best thing a father can do for his son is to make him good enough to sit in the front row among learned people.</p>
+
+<h2 class="section">Elementary</h2>
+<p>A dad can give his child lots of things — toys, money, a bike. This kural says the best gift is different: teach your child so well that when clever grown-ups sit down to talk, your child is the one they want sitting at the front.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet defines the father&#x27;s duty with unusual precision. நன்றி (naṉṟi) here means the benefit or good office a father performs, and the content of that benefit is not property but standing: to be able to sit முந்தி (muntī, &quot;foremost, ahead&quot;) in the அவை (avai), the learned assembly. The avai was a real institution in the Tamil and broader Indic world — the court or scholarly council where reputation was won by demonstrated learning and skill in speech — and the Kural devotes two later chapters, அவையறிதல் and அவையஞ்சாமை, to how one conducts oneself there. Parimēlaḻakar draws the sharpest possible conclusion from the wording: making a son wealthy, he says, cannot count as நன்றி at all, because wealth brings suffering; only education does. The couplet thus quietly converts the entire chapter&#x27;s language of &quot;wealth&quot; into a claim about cultural capital, and it is this verse, with 68, that makes Chapter 7 one of the most-cited passages in modern Tamil arguments for universal education.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">Uddālaka Āruṇi tells his son Śvetaketu, at twelve years old, to go and live as a student, on the grounds that in their family no one has ever remained unlearned — no one has been a brahmin merely by birth; the boy returns at twenty-four full of learning and conceited with it, whereupon his father begins the teaching that culminates in tat tvam asi.</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc239196.html" target="_blank" rel="noopener">Chāndogya Upaniṣad 6.1.1–6.1.7</a> <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The father&#x27;s obligation in this foundational Upaniṣadic scene is specifically educational: he will not permit his son to hold a status he has not earned by study.</div>
+  <div class="tieback">It is the Kural&#x27;s rule enacted — the father&#x27;s gift to the son is the learning that lets him stand among the learned in his own right.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;And, ye fathers, provoke not your children to wrath: but bring them up in the nurture and admonition of the Lord.&rdquo;</div>
+  <div class="cite">&mdash; Ephesians 6:4 (King James Version) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Paul addresses fathers directly and makes formation — instruction and discipline — the specific content of the paternal role, over against mere authority.</div>
+  <div class="tieback">Both verses single out the father and define his duty as the shaping of the child rather than the provision of goods.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;No father has given a greater gift to his children than good moral training.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sunnah.com/tirmidhi:1952" target="_blank" rel="noopener">Jāmiʿ at-Tirmidhī 1952, Chapters on Righteousness</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The hadith ranks the cultivation of a child&#x27;s character above every material provision a father might make.</div>
+  <div class="tieback">Both texts define the father&#x27;s best gift as formation rather than inheritance.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;A father is obligated with regard to his son to circumcise him, and to redeem him if he is a firstborn son who must be redeemed by payment to a priest, and to teach him Torah, and to marry him to a woman, and to teach him a trade.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Kiddushin.29a" target="_blank" rel="noopener">Babylonian Talmud, Kiddushin 29a (Sefaria/Koren translation)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Talmud lists the father&#x27;s legal duties as a closed set, and two of the five are educational — Torah study and a marketable craft.</div>
+  <div class="tieback">Like the Kural, it makes the father&#x27;s obligation to his son concrete, enumerable, and centred on equipping him to hold his own place in the community.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">In the Sigālovāda Sutta the Buddha lists the five ways parents show compassion to their children: they restrain them from evil, encourage them to do good, have them trained in a profession, arrange a suitable marriage, and in due time hand over their inheritance.</div>
+  <div class="cite">&mdash; <a href="https://accesstoinsight.org/tipitaka/dn/dn.31.0.nara.html" target="_blank" rel="noopener">Dīgha Nikāya 31, Sigālovāda Sutta (the six directions: parents)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">This is the fullest statement of lay parental duty in the Pali canon, and professional training sits at its centre.</div>
+  <div class="tieback">Both texts define what a parent owes a child as a duty of equipping them for a public role, not simply of loving or feeding them.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;He studied the seventy-two arts, and acquired knowledge of the world; he was in the bloom of youth, and had a fine figure and good looks.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 21.5–6 (tr. Hermann Jacobi, SBE 45, 1895)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Samudrapâla, son of the Jain layman Pâlita, was raised in his father&#x27;s house to master the seventy-two arts before he went on to renounce the world and reach liberation.</div>
+  <div class="tieback">A devout Jain father seeing his son fully educated in all the recognised arts is close to Valluvar&#x27;s idea of a father&#x27;s duty to make his son pre-eminent among the learned.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote is-paraphrase">Sikh tradition credits Guru Angad, the second Guru, with standardizing the Gurmukhi script and setting up schools to teach the young to read and write in their own Punjabi language rather than in classical Sanskrit.</div>
+  <div class="cite">&mdash; <a href="https://www.britannica.com/biography/Guru-Angad" target="_blank" rel="noopener">Encyclopaedia Britannica, &#x27;Guru Angad&#x27; (Britannica Editors)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Britannica reports these traditional attributions, which are central to Sikh memory of Guru Angad, while noting that historical documentation for some of his attributed institutions is limited.</div>
+  <div class="tieback">The Kural says the best thing a father can give his son is learning that wins him a place in the assembly of the wise; Sikh tradition remembers its second Guru as the one who opened learning to the community&#x27;s children.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote">&ldquo;For this reason he sent me to instruct you in all these things, to be both a speaker of words and a doer of deeds.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad 9.442–443 (trans. A. T. Murray, Loeb Classical Library, 1924)</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">The old tutor Phoenix reminds Achilles that Peleus sent him along precisely because the boy was untaught in war and in the assemblies where men win distinction — so Phoenix was to make him excellent at both speech and action.</div>
+  <div class="tieback">The Homeric father&#x27;s stated aim for his son is the Kural&#x27;s word for word: to hold the first place in the assembly.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;As soon as one of them grasps what is said to him, the nurse, the mother, the tutor, and the father himself strive hard that the child may excel, and as each act and word occurs they teach and impress upon him that this is just, and that unjust, one thing noble, another base, one holy, another unholy, and that he is to do this, and not do that.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DProt.%3Apage%3D325" target="_blank" rel="noopener">Plato, Protagoras 325c–d (trans. W. R. M. Lamb, Loeb Classical Library)</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Protagoras is arguing that virtue is taught, and his evidence is the sheer relentlessness with which Athenian households instruct their children from the first moment they can understand language.</div>
+  <div class="tieback">It supplies the argumentative backing for the Kural&#x27;s assumption that a child&#x27;s eventual standing among the learned is something a father actively makes.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Philip II of Macedon engages Aristotle as tutor to Alexander</div>
+  <div class="rle-meta">343 or 342 BCE &middot; Macedonia (northern Greece)</div>
+  <div class="quote is-paraphrase">King Philip II of Macedon summoned the philosopher Aristotle to act as tutor to his 13-year-old son Alexander. Aristotle taught the prince for about three years, from roughly age 13 to 16. Ancient tradition, reported by Plutarch, places the lessons at Mieza, where archaeologists have excavated a complex believed to be the school.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-14">[14]</a> <a class="idx" href="#cite-15">[15]</a></div>
+  <div class="explain">Philip, already a powerful king, judged that the best thing he could give his heir was the finest teacher in the Greek world.</div>
+  <div class="tieback">The kural defines a father&#x27;s duty as making his son fit to sit in the front rank of the learned, and Philip secured for Alexander the most learned tutor of the age.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.tamillexicon.com/thirukkural/araththuppaal/illaraviyal/pudhalvaraip-perudhal" target="_blank" rel="noopener">மக்கட்பேறு / The Wealth of Children / Pudhalvaraip Perudhal — Thirukkural Chapter 7, with Tamil paraphrase, Pope couplet, explanation and transliteration</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/en/kural/adhigaram-007.html" target="_blank" rel="noopener">The Wealth of Children — Adhigaram 7, Thirukkural (Tamil text, transliteration, Brahmi script and multilingual translations)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.thirukkural.com/2009/01/blog-post_14.html" target="_blank" rel="noopener">மக்கட்பேறு — Thirukkural Chapter 7 with the classical commentaries of Parimelalagar, Manakkudavar, Mu. Varadarajan, Salamon Pappaiah and Kalaignar</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://www.ytamizh.com/thirukural/chapter-7/" target="_blank" rel="noopener">மக்கட்பேறு / புதல்வரைப் பெறுதல் — Thirukkural Chapter 7, Kurals 61–70 with Tamil commentaries and English translation</a> <span class="tier">[web source]</span></li>
+<li id="cite-5"><a href="https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc239196.html" target="_blank" rel="noopener">Chandogya Upanishad, Verse 5.10.7 (English translation with Sanskrit text)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://sunnah.com/tirmidhi:1952" target="_blank" rel="noopener">Jāmiʿ at-Tirmidhī 1952, Chapters on Righteousness and Maintaining Good Relations with Relatives — the best gift a father gives his child (graded ḍaʿīf by al-Albānī)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.sefaria.org/Kiddushin.29a" target="_blank" rel="noopener">Babylonian Talmud, Tractate Kiddushin 29a — a father&#x27;s obligations to his son (William Davidson Edition / Koren-Steinsaltz)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://accesstoinsight.org/tipitaka/dn/dn.31.0.nara.html" target="_blank" rel="noopener">Dīgha Nikāya 31, Sigālovāda Sutta: The Discourse to Sigāla — the six directions and the duties of parents and children</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.britannica.com/biography/Guru-Angad" target="_blank" rel="noopener">Guru Angad</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-12"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad, Book 21, translated by A. T. Murray (Loeb Classical Library, 1924)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-13"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DProt.%3Apage%3D325" target="_blank" rel="noopener">Plato, Protagoras 325c–d (trans. W. R. M. Lamb, Loeb Classical Library)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-14"><a href="https://www.britannica.com/biography/Aristotle" target="_blank" rel="noopener">Aristotle (Encyclopaedia Britannica)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-15"><a href="https://www.worldhistory.org/Alexander_the_Great/" target="_blank" rel="noopener">Alexander the Great (World History Encyclopedia)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0066.html">&larr; Kural 66</a>
+  <a href="kural-0068.html">Kural 68 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-007.html">The Wealth of Children</a>
+  <a class="skip-btn" href="kural-0071.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

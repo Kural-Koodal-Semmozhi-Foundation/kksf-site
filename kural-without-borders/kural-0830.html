@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 830 — Unreal Friendship | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 830</h1>
+<p class="adhikaram"><a href="adhikaram-083.html">Unreal Friendship</a> &middot; Koodaa Natpu &middot; <span class="tamil">கூடா நட்பு</span></p>
+
+<div class="tamil-text">பகைநட்பாம் காலம் வருங்கால் முகநட்டு
+அகநட்பு ஒரீஇ விடல்.</div>
+<div class="translit">Paganatpaam kaalam varungaal muganattu
+aganatpu oreei vidal.</div>
+
+<h2 class="section">Meaning</h2>
+<p>When the time comes that you must treat an enemy like a friend, be friendly on your face but keep them out of your heart, and drop them when you can.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Sometimes you have to work on a group project with someone who has been unkind to you. You can be polite and work together, but you don’t have to hand them your diary. Be friendly on the outside and careful on the inside.</p>
+
+<h2 class="section">University</h2>
+<p>Pagai-naṭpaam kaalam (பகை நட்பாம் காலம்) is ‘a time when enmity turns into friendship’, for instance an alliance forced by circumstances. The couplet resolves the chapter with the face/heart pair already used in Kural 824: muga-naṭṭu (முகநட்டு, befriending with the face) but aga-naṭpu oreei (அகநட்பு ஒரீஇ, removing friendship from the heart). Oreei (ஒரீஇ) is the alapeḍai-lengthened form of oree, ‘leaving’, and viḍal (விடல்) means ‘one should give it up’. Varadarasanar reads the final word as giving up even the outward friendship when the chance comes, Pappaiah as letting go of it in the mind, and Pope follows the first reading with ‘give up (even the former)’. The text is identical in ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;A weak person having made a compact with a stronger one when both are threatened by foes, should (when that common danger passes away) conduct himself heedfully and by considerations of policy. Having gained his object, the weaker of the two parties should not again repose confidence on the stronger.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">Mahabharata, Shanti Parva, Section 138, the cat and the mouse (Ganguli translation)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The mouse Palita, who made a temporary alliance with the cat Lomasa to escape a hunter, refuses the cat’s invitations to continued friendship once the danger has passed.</div>
+  <div class="tieback">This is exactly the Kural’s counsel: accept a necessary friendship with a foe, but never let it into the heart.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;If it be possible, as much as lieth in you, live peaceably with all men.&rdquo;</div>
+  <div class="cite">&mdash; Romans 12:18 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Paul urges believers to keep the peace with everyone so far as it depends on them.</div>
+  <div class="tieback">The Kural too keeps outward peace with a former enemy, though it adds a caution Paul does not.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And if they incline to peace, then incline to it [also] and rely upon Allah. Indeed, it is He who is the Hearing, the Knowing. But if they intend to deceive you - then sufficient for you is Allah.&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 8:61-62 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Believers are to accept a hostile party’s offer of peace, while recognising it may be a deception.</div>
+  <div class="tieback">Accept the enemy’s turn to friendship outwardly, but keep your reliance elsewhere: the Kural’s balance.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">When Jacob meets Esau after twenty years of enmity, they embrace and weep, and Esau offers to travel with him. Jacob graciously declines, sending Esau on ahead, and then settles in a different direction at Succoth.</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">Genesis 33:1-17</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Jacob accepts the reconciliation outwardly but does not put himself in his brother’s power.</div>
+  <div class="tieback">Friendly in face, guarded in heart: Jacob’s conduct matches the Kural’s advice.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;He who is friendly amidst the hostile, peaceful amidst the violent, and unattached amidst the attached — him do I call a holy man.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 406 (trans. Acharya Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Dhammapada praises one who stays friendly and unattached in the midst of hostility.</div>
+  <div class="tieback">Friendliness among the hostile without attachment loosely mirrors the Kural’s friendly face with an uncommitted heart.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Benevolence (maitrī) towards all living-beings (sattva), joy (pramoda) at the sight of the virtuous (guṇādhika), compassion and sympathy (kāruṇya) for the afflicted (kliśyamāna), and tolerance (mādhyasthya) towards the insolent and ill-behaved (avineya) are the other observances.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/jainism/book/tattvartha-sutra-with-commentary" target="_blank" rel="noopener">Tattvārtha Sūtra 7.11 (tr. Vijay K. Jain, 2018, via wisdomlib.org)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Tattvārtha Sūtra prescribes four attitudes to support the vows; toward the ill-disposed the Jain response is mādhyasthya, a detached equanimity free from both attachment and aversion.</div>
+  <div class="tieback">Valluvar advises being friendly in face but withholding friendship in the heart when a foe must be treated as a friend; the Jain answer is also inner detachment from the hostile, but grounded in goodwill to all beings rather than political calculation.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote is-paraphrase">During the siege of Anandpur in 1704, the Mughal commanders and the allied hill chiefs offered Guru Gobind Singh safe passage, backed by an assurance sworn on the Quran and an oath by the cow. The Guru had advised staying, but under starvation the Sikhs left the fort, and they were attacked near the Sarsa river with all the oaths broken.</div>
+  <div class="cite">&mdash; <a href="https://en.wikipedia.org/wiki/Battle_of_Anandpur_(1704)" target="_blank" rel="noopener">Wikipedia, &#x27;Second siege of Anandpur&#x27; (citing Macauliffe, The Sikh Religion, vol. 5, and J. S. Grewal, Guru Gobind Singh, 2019)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Sikh historical memory treats the broken oaths of Anandpur as the classic case of enemies offering friendship that was never meant, and Guru Gobind Singh&#x27;s Zafarnama later rebuked Aurangzeb for them.</div>
+  <div class="tieback">The Kural says that when an enemy turns friendly one may be friendly in face but must keep friendship out of the heart; the Guru&#x27;s distrust of the oaths at Anandpur shows why.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">After their single combat ends undecided at nightfall, Hector and Ajax exchange gifts, a sword and a belt, and part as men who fought in hatred but separated in friendship, yet they remain on opposite sides of the war.</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Homer/iliad.3.iii.html" target="_blank" rel="noopener">Homer, Iliad, Book 7</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Enemies show each other the courtesies of friendship while remaining enemies.</div>
+  <div class="tieback">A friendly face between foes without real alliance is the situation the Kural addresses.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;they neither love warmly nor hate bitterly, but following the hint of Bias they love as though they will some day hate and hate as though they will some day love.&rdquo;</div>
+  <div class="cite">&mdash; <a href="http://classics.mit.edu/Aristotle/rhetoric.html" target="_blank" rel="noopener">Aristotle, Rhetoric II.13 (trans. W. Rhys Roberts)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Aristotle describes the guarded attitude of the experienced, following the sage Bias of Priene.</div>
+  <div class="tieback">Loving ‘as though they will some day hate’ is the inner reserve the Kural advises toward a foe turned friend.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Alexander I&#x27;s alliance with Napoleon after Tilsit</div>
+  <div class="rle-meta">1807-1812 &middot; Tilsit, East Prussia (now Sovetsk, Russia), and Russia</div>
+  <div class="quote is-paraphrase">After Russia&#x27;s defeat at Friedland, Tsar Alexander I met Napoleon on a raft in the Neman River, and in July 1807 the Treaty of Tilsit made Russia France&#x27;s ally and committed it to Napoleon&#x27;s Continental Blockade against British trade. Russia&#x27;s economy depended heavily on British trade, and its support for the blockade was half-hearted. On 31 December 1810 Alexander issued a decree reopening Russian ports to neutral shipping, which in effect readmitted British trade, and in June 1812 Napoleon invaded Russia.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">An alliance forced on Alexander by defeat was kept up in public for a time and then allowed to lapse once Russia was ready to stand on its own.</div>
+  <div class="tieback">The kural says that when an enemy must for a time be treated as a friend, one should be friendly in face, keep friendship out of the heart, and let it go when one can, which is the course the Tilsit alliance followed.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-83/" target="_blank" rel="noopener">Thirukkural Chapter 83: கூடாநட்பு / Unreal Friendship (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://thirukkural.net/ta/kural/adhigaram-083.html" target="_blank" rel="noopener">கூடா நட்பு - அதிகாரம் 83 - திருக்குறள் (with Puliyur Kesigan, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">The Mahabharata of Krishna-Dwaipayana Vyasa, Book 18: Svargarohanika Parva</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">The JPS Tanakh: Gender-Sensitive Edition (Revised JPS, 2023)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.wisdomlib.org/jainism/book/tattvartha-sutra-with-commentary" target="_blank" rel="noopener">Ācārya Umāsvāmī&#x27;s Tattvārthasūtra, with commentary</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://en.wikipedia.org/wiki/Battle_of_Anandpur_(1704)" target="_blank" rel="noopener">Second siege of Anandpur (Wikipedia contributors)</a> <span class="tier">[web source]</span></li>
+<li id="cite-10"><a href="https://classics.mit.edu/Homer/iliad.3.iii.html" target="_blank" rel="noopener">Homer, The Iliad, tr. Samuel Butler</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="http://classics.mit.edu/Aristotle/rhetoric.html" target="_blank" rel="noopener">Aristotle, Rhetoric</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-tilsit-july-1807/" target="_blank" rel="noopener">A close-up on: Tilsit (July 1807)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-the-march-to-the-niemen/" target="_blank" rel="noopener">Napoleon&#x27;s Russian campaign: the march to the Niemen</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://www.worldhistory.org/Napoleon&#x27;s_Invasion_of_Russia/" target="_blank" rel="noopener">Napoleon&#x27;s Invasion of Russia</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0829.html">&larr; Kural 829</a>
+  <a href="kural-0831.html">Kural 831 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-083.html">Unreal Friendship</a>
+  <a class="skip-btn" href="kural-0831.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

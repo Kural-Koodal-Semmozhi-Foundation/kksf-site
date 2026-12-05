@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 659 — Purity in Execution | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 659</h1>
+<p class="adhikaram"><a href="adhikaram-066.html">Purity in Execution</a> &middot; Vinaithooymai &middot; <span class="tamil">வினைத்தூய்மை</span></p>
+
+<div class="tamil-text">அழக்கொண்ட எல்லாம் அழப்போம் இழப்பினும்
+பிற்பயக்கும் நற்பா லவை.</div>
+<div class="translit">Azhakkonda ellaam azhappoam izhappinum
+Pirpayakkum narpaa lavai.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Everything gained by making others cry will be lost and leave you crying. Things gained in good ways may be lost for a while, but they will pay off later.</p>
+
+<h2 class="section">Elementary</h2>
+<p>If you take a toy by making another child cry, that toy will bring you trouble and tears in the end. But if you get something fairly and then lose it, good things will still come back to you later.</p>
+
+<h2 class="section">University</h2>
+<p>The first line hinges on the double use of aḻa, ‘so as to weep’: what was taken (koṇṭa) while making others weep will depart (pōm) making the taker weep. It is a compact statement of moral retribution. The second line balances it: naṟ-pālavai, ‘things of a good kind’, meaning wealth obtained by fair means, even if lost (iḻappiṉum), will give fruit afterwards (piṟ-payakkum). Parimelazhagar and Solomon Pappaiah read this ‘fruit’ as a return of benefit in this life or merit in the next, and Kalaignar says such wealth ‘comes back again’. The verse sharpens the chapter’s theme of means into a law of consequences. ytamizh.com and thirukkural.net agree; thirukkural-thamizh.org has the sandhi form அழக்கொண்ட வெல்லா மழப்போ மிழப்பினும் / பிற்பயக்கு நற்பா லவை.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">At the rigged dice game the Kauravas win the Pandavas’ kingdom and drag Draupadi into the assembly in tears; her humiliation and curse are later repaid when the Kurukshetra war destroys the Kaurava line, and the Pandavas regain what they lost.</div>
+  <div class="cite">&mdash; <a href="https://www.sacred-texts.com/hin/m02/index.htm" target="_blank" rel="noopener">Mahabharata, Sabha Parva (the dice game) and its sequel</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Wealth and power taken through deceit and cruelty lead to the ruin of those who took them, while the wronged side is in the end restored.</div>
+  <div class="tieback">The epic plays out both halves of the Kural: what is taken with tears goes with tears, and what is rightly held, though lost, returns.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Behold, the hire of the labourers who have reaped down your fields, which is of you kept back by fraud, crieth: and the cries of them which have reaped are entered into the ears of the Lord of sabaoth.&rdquo;</div>
+  <div class="cite">&mdash; James 5:4 (KJV), with 5:1-3 <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">James warns rich oppressors that the cries of the workers they cheated have reached God, and that their hoarded riches will rot.</div>
+  <div class="tieback">The cries of the wronged, answered by the ruin of the wrongdoer, match the Kural’s ‘taken with tears, gone with tears’.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Allah destroys interest and gives increase for charities. And Allah does not like every sinning disbeliever.&rdquo;</div>
+  <div class="cite">&mdash; Quran 2:276 (Sahih International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Quran teaches that gain from exploitation (ribā) will be wiped out, while wealth given away in good faith grows.</div>
+  <div class="tieback">Both texts set two opposite laws side by side: exploitative gain vanishes, and rightly used wealth brings later increase.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">Jeremiah compares the one who gets riches unjustly to a partridge that sits on eggs it did not lay: in the middle of his days the riches leave him, and at his end he is a fool.</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">Jeremiah 17:11 (JPS 1917)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The prophet’s image shows ill-gotten wealth deserting its holder before he can enjoy it.</div>
+  <div class="tieback">This matches the first line of the Kural: what was wrongly taken will not stay.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Ill done is that action of doing which one repents later, and the fruit of which one, weeping, reaps with tears.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 67 (trans. Buddharakkhita) <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Dhammapada says a wrong action is known by the fruit it bears: the doer later reaps it in tears.</div>
+  <div class="tieback">The Kural’s play on weeping (aḻa) has a close echo in this verse’s ‘weeping, reaps with tears’.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Like as when the glittering spear that he cast is caught by his enemy&#x27;s hand, the theif&#x27;s courage is destroyed, so since the gains of sin follow after and destroy the acquirer of these gains in two births, it is good to leave the ignorant altogether.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/jainism/book/the-naladiyar" target="_blank" rel="noopener">Naladiyar, ch. 13 &#x27;The fear of misconduct&#x27;, stanza 9 (English tr. in The Indian Antiquary; wisdomlib.org)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">The Naladiyar teaches that sinful gains turn back on the one who acquired them, like a spear caught and turned by the enemy, and ruin him in this birth and the next.</div>
+  <div class="tieback">The kural says what is taken by making others weep will leave the taker weeping; the Naladiyar&#x27;s spear that comes back on the thrower shows the same return of wrongful gain on its owner.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;It was not gathered without sin, and it does not go along with the dead.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 417, Raag Aasaa, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">In his hymns on Babur&#x27;s invasion Guru Nanak looks at the riches the defeated rulers lost and says that such wealth is gathered only through sin and departs from its owners in the end.</div>
+  <div class="tieback">The Kural says whatever is taken by making others weep will leave its taker weeping; Guru Nanak watched wealth gained by oppression being stripped from its holders amid lament.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In Euripides’ Hecuba, the Thracian king Polymestor murders the young Trojan prince Polydorus, entrusted to his care, to keep the boy’s gold; the grieving Hecuba lures him in, kills his sons and blinds him.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0098" target="_blank" rel="noopener">Euripides, Hecuba</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Gold taken through a mother’s tears ends by bringing the same bereavement to its taker.</div>
+  <div class="tieback">This is a vivid tragic version of the Kural’s first line: what is taken with tears goes with tears.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Lady Philosophy tells Boethius that the gifts of Fortune were never truly his, that she takes back what she gives, and that only goods of the mind cannot be taken away.</div>
+  <div class="cite">&mdash; Boethius, The Consolation of Philosophy, Book 2 <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">Boethius separates outside goods, which always slip away, from inner goods, which last.</div>
+  <div class="tieback">The Kural’s ‘good things’ that return after loss are close to Boethius’ goods that Fortune cannot take away.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Napoleon&#x27;s looted art is returned from the Louvre</div>
+  <div class="rle-meta">1815 &middot; Paris, France</div>
+  <div class="quote is-paraphrase">During his campaigns Napoleon&#x27;s armies carried off great quantities of art from across Europe, often through treaties imposed on defeated states, to fill the Musee Napoleon at the Louvre, including the Horses of St Mark&#x27;s from Venice and Raphael&#x27;s Transfiguration from Rome. After his final defeat in 1815 the Allies, with the Duke of Wellington and the sculptor Antonio Canova as envoy for the Papal States playing leading roles, had much of this art removed from the Louvre and returned to its owners, while Parisians looked on in anger. Roughly half the seized works went back, the bronze horses reaching Venice in December 1815.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">The collection had been gathered by force and to the grief of those who lost it, and it was stripped away again amid the grief of those who had come to see it as a symbol of national glory.</div>
+  <div class="tieback">The kural says that what is taken by making others weep will go away and leave the taker weeping, and the dismantling of Napoleon&#x27;s museum in 1815 is a vivid historical case.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-66/" target="_blank" rel="noopener">Thirukkural Chapter 66: வினைத்தூய்மை / Purity in Action (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-066.html" target="_blank" rel="noopener">வினைத்தூய்மை - அதிகாரம் 66 (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah and Mu. Karunanidhi commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="http://thirukkural-thamizh.org/html/A066.html" target="_blank" rel="noopener">66. வினைத்தூய்மை (Thirukkural, sandhi-joined text)</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://www.sacred-texts.com/hin/m02/index.htm" target="_blank" rel="noopener">The Mahabharata, Book 2: Sabha Parva (Duryodhana&#x27;s envy and the dice game), trans. Kisari Mohan Ganguli</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.sefaria.org/Deuteronomy.25.13-16?ven=The_Holy_Scriptures:_A_New_Translation_(JPS_1917)" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.wisdomlib.org/jainism/book/the-naladiyar" target="_blank" rel="noopener">The Nāladiyār (English translation serialised in The Indian Antiquary)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0098" target="_blank" rel="noopener">Euripides, Hecuba</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12">The Consolation of Philosophy (Boethius) <span class="tier">[primary source]</span></li>
+<li id="cite-13"><a href="https://www.theartnewspaper.com/2015/06/02/the-fruits-of-war-how-napoleons-looted-art-found-its-way-home" target="_blank" rel="noopener">The fruits of war: how Napoleon&#x27;s looted art found its way home (Katharine Eustace)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://smarthistory.org/?p=25304" target="_blank" rel="noopener">The Horses of San Marco and the return of Napoleon&#x27;s spoils (video transcript) (Steven Zucker and Beth Harris)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0658.html">&larr; Kural 658</a>
+  <a href="kural-0660.html">Kural 660 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-066.html">Purity in Execution</a>
+  <a class="skip-btn" href="kural-0661.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

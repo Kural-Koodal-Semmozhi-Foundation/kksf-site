@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 45 — Domestic Life | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 45</h1>
+<p class="adhikaram"><a href="adhikaram-005.html">Domestic Life</a> &middot; Ilvaazhkkai &middot; <span class="tamil">இல்வாழ்க்கை</span></p>
+
+<div class="tamil-text">அன்பும் அறனும் உடைத்தாயின் இல்வாழ்க்கை
+பண்பும் பயனும் அது.</div>
+<div class="translit">Anpum aranum utaiththaayin ilvaazhkkai,
+Panpum payanum adhu.</div>
+
+<h2 class="section">Meaning</h2>
+<p>If family life has love and goodness, then that is both its true nature and its reward.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Think of a fruit tree that is both beautiful and gives fruit. You don&#x27;t grow it for some other prize somewhere else — the tree being what it is *is* the prize. A home with love and goodness in it is the same: it is not a step toward the good life, it already is the good life.</p>
+
+<h2 class="section">University</h2>
+<p>The verse turns on a deliberate identity statement: பண்பும் பயனும் அது — “its quality and its fruit are *that*.” Valluvar collapses the usual ethical distinction between a virtue and the reward the virtue earns. அன்பு (anpu, love) and அறன் (aran, virtue/dharma) are not instruments for obtaining household happiness; they *constitute* it. This is a genuinely Aristotelian move — the household, rightly constituted, is an end in itself, not a means — and it is what allows Valluvar in the following verses to argue that the householder need not look elsewhere (46) and outranks the ascetic (48). அன்பு gets a full chapter later (8, அன்புடைமை); here it is paired with அறன் so that affection alone is not enough, nor correctness alone.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;In that family, where the husband is pleased with his wife and the wife with her husband, happiness will assuredly be lasting.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/hin/manu/manu08.htm" target="_blank" rel="noopener">Manusmriti 3.60 (Bühler, Sacred Books of the East XXV)</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Amid a chapter of ritual prescriptions, Manu states plainly that mutual delight between spouses is the condition of a household&#x27;s durable well-being.</div>
+  <div class="tieback">Both texts locate the household&#x27;s happiness in the quality of affection inside it rather than in any external result.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;And above all these things put on charity, which is the bond of perfectness.&rdquo;</div>
+  <div class="cite">&mdash; Colossians 3:14 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Writing to a household-based congregation, Paul lists the virtues and then names love as the binding agent that holds them together and completes them.</div>
+  <div class="tieback">The Kural makes the same claim structurally: love plus virtue is not a route to completeness but is the completeness itself.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 30:21, Ar-Rum (Sahih International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Marriage is presented as a sign of God, its purpose being sakīnah (tranquillity), with mawaddah (affection) and raḥmah (mercy) placed between the couple.</div>
+  <div class="tieback">Affection and mercy are named as the constituents of married life exactly as அன்பு and அறன் are in the Kural, and the tranquillity is the state itself, not a later payoff.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Better is a dinner of herbs where love is, than a stalled ox and hatred therewith.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 15:17 (KJV, Tanakh) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Proverbs weighs a household&#x27;s material abundance against its emotional quality and decides unambiguously for love.</div>
+  <div class="tieback">Both couplets say that the household&#x27;s worth lies in the love inside it, not in what the household yields.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;If both husband &amp; wife want to see one another not only in the present life but also in the life to come, they should be in tune [with each other] in conviction, in tune in virtue, in tune in generosity, and in tune in discernment.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/an/an04/an04.055.than.html" target="_blank" rel="noopener">Anguttara Nikaya 4.55, Samajivina Sutta, trans. Thanissaro Bhikkhu</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Answering the devoted couple Nakulapita and Nakulamata, the Buddha says that a marriage endures on shared moral qualities, not on feeling alone.</div>
+  <div class="tieback">Like the Kural, it insists on the pairing: affection must be matched by shared virtue for domestic life to be what it should be.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote is-paraphrase">In the Uvāsagadasāo the wealthy merchant Ānanda of Vāṇijyagrāma takes the twelve lay vows from Mahāvīra, and his wife Śivanandā goes to Mahāvīra and takes the same vows, so that the couple share a single discipline as householders.</div>
+  <div class="cite">&mdash; <a href="https://jainworld.jainworld.com/jainbooks/images/26/PROPAGATION_OF_THE_DOCTRINE.htm" target="_blank" rel="noopener">Uvāsagadasāo (Upāsakadaśāḥ) ch. 1, story of Ānanda (tr. A. F. R. Hoernlé, 1890); summary at jainworld.com</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The first and model story of the Jain lay canon shows a household whose love is joined to shared observance of the vows, with both husband and wife counted as members of the fourfold community.</div>
+  <div class="tieback">Valluvar says love joined with virtue is both the nature and the fruit of household life, and Ānanda and Śivanandā are the Jain canon&#x27;s model of that union of affection and dharma in one home.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;They are not said to be husband and wife, who merely sit together. They alone are called husband and wife, who have one light in two bodies.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 788, Raag Soohee, Soohee ki Vaar, Salok Mahala 3, Guru Amar Das (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Amar Das defines marriage not by living under one roof but by an inner unity of love and spirit, a verse often read at Sikh weddings.</div>
+  <div class="tieback">Like Valluvar, who says love and virtue are both the nature and the fruit of domestic life, the Guru places the whole meaning of the household in the shared inner life of the couple.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote">&ldquo;May heaven grant you in all things your heart&#x27;s desire — husband, house, and a happy, peaceful home; for there is nothing better in this world than that man and wife should be of one mind in a house. It discomfits their enemies, makes the hearts of their friends glad, and they themselves know more about it than any one.&rdquo;</div>
+  <div class="cite">&mdash; Homer, Odyssey VI.180-185 (trans. Samuel Butler) <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Odysseus, shipwrecked and naked, blesses Nausicaa with the highest good he can name: homophrosynē, the like-mindedness of husband and wife.</div>
+  <div class="tieback">This is the Kural&#x27;s claim in Homeric form — that a household of shared mind and heart is simply the best thing there is, not a means to something better.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Aristotle argues that the friendship between husband and wife exists by nature, combines the useful and the pleasant, and becomes best of all when the partners are good, so that each delights in the other&#x27;s virtue; on that basis children too are a bond.</div>
+  <div class="cite">&mdash; <a href="https://historyofeconomicthought.mcmaster.ca/aristotle/Ethics.pdf" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics VIII.12</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">For Aristotle the highest form of philia is between good people who love each other for their virtue, and he explicitly applies this to marriage.</div>
+  <div class="tieback">This is the Kural&#x27;s exact combination — love and virtue together — as what makes a household both what it ought to be and worth having.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">The von Trapp family leaves Nazi-annexed Austria</div>
+  <div class="rle-meta">1938 &middot; Salzburg, Austria, to Stowe, Vermont, United States</div>
+  <div class="quote is-paraphrase">The von Trapps of Salzburg had turned their family love of singing into a professional choir after losing most of their wealth when their bank failed in the early 1930s. After Nazi Germany annexed Austria in 1938, Georg von Trapp refused to fly the Nazi flag on their house, declined a naval command and turned down a request for the family to sing at Hitler&#x27;s birthday party. Unwilling to compromise their principles, the family left Austria by train for Italy and went on to America, where they toured as the Trapp Family Singers and settled on a farm in Stowe, Vermont.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">The real von Trapps chose to give up home and possessions together rather than serve a regime they abhorred, and they rebuilt their life as a family.</div>
+  <div class="tieback">The kural says that love and virtue are both the character and the reward of domestic life, and the von Trapps, bound by affection and holding to principle, found their wealth in each other rather than in what they left behind.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-5/" target="_blank" rel="noopener">திருக்குறள் — அதிகாரம் 5: இல்வாழ்க்கை (Chapter 5: Domestic Life), with Tamil commentaries by Mu. Varadarajan, Salomon Pappaiah, Mu. Karunanidhi and Sivayogi Sivakumar</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/en/kural/adhigaram-005.html" target="_blank" rel="noopener">Thirukkural, Adhigaram 5 — Domestic Life / Married Life (Tamil text, transliteration, multi-language translations and classical commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://thirukural-world.blogspot.com/2014/12/41-50.html" target="_blank" rel="noopener">குறள் 41-50 இல்வாழ்க்கை (Kurals 41-50, Domestic Life) — Tamil text with Tamil and English meanings and Pope/Drew translations</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://sacred-texts.com/hin/manu/manu08.htm" target="_blank" rel="noopener">The Laws of Manu (Manusmriti), Chapter VIII</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/an/an04/an04.055.than.html" target="_blank" rel="noopener">Anguttara Nikaya 4.55, Samajivina Sutta: Living in Tune — Nakulapita and Nakulamata, trans. Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://jainworld.jainworld.com/jainbooks/images/26/PROPAGATION_OF_THE_DOCTRINE.htm" target="_blank" rel="noopener">Propagation of the Doctrine (Mahāvīra&#x27;s lay followers in the Uvāsagadasāo)</a> <span class="tier">[web source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10">Odyssey, Book 12 (the Sirens episode) (Homer) <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://historyofeconomicthought.mcmaster.ca/aristotle/Ethics.pdf" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics, translated by W. D. Ross</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.archives.gov/publications/prologue/2005/winter/von-trapps-html" target="_blank" rel="noopener">Movie vs. Reality: The Real Story of the Von Trapp Family (Joan Gearin)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.britannica.com/topic/Trapp-family" target="_blank" rel="noopener">Trapp Family (The Editors of Encyclopaedia Britannica)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0044.html">&larr; Kural 44</a>
+  <a href="kural-0046.html">Kural 46 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-005.html">Domestic Life</a>
+  <a class="skip-btn" href="kural-0051.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

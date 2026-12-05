@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 656 — Purity in Execution | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 656</h1>
+<p class="adhikaram"><a href="adhikaram-066.html">Purity in Execution</a> &middot; Vinaithooymai &middot; <span class="tamil">வினைத்தூய்மை</span></p>
+
+<div class="tamil-text">ஈன்றாள் பசிகாண்பான் ஆயினுஞ் செய்யற்க
+சான்றோர் பழிக்கும் வினை.</div>
+<div class="translit">Eendraal pasikaanbaan aayinum seyyarka
+Saandror pazhikkum vinai.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Even if you have to watch your own mother go hungry, do not do anything that wise people would call wrong.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Suppose someone you love very much needs help. You would want to do anything for them, but stealing or lying still isn’t the right way. The Kural says even love for your own mother doesn’t make a wrong deed right. You must find an honest way to help.</p>
+
+<h2 class="section">University</h2>
+<p>This is the strongest statement in the chapter. Īṉṟāḷ, ‘she who bore (you)’, is the mother; pacikāṇpāṉ āyiṉum means ‘even if he should (have to) see her hunger’. Tamil ethics counts care of parents among the highest duties, so the verse deliberately picks the hardest case: not even that duty justifies deeds the cāṉṟōr (people of perfected character) condemn. Parimelazhagar and the modern commentators read the line without exception clauses, and Kalaignar sharpens it to ‘not even to relieve’ her suffering. This contrasts with the Sanskrit doctrine of āpad-dharma (law in emergencies), where the Mahabharata allows the sage Vishvamitra, in famine, to steal dog’s flesh to survive. The Kural here refuses that concession. The text is identical across sources apart from the sandhi form பசிகாண்பா னாயினுஞ் in thirukkural-thamizh.org. (Solomon Pappaiah’s printed gloss has பெற்றவனின், apparently a slip for பெற்றவளின்.)</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">When Kaikeyi demands Rama’s exile, his mother Kausalya begs him with tears to stay, yet Rama refuses to break his father’s pledged word, choosing dharma over his mother’s grief and his own claim to the throne.</div>
+  <div class="cite">&mdash; <a href="https://www.valmikiramayan.net/" target="_blank" rel="noopener">Valmiki Ramayana, Ayodhya Kanda (Rama and Kausalya)</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Rama feels his mother’s anguish deeply but holds that truth and duty cannot be given up even for her.</div>
+  <div class="tieback">Like the Kural, the epic makes a mother’s suffering the hardest test, and has dharma win.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;And not rather, (as we be slanderously reported, and as some affirm that we say,) Let us do evil, that good may come? whose damnation is just.&rdquo;</div>
+  <div class="cite">&mdash; Romans 3:8 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Paul flatly rejects the idea that a good end can justify an evil act.</div>
+  <div class="tieback">This is the principle behind the Kural: not even the good of feeding one’s mother permits a condemned deed.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;O you who have believed, be persistently standing firm in justice, witnesses for Allah, even if it be against yourselves or parents and relatives.&rdquo;</div>
+  <div class="cite">&mdash; Quran 4:135 (Sahih International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Quran requires justice even when it goes against one’s own parents and closest kin.</div>
+  <div class="tieback">Both texts say that love for parents, however sacred, cannot override the demand of right action.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">The Talmud rules that for three sins, idolatry, forbidden sexual relations and murder, a person must let himself be killed rather than transgress, even to save his own life.</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Sanhedrin.74a" target="_blank" rel="noopener">Babylonian Talmud, Sanhedrin 74a</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Although saving life normally overrides almost every commandment, the rabbis set limits that not even survival can cross.</div>
+  <div class="tieback">Like the Kural, the Talmud names deeds so condemned that no desperate need, not even life, can justify them.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;He is indeed virtuous, wise, and righteous who neither for his own sake nor for the sake of another (does any wrong), who does not crave for sons, wealth, or kingdom, and does not desire success by unjust means.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 84 (trans. Buddharakkhita) <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Dhammapada defines the wise person as one who will not do wrong even on behalf of others.</div>
+  <div class="tieback">‘Nor for the sake of another’ is the principle of the Kural, which uses one’s own mother as the hardest example.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;&#x27;Mother, father, daughter-in-law, brother, wife, and sons will not be able to help me, when I suffer for my own deeds.&#x27;&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra 6.3 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com); the verse recurs at Sūtrakṛtāṅga I.9.5</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Jainism teaches that each soul bears the fruit of its own karma alone, and no relative, not even a mother, can share or lift that burden.</div>
+  <div class="tieback">The kural forbids deeds the wise condemn even to relieve a starving mother; the Jain verse gives a reason in its own terms, since the doer alone will suffer for the wrong and the mother cannot help him then.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;To take what rightfully belongs to another, is like a Muslim eating pork, or a Hindu eating beef.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 141, Raag Maajh (Majh ki Vaar, salok), Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Guru Nanak makes taking another&#x27;s due (hak paraaia) as abhorrent as the strongest taboo of each community, a line no circumstance excuses.</div>
+  <div class="tieback">The Kural says one must not do what the wise condemn even if it means watching one&#x27;s own mother go hungry; Guru Nanak likewise treats wrongful gain as absolutely forbidden.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Stranded and starving on Thrinacia, Odysseus’ crew, urged on by Eurylochus, slaughter the forbidden cattle of Helios; Zeus wrecks their ship and all perish except Odysseus, who alone refused to eat.</div>
+  <div class="cite">&mdash; Homer, Odyssey 12.260-419 <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Hunger seemed to justify breaking a divine prohibition, but the forbidden meal destroyed those who ate it.</div>
+  <div class="tieback">The episode shows the Kural’s point: dire hunger does not make a condemned deed safe or right.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Socrates argues against Polus that doing wrong is worse than suffering it, so that if he had to choose, he would rather suffer injustice than commit it.</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Plato/gorgias.html" target="_blank" rel="noopener">Plato, Gorgias 469b-c</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">For Socrates, wrongdoing harms the soul of the doer, which is a worse evil than any loss he could suffer.</div>
+  <div class="tieback">The Kural reaches the same conclusion: better to bear the pain of want than to do a deed the wise condemn.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">The plant scientists of Leningrad guard the seed bank while starving</div>
+  <div class="rle-meta">1941-1944 &middot; Leningrad (St Petersburg), Soviet Union</div>
+  <div class="quote is-paraphrase">During the siege of Leningrad, staff of the plant-breeding institute founded by Nikolai Vavilov stayed on to protect its collection of about a quarter of a million seed samples, guarding it against rats, looters and their own hunger. Several of them, including the groundnut specialist Aleksandr Shchukin and the head of the rice section, died of starvation at the institute while surrounded by seeds and grain they had refused to eat. Most of the central collection survived the siege, and seeds from it were later used to breed crops grown on a large share of Russia&#x27;s farmland.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">The scientists believed that eating the collection, the irreplaceable work of many lives, would be a betrayal of their duty to the future, and they held to that even in the most extreme hunger.</div>
+  <div class="tieback">The kural says not to do what the wise condemn even if one must watch one&#x27;s own mother go hungry, and the Leningrad botanists kept to their duty even at the cost of their own lives by starvation.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-66/" target="_blank" rel="noopener">Thirukkural Chapter 66: வினைத்தூய்மை / Purity in Action (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-066.html" target="_blank" rel="noopener">வினைத்தூய்மை - அதிகாரம் 66 (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah and Mu. Karunanidhi commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="http://thirukkural-thamizh.org/html/A066.html" target="_blank" rel="noopener">66. வினைத்தூய்மை (Thirukkural, sandhi-joined text)</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://www.valmikiramayan.net/" target="_blank" rel="noopener">Vālmīki Rāmāyaṇa (Bāla Kāṇḍa: the putrakāmeṣṭi of Daśaratha; Ayodhyā Kāṇḍa: Kausalyā and Rāma)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.sefaria.org/Sanhedrin.74a" target="_blank" rel="noopener">Babylonian Talmud, Sanhedrin 74a: the three transgressions for which one must die rather than transgress (William Davidson edition)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Odyssey, Book 12 (the Sirens episode) (Homer) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://classics.mit.edu/Plato/gorgias.html" target="_blank" rel="noopener">Plato, Gorgias, trans. Benjamin Jowett</a> <span class="tier">[primary source]</span></li>
+<li id="cite-13"><a href="https://lrb.co.uk/the-paper/v47/n02/jessie-childs/resident-bean-expert" target="_blank" rel="noopener">Resident Bean Expert (review of The Forbidden Garden of Leningrad by Simon Parkin) (Jessie Childs)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://www.croptrust.org/news-events/news/article/nikolai-vavilov-the-father-of-genebanks/" target="_blank" rel="noopener">Nikolai Vavilov: The Father of Genebanks (David Henry)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0655.html">&larr; Kural 655</a>
+  <a href="kural-0657.html">Kural 657 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-066.html">Purity in Execution</a>
+  <a class="skip-btn" href="kural-0661.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 217 — Knowledge of What Is Befitting | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 217</h1>
+<p class="adhikaram"><a href="adhikaram-022.html">Knowledge of What Is Befitting</a> &middot; Oppuravarithal &middot; <span class="tamil">ஒப்புரவறிதல்</span></p>
+
+<div class="tamil-text">மருந்தாகித் தப்பா மரத்தற்றால் செல்வம்
+பெருந்தகை யான்கண் படின்.</div>
+<div class="translit">Marundhaagith thappaa maraththatraal selvam
+Perundhagai yaankan padin.</div>
+
+<h2 class="section">Meaning</h2>
+<p>When riches belong to a truly good person, they are like a healing tree that always works, with every part of it used as medicine for others.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Some trees, like the neem tree, can be used as medicine — the leaves, the bark, even the roots. A great-hearted person&#x27;s money is like that tree: every part of it helps someone feel better.</p>
+
+<h2 class="section">University</h2>
+<p>Parimelazhagar spells out what thappaa (‘not failing’) excludes: a tree fails if it grows where it is hard to reach, if it is hidden, if it bears only in some seasons, or if it is useless — so the ideal benefactor is accessible, open, reliable, and helpful in every part. He adds that such a person relieves everyone&#x27;s distress without regard to his own lack. Manakkudavar glosses thapputhal as ‘hiding’: the medicinal tree does not conceal itself from those who seek it. With this third image Parimelazhagar closes the triad on how the benefactor&#x27;s wealth is used, escalating from water (sustenance) to fruit (nourishment) to medicine (healing).</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;Just see how these trees are maintaining every living entity! Their birth is successful. Their behavior is just like that of great personalities, for anyone who asks anything from a tree never goes away disappointed.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/sb/10/81/" target="_blank" rel="noopener">Srimad Bhagavatam 10.22.33</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Krishna praises trees for supporting all creatures, comparing them to great souls who never send a seeker away empty-handed.</div>
+  <div class="tieback">Almost the Kural&#x27;s image in reverse: the tree is like a great person, just as the great person&#x27;s wealth is like the tree.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;and the leaves of the tree were for the healing of the nations.&rdquo;</div>
+  <div class="cite">&mdash; Revelation 22:2 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">In John&#x27;s vision of the new Jerusalem, the tree of life bears fruit every month and its leaves heal the nations.</div>
+  <div class="tieback">Shares the image of a tree whose parts are medicine for all people.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Have you not considered how Allah presents an example, [making] a good word like a good tree, whose root is firmly fixed and its branches [high] in the sky? It produces its fruit all the time, by permission of its Lord.&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 14:24–25 (Sahih International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Qur&#x27;an compares a good word to a firmly rooted tree that yields fruit at all times.</div>
+  <div class="tieback">Like the Kural&#x27;s thappaa maram, the good tree never fails to give.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;and the fruit thereof shall be for meat, and the leaf thereof for medicine.&rdquo;</div>
+  <div class="cite">&mdash; Ezekiel 47:12 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Ezekiel foresees trees along a sacred river whose fruit feeds and whose leaves heal.</div>
+  <div class="tieback">Shares the Kural&#x27;s image of a tree whose parts serve as food and medicine for others.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;For all those ailing in the world, Until their every sickness has been healed, May I myself become for them The doctor, nurse, the medicine itself.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.jendhamuni.com/shantidevas-prayer-dedication-to-the-precepts-of-a-bodhisattva/" target="_blank" rel="noopener">Shantideva, Bodhicaryavatara 3.7 (Padmakara Translation Group version)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Shantideva&#x27;s bodhisattva vows to become the very medicine that cures the world&#x27;s sick.</div>
+  <div class="tieback">Same idea as the Kural: the great-hearted person becomes medicine for all.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Charity (dāna) is the giving of one&#x27;s objects to another for mutual benefit–anugraha.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/jainism/book/tattvartha-sutra-with-commentary" target="_blank" rel="noopener">Tattvārtha Sūtra 7.38 (tr. Vijay K. Jain, with Pūjyapāda&#x27;s Sarvārthasiddhi, 2018; wisdomlib.org)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Umāsvāti defines charity as giving one&#x27;s own wealth so that both sides benefit: the giver gains merit (puṇya) and the receiver is helped toward right knowledge and the like.</div>
+  <div class="tieback">Valluvar pictures a noble person&#x27;s wealth as a healing tree that never fails others; the Jain definition of dāna also treats a good person&#x27;s possessions as given out for others&#x27; benefit.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote is-paraphrase">Britannica records that Guru Har Rai, the seventh Guru, had apparently once assisted the Mughal prince Dara Shikoh, possibly curing him of poisoning; the Guru consistently sought peaceful relations with the Mughal dynasty.</div>
+  <div class="cite">&mdash; <a href="https://www.britannica.com/biography/Guru-Har-Rai" target="_blank" rel="noopener">Encyclopaedia Britannica, Guru Har Rai (paraphrase)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Sikh memory of Guru Har Rai includes his help in healing someone from outside the community.</div>
+  <div class="tieback">The Kural likens the wealth of a noble person to a medicinal tree whose every part is a cure for others; Guru Har Rai&#x27;s reported help to Dara Shikoh is an example of healing offered beyond one&#x27;s own circle.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Chiron, the wise centaur renowned for his skill in healing, taught medicine to Asclepius; when wounded incurably by Heracles&#x27; arrow, he gave up his immortality, which passed to Prometheus.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022" target="_blank" rel="noopener">Apollodorus, Library 2.5.4 and 3.10.3</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Chiron is the mythic healer-teacher whose knowledge benefited humanity through his pupils, and who finally gave away even his immortality.</div>
+  <div class="tieback">A noble figure whose whole being serves healing, close to the Kural&#x27;s medicinal tree.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;no physician, in so far as he is a physician, considers his own good in what he prescribes, but the good of his patient&rdquo;</div>
+  <div class="cite">&mdash; Plato, Republic I, 342d (trans. Benjamin Jowett) <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Socrates argues that a true art, like medicine, serves the good of those it cares for, not the practitioner&#x27;s own gain.</div>
+  <div class="tieback">Like the Kural&#x27;s healing tree, true skill or wealth exists for the benefit of others.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Nicolas Rolin and Guigone de Salins found the Hotel-Dieu of Beaune</div>
+  <div class="rle-meta">4 August 1443 (founded); opened 1 January 1452 &middot; Beaune, Burgundy, France</div>
+  <div class="quote is-paraphrase">In 1443 Nicolas Rolin, chancellor to Duke Philip the Good of Burgundy, and his wife Guigone de Salins founded the Hotel-Dieu at Beaune as a hospital for the poor, at a time when much of the town&#x27;s population was destitute and the area had recently suffered an outbreak of plague. The building was dedicated on 31 December 1451 and received its first patients the next day, cared for by a community of nursing sisters, and Guigone de Salins continued to direct it after her husband&#x27;s death until her own death in 1470. The hospital went on caring for patients for more than five centuries before becoming a museum.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">The fortune of one of the most powerful men in Burgundy was turned into a hospital that served the sick poor for over five hundred years.</div>
+  <div class="tieback">The kural compares the wealth of a noble person to a medicinal tree that never fails to heal, and the Hotel-Dieu turned the Rolins&#x27; wealth into healing for generation after generation.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-22/" target="_blank" rel="noopener">Thirukkural Chapter 22: ஒப்புரவறிதல் / Duty to Society (with Mu. Varadarasan, Solomon Pappaiah, Kalaignar commentaries and G. U. Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/en/kural/adhigaram-022.html" target="_blank" rel="noopener">The recognition of Duty — Adhigaram 22 — Thirukkural</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://thirukkural.io/22/oppuravu-arithal/" target="_blank" rel="noopener">ஒப்புரவறிதல் (Oppuravarithal) — with Parimelazhagar and Manakkudavar commentaries</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://vedabase.io/en/library/sb/10/81/" target="_blank" rel="noopener">Srimad Bhagavatam, Canto 10, Chapters 80-81 (Sudama episode)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.jendhamuni.com/shantidevas-prayer-dedication-to-the-precepts-of-a-bodhisattva/" target="_blank" rel="noopener">Shantideva, Bodhicaryavatara 3.6–3.7 (A Guide to the Bodhisattva&#x27;s Way of Life), verses as reproduced</a> <span class="tier">[web source]</span></li>
+<li id="cite-8"><a href="https://www.wisdomlib.org/jainism/book/tattvartha-sutra-with-commentary" target="_blank" rel="noopener">Ācārya Umāsvāmī&#x27;s Tattvārthasūtra, with commentary</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.britannica.com/biography/Guru-Har-Rai" target="_blank" rel="noopener">Guru Har Rai</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022" target="_blank" rel="noopener">Apollodorus, Bibliotheca (The Library), Book 2 — the labours and apotheosis of Heracles</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Republic, Book X (the Myth of Er) (Plato) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://musee.hospices-de-beaune.com/le-musee" target="_blank" rel="noopener">Le musee</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://francetoday.com/learn/history/hospices-de-beaune-the-remarkable-story-of-burgundys-palace-of-the-poor/" target="_blank" rel="noopener">Hospices de Beaune: The Remarkable Story of Burgundy&#x27;s Palace of the Poor</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0216.html">&larr; Kural 216</a>
+  <a href="kural-0218.html">Kural 218 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-022.html">Knowledge of What Is Befitting</a>
+  <a class="skip-btn" href="kural-0221.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 1169 — Complaint | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 1169</h1>
+<p class="adhikaram"><a href="adhikaram-117.html">Complaint</a> &middot; Padar Melindhirankal &middot; <span class="tamil">படர் மெலிந்திரங்கல்</span></p>
+
+<div class="tamil-text">கொடியார் கொடுமையின் தாம்கொடிய இந்நாள்
+நெடிய கழியும் இரா.</div>
+<div class="translit">Kotiyaar kodumaiyin thaamkotiya innaal
+netiya kazhiyum iraa.</div>
+
+<h2 class="section">Meaning</h2>
+<p>These long, slow nights are even crueler than the cruel man who left me.</p>
+
+<h2 class="section">Elementary</h2>
+<p>When you are waiting for something you really want, like a birthday, the days feel super long. The wife waiting for her husband says the long nights are even meaner to her than her husband was for going away.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet plays on koṭu (கொடு, cruel): koṭiyār (கொடியார், ‘the cruel one’, the departed husband), koṭumai (கொடுமை, cruelty) and koṭiya (கொடிய, cruel) are stacked so that the nights, iṉṉāḷ neṭiya kaḻiyum irā (‘the nights which in these days pass so long’), outdo the husband in cruelty. The comparison lets the heroine blame the nights rather than the husband, softening the reproach of 1165. There is a sandhi variant in the first line: ytamizh.com prints தாம்கொடிய இந்நாள், while thirukkural.net prints தாம்கொடிய விந்நாள், with the glide v of koṭiya + iṉṉāḷ written out; the reading is the same. Pope: ‘More cruel than the cruelty of him, the cruel one, / In these sad times are lengthening hours of night I watch alone.’</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">In the Meghaduta, the separated yaksha wishes that the night with its long watches could somehow be shortened to a moment, and that his days apart might pass more quickly.</div>
+  <div class="cite">&mdash; <a href="https://www.gutenberg.org/ebooks/16659" target="_blank" rel="noopener">Kalidasa, Meghaduta, Uttaramegha (paraphrase)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Kalidasa’s lover feels the night of separation stretch out unbearably.</div>
+  <div class="tieback">The Kural’s heroine says the same: the long nights of separation are her worst tormentors.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;So am I made to possess months of vanity, and wearisome nights are appointed to me. When I lie down, I say, When shall I arise, and the night be gone? and I am full of tossings to and fro unto the dawning of the day.&rdquo;</div>
+  <div class="cite">&mdash; Job 7:3-4 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Job describes nights that will not end, spent tossing and waiting for dawn.</div>
+  <div class="tieback">Job’s wearisome nights are the Kural’s nights that ‘pass so long’, felt as a torment in themselves.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;…to the point that the earth closed in on them in spite of its vastness and their souls confined them…&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 9:118 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The three companions who were shunned after staying behind felt the wide earth itself shrink around them in their anguish.</div>
+  <div class="tieback">As anguish made the vast earth feel narrow to them, longing makes the heroine’s nights feel endlessly long.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;In the morning thou shalt say, Would God it were even! and at even thou shalt say, Would God it were morning!&rdquo;</div>
+  <div class="cite">&mdash; Deuteronomy 28:67 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Among the curses of Deuteronomy is a dread so constant that every hour seems too long and the next one is wished for.</div>
+  <div class="tieback">The Kural’s heroine lives this restlessness at night, when every hour drags and she longs for it to pass.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Long is the night to the sleepless; long is the league to the weary. Long is worldly existence to fools who know not the Sublime Truth.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 60 (tr. Acharya Buddharakkhita) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Dhammapada begins its chapter on the fool by noting how the night stretches out for one who cannot sleep.</div>
+  <div class="tieback">The Kural’s heroine knows exactly this: for the sleepless, the night is long and cruel.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;The day that goes by will never return; the days elapse without profit to him who acts contrary to the Law.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 14.24 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Bhrigu’s sons warn that time spent without the Law is lost; Jacobi notes that the original literally says ‘the nights’, the old way of counting time.</div>
+  <div class="tieback">The heroine counts her separation in nights that pass painfully; the Jain verse also counts life in nights, but urges using them for the Law rather than in longing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;When I could not be with You for just one moment, the Dark Age of Kali Yuga dawned for me.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 96, Raag Maajh, Guru Arjan (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Guru Arjan says that even a moment apart from his Beloved Guru stretched into a whole dark age; Sikh tradition places this verse among his letters from Lahore.</div>
+  <div class="tieback">The Kural&#x27;s heroine finds the long nights of separation crueller even than the husband who left; Guru Arjan likewise describes how time apart from the beloved swells into an age of darkness.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In the Odyssey, Penelope tells the disguised Odysseus that by day she can find relief in weeping and in her household tasks, but when night comes and all others are asleep, she lies awake with sharp cares crowding her heart.</div>
+  <div class="cite">&mdash; Homer, Odyssey 19 (paraphrase) <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Penelope finds the nights of her husband’s long absence harder than the days.</div>
+  <div class="tieback">Like the Kural’s heroine, Penelope finds the long nights the cruellest part of separation.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Augustine argues that time is measured in the mind itself, so that a ‘long future’ is really a long expectation of the future, stretched out in the soul that waits.</div>
+  <div class="cite">&mdash; <a href="https://www.gutenberg.org/ebooks/3296" target="_blank" rel="noopener">Augustine, Confessions, Book XI (paraphrase)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">For Augustine, how long time seems depends on the stretching of the waiting mind.</div>
+  <div class="tieback">The heroine’s nights are long because her mind is stretched out in waiting for her husband’s return.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">The Mother of Michitsuna&#x27;s poem on a night spent alone</div>
+  <div class="rle-meta">Heian period (diary covers 954-974) &middot; Heian-kyo (Kyoto), Japan</div>
+  <div class="quote is-paraphrase">The Heian court poet known as the Mother of Michitsuna recorded about twenty years of her marriage to the courtier Fujiwara no Kaneie, from 954 to 974, in the Kagero Diary, a marriage that ended in separation. One of her poems, later chosen as poem 53 of the Hyakunin Isshu anthology, asks whether he can possibly know how long a night is for someone who lies alone grieving until dawn.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-11">[11]</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">Her poem became one of the classic Japanese expressions of the endless night of a wife waiting for a husband who does not come.</div>
+  <div class="tieback">The kural says the long nights are crueller even than the cruel husband who left, and this poem is built on exactly that complaint about the length of a night spent alone.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-117/" target="_blank" rel="noopener">Thirukkural Chapter 117: படர்மெலிந்திரங்கல் / Complainings (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-117.html" target="_blank" rel="noopener">படர்மெலிந்திரங்கல் - அதிகாரம் 117 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.gutenberg.org/ebooks/16659" target="_blank" rel="noopener">Kalidasa, Meghaduta (The Cloud Messenger), Uttaramegha</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9">Odyssey, Book 12 (the Sirens episode) (Homer) <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.gutenberg.org/ebooks/3296" target="_blank" rel="noopener">Augustine, Confessions, Book XI</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://jti.lib.virginia.edu/japanese/hyakunin/noJIS/hyaku53.html" target="_blank" rel="noopener">Ogura Hyakunin Isshu, poem 53</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://press.umich.edu/Books/T/The-Kagero-Diary" target="_blank" rel="noopener">The Kagero Diary</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-1168.html">&larr; Kural 1168</a>
+  <a href="kural-1170.html">Kural 1170 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-117.html">Complaint</a>
+  <a class="skip-btn" href="kural-1171.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

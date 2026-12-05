@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 1184 — The Pallid Hue | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 1184</h1>
+<p class="adhikaram"><a href="adhikaram-119.html">The Pallid Hue</a> &middot; Pasapparu Paruvaral &middot; <span class="tamil">பசப்பறு பருவரல்</span></p>
+
+<div class="tamil-text">உள்ளுவன் மன்யான் உரைப்பது அவர்திறமால்
+கள்ளம் பிறவோ பசப்பு.</div>
+<div class="translit">ulluvan manyaan uraippadhu avardhiramaal
+kallam piravo pasappu</div>
+
+<h2 class="section">Meaning</h2>
+<p>I think only of him and speak only of his goodness, yet the paleness has come anyway. Isn&#x27;t that a trick?</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine you did all your homework and studied hard, and still got a bad mark. You’d say, ‘That’s not fair, I did everything right!’ The wife says the same: she thinks about her husband all day and only says good things about him, yet the sad pale colour still came. It feels like a trick.</p>
+
+<h2 class="section">University</h2>
+<p>The heroine protests that she has kept faith in thought and speech: uḷḷuvan maṉ yāṉ (உள்ளுவன் மன் யான், ‘I do indeed think of him’), uraippatu avar tiṟam (உரைப்பது அவர் திறம், ‘what I speak is his worth’), so the pallor must be kaḷḷam (கள்ளம், ‘deceit, theft’) or come by some other way (piṟavō). The implied logic, made explicit by the commentators, is that constant remembrance should keep the absent one ‘present’, so the pallor of separation has no right to appear. Mu. Varadarasanar and Solomon Pappaiah render kaḷḷam as vañcaṉai/vañcakam (treachery); Kalaignar instead asks how the pallor came ‘without my knowing or by some other path’. Pope: ‘I meditate his words, his worth is theme of all I say, / This sickly hue is false that would my trust betray.’ Text identical on ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">When Uddhava brings Krishna’s message to Vraja, the gopis can speak of nothing but Krishna’s deeds and qualities, remembering every pastime with him, and yet their constant remembrance only deepens the grief of his absence.</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/sb/8/5/" target="_blank" rel="noopener">Bhagavata Purana 10.47 (paraphrase)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The Bhagavata’s gopis show a love that lives on unceasing remembrance and praise of the absent beloved.</div>
+  <div class="tieback">The Kural’s heroine also thinks and speaks only of her husband’s virtues, and is still overtaken by the pallor of separation.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;I remembered God, and was troubled: I complained, and my spirit was overwhelmed. Selah.&rdquo;</div>
+  <div class="cite">&mdash; Psalm 77:3 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">The psalmist finds that remembering the one he longs for brings not comfort but trouble.</div>
+  <div class="tieback">The heroine likewise remembers her beloved constantly and is surprised that remembrance does not keep sorrow away.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;They said, ‘By Allāh, you will not cease remembering Joseph until you become fatally ill or become of those who perish.’&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 12:85 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Jacob’s sons warn him that his unceasing remembrance of the absent Joseph is wasting his body.</div>
+  <div class="tieback">The Kural’s heroine also never stops remembering her beloved, and that very remembrance has not spared her body from wasting pallor.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;His mouth is most sweet; Yea, he is altogether lovely. This is my beloved, and this is my friend, O daughters of Jerusalem.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/" target="_blank" rel="noopener">Song of Songs 5:16 (JPS 1917, via Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Separated from him and asked what makes him special, the bride answers with a long praise of her beloved’s every quality.</div>
+  <div class="tieback">Like the bride, the Kural’s heroine says that all she speaks of is her absent husband’s excellence.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Whatever a monk keeps pursuing with his thinking &amp; pondering, that becomes the inclination of his awareness.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/mn/mn.019.than.html" target="_blank" rel="noopener">Dvedhavitakka Sutta, Majjhima Nikaya 19 (tr. Thanissaro Bhikkhu)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha observes that whatever the mind dwells on repeatedly shapes the whole bent of a person.</div>
+  <div class="tieback">The heroine dwells on her husband all day, and the Buddhist view would say that this very dwelling bends her toward the grief she complains of.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote is-paraphrase">Among the forms of arta-dhyana (sorrowful, afflicted meditation) the Tattvartha Sutra lists the mind’s repeated dwelling on how to regain something agreeable from which one has been separated.</div>
+  <div class="cite">&mdash; Tattvartha Sutra 9.31 (on arta-dhyana) (paraphrase) <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Jain psychology names constant longing for a lost beloved object as a kind of painful concentration that binds karma.</div>
+  <div class="tieback">The heroine’s ceaseless thinking about her absent husband is exactly this ‘afflicted meditation’, and the Jain view would see her pallor as its fruit rather than a trick.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;I sing His Glories, I describe His Glories, I speak of His Glories, O my mother.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 40, Sri Raag, Guru Ram Das (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Ram Das gives the voice of a soul-bride who fills her speech with the virtues of her Beloved, talking of nothing else.</div>
+  <div class="tieback">The Kural&#x27;s wife protests that she thinks only of him and speaks only of his goodness, yet the pallor came anyway; the Sikh soul-bride likewise speaks only of the Beloved&#x27;s virtues, though in Gurbani this praise is the way to union rather than something the pallor cheats.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">While her husband Ceyx is away at sea, Alcyone counts the nights, prays daily to Juno for his safe return and thinks of nothing but him, unaware that he has already drowned.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0028%3Abook%3D1" target="_blank" rel="noopener">Ovid, Metamorphoses 11.573-582 (paraphrase)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Ovid’s Alcyone keeps faith through constant thought and prayer for an absent husband.</div>
+  <div class="tieback">Like Alcyone, the Kural’s heroine thinks only of her absent husband, and still sorrow finds its way to her.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Spinoza defines longing (desiderium) as the desire to possess something that is kept alive by remembering it, while the remembrance of other things excludes its existence.</div>
+  <div class="cite">&mdash; Spinoza, Ethics III, Definitions of the Affects 32 (paraphrase) <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">For Spinoza, remembering an absent beloved breeds not satisfaction but a sorrowful longing.</div>
+  <div class="tieback">This explains the heroine’s puzzle: her constant remembrance of him is precisely what feeds the longing that turns her pale.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Queen Artemisia builds the Mausoleum for King Mausolus</div>
+  <div class="rle-meta">c. 353-350 BCE &middot; Halicarnassus, Caria (modern Bodrum, Turkey)</div>
+  <div class="quote is-paraphrase">Artemisia II was the sister and wife of King Mausolus of Caria, and after his death around 353 BCE she ruled alone for about three years. She built for him at Halicarnassus the great tomb called the Mausoleum, which was counted among the Seven Wonders of the World. Artemisia died before it was completed and was buried there with her husband; later the Romans called any grand tomb a mausoleum after it.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Artemisia devoted her short reign to a monument that kept her husband&#x27;s name before the world, which it still does in the word mausoleum.</div>
+  <div class="tieback">The kural&#x27;s wife says she thinks only of her husband and speaks only of his worth, and Artemisia turned her whole reign into a monument to her husband&#x27;s name.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-119/" target="_blank" rel="noopener">Thirukkural Chapter 119: பசப்புறுபருவரல் / The Pallid Hue (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-119.html" target="_blank" rel="noopener">பசப்புறு பருவரல் - அதிகாரம் 119 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://vedabase.io/en/library/sb/8/5/" target="_blank" rel="noopener">Srimad Bhagavatam (Bhagavata Purana), Canto 8, chapters 5-8: the curse of Durvasa and the churning of the ocean of milk</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/mn/mn.019.than.html" target="_blank" rel="noopener">Dvedhavitakka Sutta: Two Sorts of Thinking (MN 19), tr. Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8">Tattvārtha Sūtra of Umāsvāti (That Which Is) <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0028%3Abook%3D1" target="_blank" rel="noopener">Ovid, Metamorphoses, Book 1 (the flood of Deucalion and Pyrrha, 1.253–415)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Ethics, Part IV-V (Baruch Spinoza) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Artemisia-II" target="_blank" rel="noopener">Artemisia II (The Editors of Encyclopaedia Britannica)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.worldhistory.org/Mausoleum_at_Halicarnassus/" target="_blank" rel="noopener">Mausoleum at Halicarnassus</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-1183.html">&larr; Kural 1183</a>
+  <a href="kural-1185.html">Kural 1185 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-119.html">The Pallid Hue</a>
+  <a class="skip-btn" href="kural-1191.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 168 — Anti-envy | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 168</h1>
+<p class="adhikaram"><a href="adhikaram-017.html">Anti-envy</a> &middot; Azhukkaaraamai &middot; <span class="tamil">அழுக்காறாமை</span></p>
+
+<div class="tamil-text">அழுக்காறு எனஒரு பாவி திருச்செற்றுத்
+தீயுழி உய்த்து விடும்.</div>
+<div class="translit">Azhukkaaru ena oru paavi thiruchchetruth
+Theeyuzhi uyththu vidum.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Jealousy is a wicked thing like no other. It wipes out a person&#x27;s riches and pushes them into a place of terrible suffering.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Envy is like a sneaky thief who first steals everything you have, then pushes you onto a dangerous road. Once envy moves in, it takes your good things away and leads you somewhere bad.</p>
+
+<h2 class="section">University</h2>
+<p>Valluvar personifies envy as a பாவி (sinner, evil being) with no equal (ஒரு), and gives it two acts: it destroys wealth (திருச்செற்று, with திரு again evoking Lakshmi from the previous couplet) and drives its host into தீயுழி. The term means “evil place” or “evil path”; Parimelazhagar and Solomon Pappaiah read it as hell, others as a life of wrongdoing. The double sense covers both this-worldly ruin and afterlife punishment, a pattern also seen in the Dhammapada&#x27;s “suffers here and hereafter.” Parallels such as Korah and Devadatta, whose envy ended with the earth swallowing them, show how widely traditions have linked envy to a downward plunge.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;Those who are envious and mischievous, who are the lowest among men, I perpetually cast into the ocean of material existence, into various demoniac species of life.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad Gita 16.19 (Prabhupada translation, via Vedabase)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Krishna says the envious (dviṣataḥ) and cruel are repeatedly cast into lower, demonic births.</div>
+  <div class="tieback">Both texts say envy drives a person downward to the worst destination.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;For wrath killeth the foolish man, and envy slayeth the silly one.&rdquo;</div>
+  <div class="cite">&mdash; Job 5:2 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Eliphaz tells Job that envy kills the simple person who harbors it.</div>
+  <div class="tieback">Like the Kural&#x27;s “sinner without equal,” envy is pictured as a killer of its host.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And his soul permitted to him the murder of his brother, so he killed him and became among the losers.&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 5:30 (Saheeh International; narrative at 5:27-31) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur&#x27;an tells of Adam&#x27;s son who, after his brother&#x27;s offering was accepted and his was not, killed him and became “among the losers.”</div>
+  <div class="tieback">Envy of a brother&#x27;s acceptance leads to the gravest sin and lasting loss, the path the Kural describes.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;They, and all that appertained to them, went down alive into the pit, and the earth closed upon them: and they perished from among the congregation.&rdquo;</div>
+  <div class="cite">&mdash; Numbers 16:33 (KJV); cf. Pirkei Avot 5:17 on Korah&#x27;s dispute <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Korah and his followers, who challenged Moses and Aaron out of jealousy of their position, are swallowed by the earth with all their possessions.</div>
+  <div class="tieback">Envy destroys wealth (“all that appertained to them”) and plunges the envier into the pit, as in the Kural.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;The evil-doer suffers here and hereafter; he suffers in both the worlds. The thought, “Evil have I done,” torments him, and he suffers even more when gone to realms of woe.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 17 (trans. Buddharakkhita); Devadatta story from the Dhammapada Commentary <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The commentarial tradition attaches this verse to Devadatta, whose envy of the Buddha led to schism and assassination attempts, and who was swallowed by the earth into hell.</div>
+  <div class="tieback">Envy ruins in this life and drives to hell hereafter, the two-stage fall the Kural describes.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;A cut-throat enemy will not do him such harm as his own perversity will do him; the man without pity will feel repentance in the hour of death.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra 20.48 (cf. 20.46) (tr. Hermann Jacobi, SBE 45, 1895)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The young ascetic who calls himself “without a protector” tells King Śreṇika that the worst enemy a person can have is his own perverted disposition, which brings him to grief at death and, as the preceding verses say, to hell.</div>
+  <div class="tieback">Valluvar personifies envy as a sinner without equal that wrecks a man&#x27;s wealth and drives him to the fire of hell, and the Jain verse likewise ranks the inner vice above any outward foe as the agent of ruin.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;In the worlds of Shiva, Brahma and Indra, I wandered around, burning up with envy.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 1219, Raag Saarang, Guru Arjan (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Guru Arjan describes wandering even through the heavens of the gods while burning with envy, so that even those exalted realms bring no relief.</div>
+  <div class="tieback">The Kural calls envy a matchless sinner that drives a man into the fire of hell; Guru Arjan&#x27;s image of a soul burning with envy wherever it goes echoes that fire.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Aglauros, poisoned by Envy, blocks Mercury from reaching her sister; the god turns her into a dark stone statue, stained by her envious mind.</div>
+  <div class="cite">&mdash; <a href="https://www.poetryintranslation.com/PITBR/Latin/Metamorph2.php" target="_blank" rel="noopener">Ovid, Metamorphoses 2.812-832 (trans. A. S. Kline)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Envy destroys Aglauros&#x27;s life and fortune completely, ending in her punishment by a god.</div>
+  <div class="tieback">Like the Kural&#x27;s “sinner,” Envy wrecks its host and delivers her to a terrible end.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Aristotle groups envy with spite and shamelessness, and with adultery, theft, and murder, as things that “imply by their names that they are themselves bad”; for all of them, “one must always be wrong.</div>
+  <div class="cite">&mdash; <a href="http://classics.mit.edu/Aristotle/nicomachaen.4.iv.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics 2.6 (trans. W. D. Ross)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">For Aristotle, envy is not a feeling to moderate but a vice that always leads a person wrong.</div>
+  <div class="tieback">The Kural&#x27;s “sinner without equal” and Aristotle&#x27;s “always wrong” both treat envy as corrupt at its root.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">The Pazzi conspiracy against the Medici</div>
+  <div class="rle-meta">26 April 1478 &middot; Florence Cathedral, Florence, Italy</div>
+  <div class="quote is-paraphrase">Members of the Pazzi family, a rival Florentine banking house, joined a plot to overthrow the ruling Medici, and on 26 April 1478 conspirators attacked Lorenzo and Giuliano de&#x27; Medici during Mass in Florence Cathedral, killing Giuliano and wounding Lorenzo. The people of Florence rallied to the Medici, the plot collapsed, and the conspirators were pursued and punished. The Pazzi family was stripped of its riches and banished, while Lorenzo emerged with his power strengthened.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-11">[11]</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">Instead of competing fairly, the Pazzi tried to seize a rival&#x27;s position by crime, and the attempt destroyed their own wealth and standing.</div>
+  <div class="tieback">The kural says envy destroys a man&#x27;s wealth and drives him onto the path of evil, and the Pazzi lost their fortune after turning to a criminal plot against their rivals.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-17/" target="_blank" rel="noopener">Thirukkural Chapter 17: அழுக்காறாமை / Not Envying (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar commentaries and Drew/Lazarus English)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-017.html" target="_blank" rel="noopener">அழுக்காறாமை - அதிகாரம் 17 - திருக்குறள்</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad-gita As It Is (A.C. Bhaktivedanta Swami Prabhupada)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.poetryintranslation.com/PITBR/Latin/Metamorph2.php" target="_blank" rel="noopener">Ovid, Metamorphoses Book II (Aglauros and Envy, II:708-832), trans. A. S. Kline</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="http://classics.mit.edu/Aristotle/nicomachaen.4.iv.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics (tr. W. D. Ross)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.britannica.com/event/Pazzi-conspiracy" target="_blank" rel="noopener">Pazzi conspiracy</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-12"><a href="https://www.history.com/articles/6-infamous-political-conspiracies" target="_blank" rel="noopener">6 Infamous Political Conspiracies</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0167.html">&larr; Kural 167</a>
+  <a href="kural-0169.html">Kural 169 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-017.html">Anti-envy</a>
+  <a class="skip-btn" href="kural-0171.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

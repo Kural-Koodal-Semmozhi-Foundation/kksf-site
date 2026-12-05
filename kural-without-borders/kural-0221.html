@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 221 — Philanthropy | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 221</h1>
+<p class="adhikaram"><a href="adhikaram-023.html">Philanthropy</a> &middot; Eekai &middot; <span class="tamil">ஈகை</span></p>
+
+<div class="tamil-text">வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம்
+குறியெதிர்ப்பை நீர துடைத்து.</div>
+<div class="translit">Variyaarkku ondru eevadhe eekai matru ellaam
+Kuriyedhirppai neeradhu udaiththu.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Only giving to people who have nothing is true giving. Every other gift is like a trade that expects something back.</p>
+
+<h2 class="section">Elementary</h2>
+<p>If you give your friend a sticker because you hope they will give you one back, that is really a trade. But if you give your lunch to a kid who has no lunch at all and can never pay you back, that is real giving. This kural says only the second kind counts as true giving.</p>
+
+<h2 class="section">University</h2>
+<p>Valluvar opens the chapter with a definition by exclusion: ஈகை (eekai) is giving to the வறியார் (the destitute), and everything else is குறியெதிர்ப்பை — a gift made with a ‘measured return’ in view, which the old commentators read as something close to a loan or a reciprocal obligation. The move sharply separates philanthropy from the neighbouring virtue of ஒப்புரவு (social beneficence, Chapter 22) and from ordinary gift exchange, which anthropologists since Marcel Mauss have shown to be governed by expectations of return. The criterion is not the size of the gift but the incapacity of the recipient to repay; that incapacity is what guarantees the purity of the motive. The same test appears in Jesus’ advice to invite those who ‘cannot recompense thee’ and in the Gita’s definition of sattvic gifts given ‘without expectation of return’, making this one of the most widely shared ethical intuitions across traditions.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;That gift which is given out of duty, at the proper time and place, to a worthy person, and without expectation of return, is considered to be charity in the mode of goodness.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad Gita 17.20 (Prabhupada translation)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Krishna ranks gifts by motive; the highest (sattvic) gift is given simply because it ought to be given, with no return expected from the recipient.</div>
+  <div class="tieback">Same core test as the Kural: a gift that expects a return is not the highest kind of giving. The Gita adds conditions of time, place and a ‘worthy’ recipient, whereas Valluvar makes need itself the qualification.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;When thou makest a dinner or a supper, call not thy friends, nor thy brethren, neither thy kinsmen, nor thy rich neighbours; lest they also bid thee again, and a recompence be made thee. But when thou makest a feast, call the poor, the maimed, the lame, the blind: And thou shalt be blessed; for they cannot recompense thee.&rdquo;</div>
+  <div class="cite">&mdash; Luke 14:12-14 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Jesus tells his host that feeding people who can invite you back is just an exchange; feeding the poor, who cannot repay, is what is truly blessed.</div>
+  <div class="tieback">Almost a paraphrase of the Kural: giving to those who can return the favour is reciprocity, giving to the needy is real generosity.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;And they give food in spite of love for it to the needy, the orphan, and the captive, [Saying], ‘We feed you only for the face [i.e., approval] of Allāh. We wish not from you reward or gratitude.’&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 76:8-9 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The righteous feed the poor, orphans and captives while explicitly refusing any reward or even thanks from them.</div>
+  <div class="tieback">Matches the Kural’s two elements: the recipient is the needy, and nothing is expected back from them.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;A lower level than this is one who gives charity to the poor without knowing to whom he gave and without the poor person knowing from whom he received. For this is an observance of the mitzvah for its sake alone.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.chabad.org/library/article_cdo/aid/986711/jewish/Matanot-Aniyim-Chapter-10.htm" target="_blank" rel="noopener">Maimonides, Mishneh Torah, Matanot Aniyim 10:8 (tr. Eliyahu Touger)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">In his ladder of eight levels of charity, Maimonides ranks anonymous giving very high because no relationship, gratitude or debt can form between giver and receiver.</div>
+  <div class="tieback">Like the Kural, Maimonides values the gift that cannot turn into an exchange; anonymity removes any chance of repayment.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;He gives a gift with the thought, ‘I am well-off. These are not well-off. It would not be right for me, being well-off, not to give a gift to those who are not well-off.’&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/an/an07/an07.049.than.html" target="_blank" rel="noopener">Anguttara Nikaya 7.49, Dana Sutta (tr. Thanissaro Bhikkhu)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">In the Dana Sutta the Buddha ranks motives for giving; giving because others are in need ranks above giving to store up rewards for oneself after death.</div>
+  <div class="tieback">Shares the Kural’s focus on need as the reason to give and its low view of gifts made for personal profit.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;The effect of giving of the gift–dāna–has distinctions based on the specific manner in which it is given–vidhiviśeṣa, the specific thing given–dravyaviśeṣa, the specific nature of the giver–dātṛviśeṣa, and the specific nature of the recipient–pātraviśeṣa.” … “The presence of qualities which lead to salvation indicates the superiority of the recipient–pātraviśeṣa.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/jainism/book/tattvartha-sutra-with-commentary" target="_blank" rel="noopener">Tattvārtha Sūtra 7.39, with Pūjyapāda&#x27;s Sarvārthasiddhi (tr. Vijay K. Jain, 2018; wisdomlib.org)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Umāsvāti&#x27;s sūtra, with Pūjyapāda&#x27;s commentary, says that what a gift is worth depends partly on who receives it. For Pūjyapāda the best recipient is one whose qualities lead toward liberation.</div>
+  <div class="tieback">Valluvar also defines true giving by its recipient, though for him that recipient is the destitute person who cannot repay. Jain dāna theory ranks recipients by spiritual worth instead, so the two agree on the principle and differ on who should receive.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;In that place where the lowly are cared for-there, the Blessings of Your Glance of Grace rain down.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 15, Siree Raag, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Nanak closes this Siree Raag hymn by saying that God&#x27;s grace falls precisely where the lowest and poorest are looked after.</div>
+  <div class="tieback">Valluvar defines true giving as giving to those who have nothing, and Guru Nanak locates divine favour exactly where the destitute are cared for.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote">&ldquo;Give to one who gives, but do not give to one who does not give. A man gives to the free-handed, but no one gives to the close-fisted.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days 353-355 (tr. H. G. Evelyn-White)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Hesiod’s farmer’s wisdom treats giving as a system of reciprocity: you give to those who will give back.</div>
+  <div class="tieback">An instructive contrast. Hesiod describes exactly the ‘measured return’ kind of giving that Valluvar says does not count as ஈகை at all.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;Therefore the liberal man, like other virtuous men, will give for the sake of the noble, and rightly; for he will give to the right people, the right amounts, and at the right time.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Aristotle/nicomachaen.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics IV.1 (tr. W. D. Ross)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Aristotle says the generous person gives because giving well is noble, not to gain something, and gives to the right recipients.</div>
+  <div class="tieback">Agrees with the Kural that true giving is not motivated by return; Aristotle leaves ‘the right people’ open, while Valluvar specifies the destitute.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Thomas Coram wins a royal charter for the Foundling Hospital</div>
+  <div class="rle-meta">17 October 1739 &middot; London, England</div>
+  <div class="quote is-paraphrase">Thomas Coram, a retired sea captain of modest background, campaigned for about seventeen years for a home for babies abandoned on London&#x27;s streets, gathering petitions from aristocrats, artists and scientists. King George II signed the Royal Charter for the Foundling Hospital on 17 October 1739, and the first children were admitted in temporary premises in Hatton Garden in 1741. Coram&#x27;s memorial at the hospital records that he died in 1751 poor in worldly estate.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Britain&#x27;s first dedicated children&#x27;s charity was built for infants who could never repay anyone, and over two centuries it cared for more than 25,000 children.</div>
+  <div class="tieback">The kural defines true giving as giving to those who have nothing, and abandoned newborns were the clearest case of recipients who could offer no return.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-23/" target="_blank" rel="noopener">Thirukural Chapter 23: ஈகை / Giving (Tamil text, commentaries by Mu. Varadarasan, Solomon Pappaiah, Kalaignar; Pope couplet translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://murugaa.com/thirukkural/chapters/23" target="_blank" rel="noopener">திருக்குறள் 23. ஈகை — Thirukkural Chapter 23 with Meaning</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad-gita As It Is (A.C. Bhaktivedanta Swami Prabhupada)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.chabad.org/library/article_cdo/aid/986711/jewish/Matanot-Aniyim-Chapter-10.htm" target="_blank" rel="noopener">Mishneh Torah, Matnot Aniyim (Gifts to the Poor), Chapter 10, translated by Eliyahu Touger</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/an/an07/an07.049.than.html" target="_blank" rel="noopener">Dana Sutta: Giving (AN 7.49), translated by Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.wisdomlib.org/jainism/book/tattvartha-sutra-with-commentary" target="_blank" rel="noopener">Ācārya Umāsvāmī&#x27;s Tattvārthasūtra, with commentary</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.theoi.com/Text/HesiodWorksDays.html" target="_blank" rel="noopener">Hesiod, Works and Days, translated by Hugh G. Evelyn-White (Loeb Classical Library, 1914)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://classics.mit.edu/Aristotle/nicomachaen.html" target="_blank" rel="noopener">Aristotle, Nicomachean Ethics, tr. W. D. Ross</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.coram.org.uk/about-us/our-story/" target="_blank" rel="noopener">Coram is the first and longest serving children&#x27;s charity in the UK (Our story)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://prod.british-history.ac.uk/node/56730" target="_blank" rel="noopener">The Foundling Hospital, Survey of London: Volume 24, the Parish of St Pancras Part 4 (Walter H. Godfrey and W. McB. Marcham (eds))</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0220.html">&larr; Kural 220</a>
+  <a href="kural-0222.html">Kural 222 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-023.html">Philanthropy</a>
+  <a class="skip-btn" href="kural-0231.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

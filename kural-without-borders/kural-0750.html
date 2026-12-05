@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 750 — The Fortification | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 750</h1>
+<p class="adhikaram"><a href="adhikaram-075.html">The Fortification</a> &middot; Aran &middot; <span class="tamil">அரண்</span></p>
+
+<div class="tamil-text">எனைமாட்சித் தாகியக் கண்ணும் வினைமாட்சி
+இல்லார்கண் இல்லது அரண்.</div>
+<div class="translit">Enaimaatchith thaakiyak kannum vinaimaatchi
+illaarkan illathu aran.</div>
+
+<h2 class="section">Meaning</h2>
+<p>No matter how great a fort is, it is no fort at all if the people in it are not skilled and strong in action.</p>
+
+<h2 class="section">Elementary</h2>
+<p>You could have the best football in the world, but if nobody on your team can kick, you will still lose. A fort is the same. The tallest walls are useless if the people inside don’t know how to defend them. Valluvar ends the chapter by saying that people matter more than walls.</p>
+
+<h2 class="section">University</h2>
+<p>The closing couplet undercuts everything before it. Enai maatchiththu aakiya kannum means ‘even when it has every kind of excellence’, summing up the natural defenses, walls, provisions and garrison of 742-749. Yet it is illathu, ‘non-existent’, among those who lack vinai maatchi, excellence in action. Varadarasanar glosses vinai maatchi as skill in the ways of action, Pappaiah as the ability to understand and act against the enemy, and Kalaignar simply says that if those inside are incompetent there is no use at all. The play on maatchi (‘excellence’) in both lines sets the fort’s excellence against its holders’ excellence, and the holders win. Pope’s verse rendering (‘To craven souls no fortress strength supplies’) makes the lack a matter of courage, while the Tamil commentators stress practical competence more broadly. The ytamizh.com Varadarasanar gloss ends with the words ‘பொருள் செயல்வகை’, the title of the next chapter, which appears to be a page artifact rather than part of the commentary. The sandhi-joined text reads ‘எனைமாட்சித் தாகியக் கண்ணும் வினைமாட்சி / யில்லார்க ணில்ல தரண்’.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">In the Ramayana, Hanuman reports to Rama that Lanka is guarded by moats, high walls, four great gates and huge numbers of rakshasa troops, making it seem impregnable. Yet the city falls once Ravana, blinded by pride and deaf to good counsel, loses his brother Vibhishana and fights an unrighteous war.</div>
+  <div class="cite">&mdash; <a href="https://www.valmikiramayan.net/" target="_blank" rel="noopener">Valmiki Ramayana, Yuddha Kanda, Sarga 3 (Hanuman’s description of Lanka) and following</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Lanka had every material advantage but was lost because its master lacked wisdom and right action.</div>
+  <div class="tieback">Lanka proves the Kural’s last word: a fort with every excellence is nothing without excellence in those who hold it.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain.&rdquo;</div>
+  <div class="cite">&mdash; Psalm 127:1 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">The psalm says walls and watchmen are useless unless God guards the city.</div>
+  <div class="tieback">Both texts say the walls themselves are not what protects a city. The psalm points to God, the Kural to capable defenders.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;They will not fight you all except within fortified cities or from behind walls. Their violence among themselves is severe. You think they are together, but their hearts are diverse.&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 59:14 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur’an describes enemies who hide behind walls but are divided among themselves, and so are weak despite their fortifications.</div>
+  <div class="tieback">Walls cannot save a people divided at heart, which is the Kural’s point that a fort is nothing without worthy defenders.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">The Talmud relates that when Rabbi Yehuda Nesia levied a tax for repairing the city wall even on the Sages, Reish Lakish objected that Torah scholars do not need protection. He cited verses from the Psalms to argue that the merit of the people, not the stones, guards a city.</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Bava_Batra.7b" target="_blank" rel="noopener">Babylonian Talmud, Bava Batra 7b-8a</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The rabbis ask what really protects a city and put the quality of its people above the wall.</div>
+  <div class="tieback">Like the Kural, the Talmud holds that a wall’s protective power depends on the worth of those within.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;With persistence as his army, the disciple of the noble ones abandons what is unskillful, develops what is skillful, abandons what is blameworthy, develops what is blameless, and looks after himself with purity.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/an/an07/an07.063.than.html" target="_blank" rel="noopener">Anguttara Nikaya 7.63, Nagara Sutta (trans. Thanissaro Bhikkhu)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">In the Nagara Sutta’s application, the fortress’s army stands for the disciple’s own persistent effort.</div>
+  <div class="tieback">The sutta, like the Kural, makes the active effort of those inside what finally decides whether the fortress stands.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;You cannot prolong your life, therefore be not careless; you are past help when old age approaches. Consider this: what (protection) will careless people get, who kill living beings and do not exert themselves?&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra 4.1 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The fourth lecture of the Uttaradhyayana warns that nothing can protect those who are careless and do not exert themselves; protection depends on one&#x27;s own vigilant effort.</div>
+  <div class="tieback">The Kural ends by saying even the finest fortress is no fortress for those who lack skill and vigour in action, and the Jain verse likewise denies any protection to people who will not exert themselves.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Millions of religious leaders failed to halt the invader, when they heard of the Emperor’s invasion. He burned the rest-houses and the ancient temples; he cut the princes limb from limb, and cast them into the dust. None of the Moguls went blind, and no one performed any miracle.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 417-418, Raag Aasaa (Ashtapadi, Babarvani), Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Nanak describes Babur&#x27;s sack of the Punjab and mocks the defenders who trusted in the spells of holy men rather than in competent action; their strongholds and palaces fell all the same.</div>
+  <div class="tieback">The Kural says no fortress is a fortress in the hands of people who lack skill in action; Guru Nanak shows a whole realm&#x27;s defences failing because its holders relied on charms instead of deeds.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In the Iliad, the Greeks build a great wall and ditch around their ships. While Achilles withdraws from battle and the other leading Greek heroes are wounded, Hector breaks the gate with a stone and the Trojans pour over the wall.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad 7.433-441 and Book 12</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">The Greeks’ fortification failed as soon as its best fighters were missing.</div>
+  <div class="tieback">It is the Kural’s conclusion in story form: a strong wall is nothing without worthy men to hold it.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;For men, and not walls or ships in which are no men, constitute a state.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0105:book=7:chapter=77" target="_blank" rel="noopener">Thucydides, History of the Peloponnesian War 7.77 (trans. Benjamin Jowett, Perseus Digital Library)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">The Athenian general Nicias tells his defeated army in Sicily that the city is its people, not its walls.</div>
+  <div class="tieback">This is almost exactly the Kural’s closing verdict: without capable people, walls count for nothing.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Fort Douaumont falls almost without a shot</div>
+  <div class="rle-meta">25 February 1916 &middot; Douaumont, near Verdun, France</div>
+  <div class="quote is-paraphrase">Fort Douaumont, the largest and one of the most modern of the forts guarding Verdun, had been stripped of most of its guns and much of its garrison in 1915 on the orders of the French high command. When German troops approached it on 25 February 1916, only a small body of reserve gunners remained inside. A German sergeant found his way in through one of the gun embrasures, other small parties followed, and the fort was taken without a real fight.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">Douaumont showed that even the most modern fortress was worthless once too few capable defenders were left inside to use it, and its easy fall shocked France early in the Battle of Verdun.</div>
+  <div class="tieback">The kural ends the chapter by saying that however excellent a fortress may be, it is no fortress at all without people of skill and vigour to hold it, and Douaumont is almost a literal case.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-75/" target="_blank" rel="noopener">Thirukkural Chapter 75: அரண் / The Fortification (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="http://thirukkural-thamizh.org/html/A075.html" target="_blank" rel="noopener">75. அரண் (நாட்டைப் பாதுகாக்கும் அரணின் இலக்கணம்) — Thirukkural, sandhi-joined text</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.valmikiramayan.net/" target="_blank" rel="noopener">Valmiki Ramayana, Sanskrit text with word-for-word English translation (K. M. K. Murthy, Desiraju Hanumanta Rao et al.)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Bava_Batra.7b" target="_blank" rel="noopener">Babylonian Talmud, Bava Batra 7b-8a (William Davidson Edition)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/an/an07/an07.063.than.html" target="_blank" rel="noopener">Nagara Sutta: The Fortress (AN 7.63), trans. Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad, Book 21, translated by A. T. Murray (Loeb Classical Library, 1924)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0105:book=7:chapter=77" target="_blank" rel="noopener">Thucydides, History of the Peloponnesian War, Book 7, trans. Benjamin Jowett</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://historynet.com/verdun-tale-two-forts/" target="_blank" rel="noopener">Verdun: Tale of Two Forts (David T. Zabecki)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.historyofwar.org/firstworldwar/daybyday/1916_02_25.html" target="_blank" rel="noopener">25 February 1916 (J. Rickard)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://www.history.com/this-day-in-history/february-21/battle-of-verdun-begins" target="_blank" rel="noopener">Battle of Verdun begins (HISTORY.com Editors)</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0749.html">&larr; Kural 749</a>
+  <a href="kural-0751.html">Kural 751 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-075.html">The Fortification</a>
+  <a class="skip-btn" href="kural-0751.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

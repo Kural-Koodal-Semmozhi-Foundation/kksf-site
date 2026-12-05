@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 450 — Seeking the Aid of Great Men | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 450</h1>
+<p class="adhikaram"><a href="adhikaram-045.html">Seeking the Aid of Great Men</a> &middot; Periyaaraith Thunaikkodal &middot; <span class="tamil">பெரியாரைத் துணைக்கோடல்</span></p>
+
+<div class="tamil-text">பல்லார் பகைகொளலிற் பத்தடுத்த தீமைத்தே
+நல்லார் தொடர்கை விடல்.</div>
+<div class="translit">Pallaar pakaikolalir paththaduththa theemaiththe
+Nallaar thodarkai vidal.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Losing the friendship of good people is ten times worse than making many enemies.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Having lots of enemies is bad. But this kural says losing the friendship of good people is ten times worse than that.</p>
+
+<h2 class="section">University</h2>
+<p>The chapter closes with a calculus: ‘paththu aduththa’ (ten times over) compares two harms. Enmity from many (pallaar) is external and can be countered; abandonment of good friends (nallaar thodarkai vidal) removes the very counsel and support by which enemies are countered — so it multiplies every other danger. The verb ‘vidal’ (letting go) places responsibility on the one who drops such friendships, whether through pride, neglect, or preference for flatterers.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">Stung by Vidura’s repeated advice to make peace with the Pandavas, Dhritarashtra angrily tells him to leave; Vidura goes to the Pandavas in the forest, and the king, soon realizing his loss, sends Sanjaya to bring him back.</div>
+  <div class="cite">&mdash; <a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">Mahabharata, Vana Parva (tr. K. M. Ganguli)</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Casting off the one truly good counselor proves a grave loss even the king immediately feels, and the Kaurava line is later destroyed in the war he tried to prevent.</div>
+  <div class="tieback">Forsaking the good is shown as a self-inflicted wound worse than enmity.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Be not deceived: evil communications corrupt good manners.&rdquo;</div>
+  <div class="cite">&mdash; 1 Corinthians 15:33 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Paul warns that bad company corrupts good character.</div>
+  <div class="tieback">The reverse side of the Kural: leaving good company for bad is corrosive.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Oh, woe to me! I wish I had not taken that one as a friend.&rdquo;</div>
+  <div class="cite">&mdash; Quran 25:27–28 (Sahih International) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">On the Day of Judgment, the wrongdoer bites his hands in regret for having followed a misleading friend instead of the Messenger’s way.</div>
+  <div class="tieback">Abandoning the good companion for the wrong one is shown as a supreme, lasting regret.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;But he forsook the counsel of the old men, which they had given him, and consulted with the young men that were grown up with him.&rdquo;</div>
+  <div class="cite">&mdash; 1 Kings 12:8 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Rehoboam rejects the elders who had served Solomon and follows his young peers; ten tribes break away and the kingdom is split.</div>
+  <div class="tieback">Forsaking the good counselors costs more than any external enemy could.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">The Dhammapada advises not to associate with evil companions or seek the company of the vile, but to associate with good friends and seek the company of noble men.</div>
+  <div class="cite">&mdash; Dhammapada 78 <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha directs his followers to cling to good companions and away from bad ones.</div>
+  <div class="tieback">Implicitly treats the loss of good friends as a serious harm, as the Kural does.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;A good man should long to live with his teacher in order to perform his duties, knowing that he who does not live with his teacher will not put an end to his mundane existence. Making manifest the conduct of the virtuous, an intelligent (monk) should not leave the (company of his teacher).&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sutrakritanga 1.14.4 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The Sutrakritanga warns that leaving the company of the virtuous teacher costs nothing less than liberation itself, so the wise do not leave it.</div>
+  <div class="tieback">Valluvar judges giving up the friendship of the good to be ten times worse than the enmity of many. The Jain text likewise treats leaving good company as the greatest loss, since it closes the way out of samsara.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote is-paraphrase">During the siege of Anandpur in 1705, some Sikhs signed a disclaimer (bedava) disowning Guru Gobind Singh and left; shamed at home and led back by Mai Bhago, they rejoined the Guru and fell fighting at Khidrana (Muktsar), where the Guru tore up the bedava at the dying Mahan Singh&#x27;s request.</div>
+  <div class="cite">&mdash; <a href="https://www.thesikhencyclopedia.com/bedava/" target="_blank" rel="noopener">Encyclopaedia of Sikhism (ed. Harbans Singh, Punjabi University), &#x27;Bedava&#x27;, as published on thesikhencyclopedia.com (paraphrase)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Abandoning the Guru&#x27;s company proved a far deeper loss to these Sikhs than the danger they fled, and they won back honour only by returning to it at the cost of their lives.</div>
+  <div class="tieback">The Kural says giving up the friendship of the good is ten times worse than the enmity of many; the deserters found leaving the Guru worse than facing the besieging armies.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In Iliad 1, Agamemnon insults Achilles and takes his prize; Achilles withdraws, and the Greeks suffer more at the Trojans’ hands than at any time in the war. In Iliad 9 Agamemnon admits his folly and offers great gifts to win him back.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad 1 and 9</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Alienating his best ally costs Agamemnon more than all the enemy’s efforts.</div>
+  <div class="tieback">Losing the good friend is worse than the enmity of many.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;You might just as well take the sun out of the sky as friendship from life; for the immortal gods have given us nothing better or more delightful.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.gutenberg.org/ebooks/2808" target="_blank" rel="noopener">Cicero, Laelius de Amicitia (On Friendship), §47 (ch. 13) (tr. E. S. Shuckburgh)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Laelius answers philosophers who advise holding friendship loosely to avoid anxiety, or seeking it only for advantage: to remove friendship from life, he says, is like removing the sun from the sky.</div>
+  <div class="tieback">Like the Kural, Cicero treats the loss of good friends as a darkness that no other good can make up for, though he does not weigh it against the enmity of many.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Louis XVI dismisses the reforming minister Turgot</div>
+  <div class="rle-meta">12 May 1776 &middot; Versailles, France</div>
+  <div class="quote is-paraphrase">Anne-Robert-Jacques Turgot, appointed controller general of finances by Louis XVI in 1774, proposed the Six Edicts, which among other things abolished compulsory road labour by peasants and the Paris guilds. The privileged orders, court factions and the Parlement of Paris opposed the reforms strongly. In May 1776 Louis XVI gave way and dismissed Turgot, and most of his reforms were abandoned.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">By giving up an able and honest minister to quiet powerful opponents, Louis XVI lost one of the best chances of reforming France&#x27;s finances before the crisis that led to the Revolution.</div>
+  <div class="tieback">The kural warns that abandoning the friendship of the good is ten times worse than the hostility of many, and Louis chose to placate many opponents at the cost of his best counsel.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-45/" target="_blank" rel="noopener">Thirukural Chapter 45: பெரியாரைத் துணைக்கோடல் (Seeking the Aid of Great Men)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/en/kural/kural-0441.html" target="_blank" rel="noopener">Thirukkural Adhigaram 45 – Seeking the Aid of Great Men</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://ta.wikisource.org/wiki/திருக்குறள்_பரிமேலழகர்_உரை/பொருட்பால்/45.பெரியாரைத்துணைக்கோடல்" target="_blank" rel="noopener">திருக்குறள் பரிமேலழகர் உரை / பொருட்பால் / 45. பெரியாரைத்துணைக்கோடல்</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-4"><a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">The Mahabharata of Krishna-Dwaipayana Vyasa, Book 18: Svargarohanika Parva</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Sūtrakṛtāṅga (Sutrakritanga)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.thesikhencyclopedia.com/bedava/" target="_blank" rel="noopener">Bedava (entry in The Encyclopaedia of Sikhism)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D21" target="_blank" rel="noopener">Homer, Iliad, Book 21, translated by A. T. Murray (Loeb Classical Library, 1924)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.gutenberg.org/ebooks/2808" target="_blank" rel="noopener">Laelius de Amicitia (On Friendship), in Treatises on Friendship and Old Age (Marcus Tullius Cicero)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/topic/Six-Edicts" target="_blank" rel="noopener">Six Edicts</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://en.chateauversailles.fr/discover/history/great-characters/turgot" target="_blank" rel="noopener">Turgot</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0449.html">&larr; Kural 449</a>
+  <a href="kural-0451.html">Kural 451 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-045.html">Seeking the Aid of Great Men</a>
+  <a class="skip-btn" href="kural-0451.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

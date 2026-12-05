@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 834 — Folly | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 834</h1>
+<p class="adhikaram"><a href="adhikaram-084.html">Folly</a> &middot; Pedhaimai &middot; <span class="tamil">பேதைமை</span></p>
+
+<div class="tamil-text">ஓதி உணர்ந்தும் பிறர்க்குரைத்தும் தானடங்காப்
+பேதையின் பேதையார் இல்.</div>
+<div class="translit">Odhi unarndhum pirarkkuraiththum thaanadangaap
+pedhaiyin pedhaiyaar il.</div>
+
+<h2 class="section">Meaning</h2>
+<p>No one is a bigger fool than someone who has studied, understood, and even taught others, yet does not live by what they learned.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine a swimming coach who teaches everyone how to stay safe in the pool but then jumps into the deep end without looking. Knowing the rules and telling others is not enough; the biggest silliness is not following them yourself.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet climbs three steps, odhi (ஓதி, having recited or studied), unarndhum (உணர்ந்தும், having understood) and pirarkku uraiththum (பிறர்க்கு உரைத்தும், having explained to others), and then collapses on thaan adangaa (தான் அடங்கா, himself not restrained, not conforming). Parimelazhagar and Mu. Varadarasanar take adangudhal as living within the discipline the texts teach, and the superlative pedhaiyin pedhaiyaar il (‘there is no fool beyond this fool’) makes the learned hypocrite the extreme case of the chapter. Puliyur Kesigan glosses adangaa as lacking self-restraint (adakkam), linking the couplet to the chapter on Adakkamudaimai. All four commentaries and the two base texts agree on the reading.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">A well-known verse of the Hitopadesha says that people remain fools even after studying the scriptures, and that the one who acts on them is the truly learned person.</div>
+  <div class="cite">&mdash; Hitopadesha, Mitralabha (verse on ‘kriyavan’) <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The Sanskrit fable collection holds that learning proves itself only in practice.</div>
+  <div class="tieback">Valluvar makes the same point: knowing and teaching without living it is the deepest folly.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;All therefore whatsoever they bid you observe, that observe and do; but do not ye after their works: for they say, and do not.&rdquo;</div>
+  <div class="cite">&mdash; Matthew 23:3 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Jesus tells the crowds to follow what the teachers of the law teach but not to copy their conduct, because they do not practise it.</div>
+  <div class="tieback">‘They say, and do not’ is Valluvar’s learned fool in four words.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Do you order righteousness of the people and forget yourselves while you recite the Scripture? Then will you not reason?&rdquo;</div>
+  <div class="cite">&mdash; Qur’an 2:44 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur’an rebukes those who preach goodness and recite scripture but neglect it in their own lives, and calls this a failure of reason.</div>
+  <div class="tieback">Both texts name reciting, preaching, and not practising as the height of unreason.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Study is not the most important thing, but actions.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Pirkei_Avot.1.17" target="_blank" rel="noopener">Pirkei Avot 1:17 (tr. Joshua Kulp, Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Shimon son of Rabban Gamaliel teaches that learning finds its purpose in deeds.</div>
+  <div class="tieback">Valluvar likewise judges study worthless, even foolish, without conduct to match.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Much though he recites the sacred texts, but acts not accordingly, that heedless man is like a cowherd who only counts the cows of others — he does not partake of the blessings of the holy life.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 19 (tr. Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha compares the learned non-practitioner to a hired herdsman counting cattle that are not his.</div>
+  <div class="tieback">Both texts say that reciting without practising gains a person nothing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Acknowledging the truth about bondage and liberation, but talking only, not acting (in accordance with these tenets), they seek comfort for themselves in mighty words. Clever talking will not work salvation; how should philosophical instruction do it? Fools, though sinking lower and lower through their sins, believe themselves to be wise men.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra 6.9-10 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">In &#x27;The False Ascetic&#x27; Mahāvīra rebukes those who know and speak the doctrine but do not live by it, calling them fools who think themselves wise.</div>
+  <div class="tieback">Valluvar says no fool is greater than one who has studied, understood and taught, yet does not himself conform; the Uttarādhyayana likewise calls those who talk the truth without acting on it &#x27;fools&#x27; who sink while believing themselves wise.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;He says one thing, and does something else. There is no love in his heart, and yet with his mouth he talks tall. … One who does not practice what he preaches to others, shall come and go in reincarnation, through birth and death.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 269, Raag Gauri, Sukhmani Sahib (ashtapadi 5, stanza 7), Guru Arjan (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In Sukhmani Sahib Guru Arjan condemns the person who teaches others but does not live by it, and says such a one stays bound to birth and death.</div>
+  <div class="tieback">The Kural calls the person who studies, understands and teaches others but does not live by it the greatest fool; Guru Arjan names the same failure and its cost.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Plato recounts the story of Thales, who fell into a well while gazing at the stars, and a Thracian servant girl joked that he was eager to know the heavens but could not see what lay at his feet.</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Plato/theatu.html" target="_blank" rel="noopener">Plato, Theaetetus 174a</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">The anecdote mocks learning that never reaches one’s own steps.</div>
+  <div class="tieback">Like Valluvar’s fool, the scholar knows much but fails in his own conduct.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Epictetus advises never to call yourself a philosopher or talk about principles among ordinary people, but to act on them, just as sheep show how much they have eaten not by bringing up grass but by producing wool and milk.</div>
+  <div class="cite">&mdash; Epictetus, Enchiridion 46 <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">For Epictetus, philosophy is proven by conduct, not by lecturing.</div>
+  <div class="tieback">Valluvar equally scorns the one who teaches but does not live the teaching.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Charles Van Doren admits the quiz show Twenty-One was rigged</div>
+  <div class="rle-meta">2 November 1959 &middot; Washington, D.C., United States</div>
+  <div class="quote is-paraphrase">Charles Van Doren, an English instructor at Columbia University from a celebrated literary family, became a national celebrity by winning $129,000 on the NBC quiz show Twenty-One in 1956-57. After denying the rigging to the press, the public and a grand jury, he testified before a congressional committee in November 1959 that he had been given the answers in advance and coached on how to perform. Columbia accepted his resignation, NBC ended his contract, and he later pleaded guilty to perjury and received a suspended sentence.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">A scholar who taught literature and was celebrated as a model of learning had taken part in a deception watched by millions.</div>
+  <div class="tieback">The kural says no fool is greater than one who has studied, understood and taught others yet does not live by what he learned, and Van Doren, a university teacher, lived for years in a public lie.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-84/" target="_blank" rel="noopener">Thirukkural Chapter 84: பேதைமை / Folly (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-084.html" target="_blank" rel="noopener">பேதைமை - அதிகாரம் 84 - திருக்குறள் (with Puliyur Kesigan, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3">Hitopadeśa of Nārāyaṇa, Introduction (prastāvikā) <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Pirkei_Avot.1.17" target="_blank" rel="noopener">Pirkei Avot 1:17, trans. Joshua Kulp (Mishnah Yomit)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://classics.mit.edu/Plato/theatu.html" target="_blank" rel="noopener">Plato, Theaetetus (176a-b, homoiōsis theōi), trans. Benjamin Jowett</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Enchiridion, Chapter 5 (Epictetus) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.college.columbia.edu/cct/issue/summer19/article/memoriam-charles-l-van-doren-gsas%E2%80%9959-professor-english-emeritus" target="_blank" rel="noopener">In Memoriam: Charles L. Van Doren GSAS&#x27;59, Professor of English Emeritus</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.pbs.org/newshour/arts/charles-van-doren-figure-in-game-show-scandals-dies-at-93" target="_blank" rel="noopener">Charles Van Doren, figure in game show scandals, dies at 93</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://www.history.com/articles/quiz-show-scandal-fraud-jeopardy" target="_blank" rel="noopener">The Rigged Quiz Shows That Gave Birth to &#x27;Jeopardy!&#x27;</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0833.html">&larr; Kural 833</a>
+  <a href="kural-0835.html">Kural 835 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-084.html">Folly</a>
+  <a class="skip-btn" href="kural-0841.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

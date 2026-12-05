@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 453 — Avoiding Mean Associations | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 453</h1>
+<p class="adhikaram"><a href="adhikaram-046.html">Avoiding Mean Associations</a> &middot; Sitrinanjeraamai &middot; <span class="tamil">சிற்றினஞ்சேராமை</span></p>
+
+<div class="tamil-text">மனத்தானாம் மாந்தர்க் குணர்ச்சி இனத்தானாம்
+இன்னான் எனப்படுஞ் சொல்.</div>
+<div class="translit">Manaththaanaam maandhark kunarchchi inaththaanaam
+Innaan enappadunj chol.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Our power to understand things comes from our own mind. But how others judge us, saying “that is the kind of person they are,” comes from the friends we keep.</p>
+
+<h2 class="section">Elementary</h2>
+<p>What you think and feel comes from inside you. But what other people say about you, like ‘he’s a good guy’ or ‘he’s trouble’, mostly depends on who your friends are.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet sets inner and outer against each other: உணர்ச்சி (perception, awareness) arises from மனம் (mind), while reputation, இன்னான் எனப்படுஞ் சொல் (‘the word by which one is called such a man’), arises from இனம் (one’s group). This is a sociological observation: others cannot see into a person’s mind, so they judge by association. Valluvar does not call this judgement unfair. He treats it as a fact the prudent must reckon with, which is why the chapter sits in the Porul (polity) book rather than Aram. Together with 454 it forms a two-step argument: first reputation, then even inner wisdom, turns out to depend on one’s company.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">Karna is generous, brave and bound by his word, yet because he stands with Duryodhana’s faction he is remembered as part of the Kaurava wrong and dies on its side.</div>
+  <div class="cite">&mdash; <a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">Mahabharata (Adi, Sabha and Karna Parvas)</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">His personal nobility could not override the name that came from the company he chose.</div>
+  <div class="tieback">Karna’s உணர்ச்சி came from his own mind, but his இன்னான் (‘what kind of man he is’) was settled by his association with Duryodhana.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Behold a man gluttonous, and a winebibber, a friend of publicans and sinners.&rdquo;</div>
+  <div class="cite">&mdash; Matthew 11:19 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Jesus’s critics judge him by the people he eats with. Jesus quotes the accusation to show how such people think, and does not accept it.</div>
+  <div class="tieback">This confirms the Kural’s observation that society labels a person by their company. The Gospel, however, rejects the verdict when the purpose of the company is redemptive.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;A man follows the religion of his friend; so each one should consider whom he makes his friend.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sunnah.com/abudawud:4833" target="_blank" rel="noopener">Sunan Abi Dawud 4833</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Prophet says a person’s way of life can be read from their close friends, so friends should be chosen with care.</div>
+  <div class="tieback">Like the Kural, it says a person’s identity is judged by, and actually shaped by, their companions.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">The Mishnah’s saying “woe to the wicked, woe to his neighbour” is applied by Rashi to the tribe of Reuben, who camped beside Korah and were drawn into his rebellion.</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Mishnah_Negaim.12.6" target="_blank" rel="noopener">Mishnah Negaim 12:6; Rashi on Numbers 3:29</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Being near the wicked brings both ruin and a shared name.</div>
+  <div class="tieback">Reuben is remembered alongside Korah because of whom they camped beside, which illustrates the Kural’s point about reputation from company.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">The Buddha warns Sigala that one who associates with evil companions finds that gamblers, libertines, drunkards, cheats, swindlers and ruffians become his friends and companions.</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/dn/dn.31.0.nara.html" target="_blank" rel="noopener">Sigalovada Sutta, Digha Nikaya 31</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Among the dangers of bad company, the Buddha lists that one’s whole circle, and so one’s standing, is defined by such people.</div>
+  <div class="tieback">This matches the Kural’s point that one comes to be counted as ‘such a man’ by the circle one keeps.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Though innocent in intention, persons will be despised on account of the (bad) company they have joined. In the forest both the scent-giving sandal and the teak tree will be burned when the brushwood, which has been cut, has caught fire.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/jainism/book/the-naladiyar" target="_blank" rel="noopener">Naladiyar, ch. 18 &#x27;Good Society&#x27;, stanza 10 (English tr. in The Indian Antiquary; wisdomlib.org)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">The Naladiyar warns that even a person with a pure inner intention is judged, and suffers, by the company they keep, just as fine sandalwood burns along with the brushwood around it.</div>
+  <div class="tieback">Valluvar sets inner perception, which comes from the mind, against the verdict &#x27;he is such a man&#x27;, which comes from one&#x27;s company. The Naladiyar makes the same split between innocent intention and reputation earned through company.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Of all plants, the sandalwood tree is the most sublime. Everything near the sandalwood tree becomes fragrant like sandalwood.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 834, Raag Bilaaval, Guru Ram Das (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Guru Ram Das uses the sandalwood tree, which perfumes everything growing near it, as an image of the saints whose company transforms those around them.</div>
+  <div class="tieback">The Kural says the verdict &#x27;he is such-and-such a man&#x27; comes from one&#x27;s company; Guru Ram Das likewise shows plants taking on the very name and nature of what they stand beside.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">When Odysseus returns, the goatherd Melanthius and the disloyal maidservants, who had sided with the suitors, share the suitors’ punishment.</div>
+  <div class="cite">&mdash; Homer, Odyssey, Book 22 <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">They are judged not by their rank but by the camp they joined.</div>
+  <div class="tieback">This fits the Kural’s view that the world pronounces its verdict on a person according to their company.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">The orator Aeschines reminds the Athenian jury that they put Socrates to death because he was shown to have educated Critias, one of the Thirty Tyrants.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0002:speech=1:section=173" target="_blank" rel="noopener">Aeschines, Against Timarchus 173</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">Socrates’s public name was shaped by his association with notorious pupils, whatever his own inner philosophy.</div>
+  <div class="tieback">This is a historical case of the Kural’s claim: people read one’s mind from one’s company.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Mary, Queen of Scots, marries the Earl of Bothwell</div>
+  <div class="rle-meta">1567 &middot; Edinburgh, Scotland</div>
+  <div class="quote is-paraphrase">In February 1567 Lord Darnley, husband of Mary, Queen of Scots, was killed when the house where he was staying was blown up, and James Hepburn, Earl of Bothwell, was widely held to be the chief suspect. Bothwell was acquitted at a trial with no prosecution case, and in May 1567 Mary married him. The Scottish nobles turned against the couple, Mary surrendered to them at Carberry Hill in June, was held at Lochleven Castle and was forced to abdicate in favour of her infant son in July 1567.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">Whatever Mary herself knew, a question historians still debate, her marriage to the suspected man was enough for her subjects to judge her by him.</div>
+  <div class="tieback">The kural says that others cannot see into the mind and so name a person by the company they keep, and Mary lost her crown largely on the strength of whom she joined herself to.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/kural-451/" target="_blank" rel="noopener">Thirukural Chapter 46: Avoiding mean Associations (சிற்றினஞ்சேராமை), Kurals 451–460</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/en/kural/kural-0451.html" target="_blank" rel="noopener">Thirukkural – Not associating with the mean (Adhigaram 46), Kurals 451–460</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.thirukural.ai/kural/451" target="_blank" rel="noopener">Thirukkural 451–460 (சிற்றினஞ்சேராமை)</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://www.sacred-texts.com/hin/m18/m18005.htm" target="_blank" rel="noopener">The Mahabharata of Krishna-Dwaipayana Vyasa, Book 18: Svargarohanika Parva</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://sunnah.com/abudawud:4833" target="_blank" rel="noopener">Sunan Abi Dawud 4833 (A man follows the religion of his friend)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.sefaria.org/Mishnah_Negaim.12.6" target="_blank" rel="noopener">Mishnah Negaim 12:6; Rashi on Numbers 3:29</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.accesstoinsight.org/tipitaka/dn/dn.31.0.nara.html" target="_blank" rel="noopener">Sigalovada Sutta, Digha Nikaya 31 (trans. Narada Thera)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.wisdomlib.org/jainism/book/the-naladiyar" target="_blank" rel="noopener">The Nāladiyār (English translation serialised in The Indian Antiquary)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Odyssey, Book 12 (the Sirens episode) (Homer) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0002:speech=1:section=173" target="_blank" rel="noopener">Aeschines, Against Timarchus (section 173)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-13"><a href="https://www.britannica.com/biography/Mary-queen-of-Scotland" target="_blank" rel="noopener">Mary, Queen of Scots</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-14"><a href="https://www.royal.uk/mary-queen-scots-r1542-1567" target="_blank" rel="noopener">Mary, Queen of Scots (r.1542-1567)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0452.html">&larr; Kural 452</a>
+  <a href="kural-0454.html">Kural 454 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-046.html">Avoiding Mean Associations</a>
+  <a class="skip-btn" href="kural-0461.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

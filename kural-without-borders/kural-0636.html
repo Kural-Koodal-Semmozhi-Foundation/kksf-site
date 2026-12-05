@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 636 — Ministry of State | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 636</h1>
+<p class="adhikaram"><a href="adhikaram-064.html">Ministry of State</a> &middot; Amaichu &middot; <span class="tamil">அமைச்சு</span></p>
+
+<div class="tamil-text">மதிநுட்பம் நூலோடு உடையார்க்கு அதிநுட்பம்
+யாவுள முன்நிற் பவை.</div>
+<div class="translit">Madhinutpam noolodu udaiyaarkku adhinutpam
+Yaavula munnir pavai.</div>
+
+<h2 class="section">Meaning</h2>
+<p>When a person has a naturally sharp mind and also learning from books, what clever trick could ever beat them?</p>
+
+<h2 class="section">Elementary</h2>
+<p>Some kids are naturally quick at puzzles, and some have read lots of puzzle books. A kid who is both quick and well-read is very hard to trick. This kural says a good adviser is like that, so no clever trap can fool him.</p>
+
+<h2 class="section">University</h2>
+<p>The couplet contrasts madhinutpam, native acuteness of intellect, with nool, learning from texts, and says that someone who has both cannot be outwitted by any adhinutpam, any ‘extreme subtlety’ or stratagem. The rhetorical question yaavula munnirpavai (‘what are there that stand before [him]?’) implies ‘none’. Commentators from Parimelazhagar on distinguish iyarkai arivu (natural intelligence) from seyarkai arivu (acquired or learned intelligence). This pair prepares for kural 637, which uses the same iyarkai and seyarkai vocabulary. Kalaignar and Pappaiah read adhinutpam specifically as hostile schemes (soozhchi). There are small spelling differences, such as முன்நிற் (ytamizh.com, thirukkural.net) against முன்னிற் and the joined ‘மதிநுட்ப நூலோ டுடையார்க்’ in the older-orthography thirukkural-thamizh.org, but the wording is the same.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">When Duryodhana plots to burn the Pandavas in a house of lac at Varanavata, Vidura sees through the scheme. He warns Yudhishthira in veiled language that only Yudhishthira understands and secretly sends a miner to dig an escape tunnel, so the plot fails.</div>
+  <div class="cite">&mdash; <a href="https://www.sacred-texts.com/hin/m01/index.htm" target="_blank" rel="noopener">Mahabharata, Adi Parva (Jatugriha section), trans. K. M. Ganguli</a> <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Vidura’s sharpness and learning defeat an elaborate, carefully hidden conspiracy.</div>
+  <div class="tieback">This is exactly the Kural’s claim that no stratagem can stand against natural wit joined to learning.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.&rdquo;</div>
+  <div class="cite">&mdash; Matthew 10:16 (KJV) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Jesus tells his disciples to combine shrewdness with innocence when facing hostile schemers.</div>
+  <div class="tieback">Like the Kural, it values a sharpness of mind that cannot be outwitted by others.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;A believer is not stung twice (by something) out of one and the same hole.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sunnah.com/bukhari:6133" target="_blank" rel="noopener">Sahih al-Bukhari 6133</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Prophet teaches that a believer should be alert and learn from experience so as not to be deceived again the same way.</div>
+  <div class="tieback">The Kural’s minister is similarly too sharp to be caught by any scheme.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Now as for these four youths, God gave them knowledge and skill in all learning and wisdom; and Daniel had understanding in all visions and dreams.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://mechon-mamre.org/p/pt/pt0.htm" target="_blank" rel="noopener">Daniel 1:17 (JPS 1917)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Daniel and his companions, trained for royal service in Babylon, have both learning and a special gift of insight.</div>
+  <div class="tieback">Learning plus an inborn gift is the Kural’s nool plus madhinutpam.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">In the Maha-ummagga Jataka, the Bodhisatta is born as Mahosadha, a wise minister to King Vedeha. Again and again he sees through the plots of rival ministers and of the enemy king’s counsellor Kevatta, and turns their stratagems back on them.</div>
+  <div class="cite">&mdash; <a href="https://www.palikanon.com/english/pali_names/maha/mahaummagga_jat_546.htm" target="_blank" rel="noopener">Maha-ummagga Jataka (Jataka 546)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Mahosadha is the Buddhist model of a minister whose wisdom no intrigue can defeat.</div>
+  <div class="tieback">This is the Kural’s claim that no subtle scheme can stand before an intelligent, well-taught minister.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Then the king looked with nectar-sweet glance at the face of Abhayakumāra, the depository of inborn and other kinds of knowledge …&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/jainism/book/trishashti-shalaka-purusha-caritra" target="_blank" rel="noopener">Hemacandra, Triṣaṣṭiśalākāpuruṣacaritra, Book 10, ch. 11, part 2 ‘Contest between Pradyota and Abhaya’ (tr. Helen M. Johnson, GOS; wisdomlib.org)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Hemacandra calls the minister Abhaya a store of &#x27;inborn and other kinds of knowledge&#x27;; Johnson&#x27;s note explains the four buddhis of Jain tradition: inborn (autpattiki), from deliberation, from training, and from past karma.</div>
+  <div class="tieback">The Kural says no scheme can outwit one who joins native sharpness with learning; the Jain portrait of Abhaya, who has both inborn intelligence and acquired kinds, is the minister the schemes of Pradyota failed against.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Contemplate and reflect upon knowledge, and you will become a benefactor to others.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 356, Raag Aasaa, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">In a hymn of Raag Aasaa, Guru Nanak says that learning becomes valuable only when it is reflected on and inwardly understood, and so put to the service of others.</div>
+  <div class="tieback">The Kural says no scheme can stand against someone who joins native sharpness to book learning; Guru Nanak likewise asks that learning be joined to one&#x27;s own reflection.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">To avoid going to Troy, Odysseus pretends to be mad and ploughs his field while sowing salt. Palamedes sees through the trick and places Odysseus’s infant son Telemachus in the plough’s path. When Odysseus swerves, the pretence is exposed.</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/ApollodorusE.html" target="_blank" rel="noopener">Apollodorus, Epitome 3.7 (trans. J. G. Frazer)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">One clever man’s scheme is undone by another man’s sharper insight.</div>
+  <div class="tieback">This shows the Kural’s point that a sufficiently sharp mind defeats even a subtle stratagem.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Horace asks whether a good poem comes from nature or from art. He answers that he cannot see what study can do without natural talent, or what raw talent can do untrained: each needs the other’s help.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0064" target="_blank" rel="noopener">Horace, Ars Poetica 408-411</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">Horace insists that native gift and disciplined learning must work together.</div>
+  <div class="tieback">This is the Kural’s pairing of madhinutpam (native acuteness) with nool (learning).</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Benjamin Franklin answers the House of Commons on the Stamp Act</div>
+  <div class="rle-meta">13 February 1766 &middot; House of Commons, London, United Kingdom</div>
+  <div class="quote is-paraphrase">While the House of Commons, sitting as a Committee of the Whole, examined witnesses on colonial opposition to the Stamp Act, Benjamin Franklin was the principal witness on 13 February 1766. He answered 174 recorded questions, and by his own later notes 89 of them came from members of the Grenville ministry or other opponents. His answers were printed as The Examination of Doctor Benjamin Franklin, and the Stamp Act was repealed later in 1766.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-13">[13]</a> <a class="idx" href="#cite-14">[14]</a></div>
+  <div class="explain">Franklin&#x27;s mix of quick wit and detailed knowledge of the colonies let him parry hostile questions and turn some of them to his own advantage, and the printed examination greatly raised his reputation.</div>
+  <div class="tieback">The kural asks what scheme can stand against a person who joins natural sharpness to learning, and Franklin&#x27;s handling of dozens of hostile questions shows such a person proving hard to outwit.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-64/" target="_blank" rel="noopener">Thirukkural Chapter 64: அமைச்சு / The Office of Minister of State (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="http://thirukkural-thamizh.org/html/A064.html" target="_blank" rel="noopener">64. அமைச்சு (Thirukkural, older-orthography text)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.thirukkural.net/ta/kural/adhigaram-064.html" target="_blank" rel="noopener">அமைச்சு - அதிகாரம் 64 (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah and Mu. Karunanidhi commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-4"><a href="https://www.sacred-texts.com/hin/m01/index.htm" target="_blank" rel="noopener">The Mahabharata, Book 1: Adi Parva (Jatugriha sub-parva, the house of lac), trans. Kisari Mohan Ganguli</a> <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://sunnah.com/bukhari:6133" target="_blank" rel="noopener">Sahih al-Bukhari 6133, Book of Good Manners (Al-Adab)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://mechon-mamre.org/p/pt/pt0.htm" target="_blank" rel="noopener">Hebrew-English Bible (JPS 1917 translation): Proverbs, II Samuel, Psalms, Daniel</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.palikanon.com/english/pali_names/maha/mahaummagga_jat_546.htm" target="_blank" rel="noopener">Mahā Ummagga Jātaka (No. 546), Dictionary of Pali Proper Names (G. P. Malalasekera)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-9"><a href="https://www.wisdomlib.org/jainism/book/trishashti-shalaka-purusha-caritra" target="_blank" rel="noopener">Triṣaṣṭiśalākāpuruṣacaritra of Hemacandra (Lives of Sixty-Three Illustrious Persons)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.theoi.com/Text/ApollodorusE.html" target="_blank" rel="noopener">Apollodorus, The Library, Epitome, trans. J. G. Frazer (Loeb, 1921)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0064" target="_blank" rel="noopener">Horace, Ars Poetica (Epistle to the Pisos)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-13"><a href="https://founders.archives.gov/documents/Franklin/01-13-02-0035" target="_blank" rel="noopener">Examination before the Committee of the Whole of the House of Commons, 13 February 1766 (Benjamin Franklin (Papers of Benjamin Franklin, editorial note))</a> <span class="tier">[primary source]</span></li>
+<li id="cite-14"><a href="https://masshist.org/database/251" target="_blank" rel="noopener">The Examination of Doctor Benjamin Franklin, before an August Assembly, relating to the Repeal of the Stamp-Act, &amp;c.</a> <span class="tier">[primary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0635.html">&larr; Kural 635</a>
+  <a href="kural-0637.html">Kural 637 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-064.html">Ministry of State</a>
+  <a class="skip-btn" href="kural-0641.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

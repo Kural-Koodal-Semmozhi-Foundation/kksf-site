@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 1313 — Feigned Anger | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 1313</h1>
+<p class="adhikaram"><a href="adhikaram-132.html">Feigned Anger</a> &middot; Pulavi Nunukkam &middot; <span class="tamil">புலவி நுணுக்கம்</span></p>
+
+<div class="tamil-text">கோட்டுப்பூச் சூடினும் காயும் ஒருத்தியைக்
+காட்டிய சூடினீர் என்று.</div>
+<div class="translit">Koattup-pooch chootinum kaayum oruththiyaik
+kaattiya sootineer endru</div>
+
+<h2 class="section">Meaning</h2>
+<p>Even if I wear flowers picked from a tree, she gets angry and says I put them on to show off to some other woman.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Suppose you wear a new cap to school and your best friend frowns, ‘Who are you trying to impress?’ You only wanted to look nice! The husband here wears flowers and his wife pretends he must be dressing up for someone else.</p>
+
+<h2 class="section">University</h2>
+<p>From here the speaker is generally taken to be the husband, reporting the ‘fine points’ of his wife’s sulking. Kōṭṭuppū means flowers that bloom on tree branches (kōṭu), as opposed to creeper or water flowers; even if he wears (cūṭiṉum) such a garland, she grows hot with anger (kāyum), saying ‘you wore them to show (kāṭṭiya) to some woman (oruttiyai)’. Puliyur Kesikan reads the line as the husband putting the flowers on her, while Mu. Varadarasanar, Solomon Pappaiah and Kalaignar take him to be wearing them himself; Pope follows the latter: ‘She cries, “Pray, for what woman now do you put on your flowers?”’ The text is the same on ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">In the Harivamsa and later retellings, Krishna gives a blossom of the heavenly Parijata tree to Rukmini, and Satyabhama, hurt that the flower went to another wife, sulks until Krishna promises to bring her the whole tree.</div>
+  <div class="cite">&mdash; Harivamsa, Vishnu Parva, Parijata-harana episode (paraphrase) <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The story makes a single flower the trigger for a queen’s jealous, sulking anger.</div>
+  <div class="tieback">In the Kural, too, a garland of flowers is enough to make the wife suspect another woman.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Set me as a seal upon thine heart, as a seal upon thine arm: for love is strong as death; jealousy is cruel as the grave: the coals thereof are coals of fire, which hath a most vehement flame.&rdquo;</div>
+  <div class="cite">&mdash; Song of Solomon 8:6 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">The Song of Songs admits that love brings jealousy with it, burning as fiercely as love itself.</div>
+  <div class="tieback">The wife’s quick flare of jealousy over a garland is a small spark of the fire this verse describes.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote is-paraphrase">When one of the Prophet’s wives sent a dish of food to the house where he was staying, the wife of that house struck the servant’s hand so the dish broke; the Prophet gathered the pieces and said, “Your mother (my wife) felt jealous,” and replaced the dish.</div>
+  <div class="cite">&mdash; <a href="https://sunnah.com/bukhari:5225" target="_blank" rel="noopener">Sahih al-Bukhari 5225 (sunnah.com)</a> <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Prophet met a wife’s sudden jealousy with gentle understanding instead of anger.</div>
+  <div class="tieback">Like that broken dish, the garland in the Kural is an innocent object that jealousy turns into a grievance.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Wrath is cruel, and anger is overwhelming; but who is able to stand before jealousy?&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://mechon-mamre.org/p/pt/pt0.htm" target="_blank" rel="noopener">Proverbs 27:4 (JPS 1917, via Mechon-Mamre)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Proverbs ranks jealousy as harder to withstand than plain anger.</div>
+  <div class="tieback">The husband finds that no innocent explanation of his flowers can stand before his wife’s jealousy.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;From endearment springs grief, from endearment springs fear. For one who is wholly free from endearment there is no grief, whence then fear?&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 212 (tr. Acharya Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha teaches that fondness for someone breeds fear of losing them.</div>
+  <div class="tieback">The wife’s fear that the flowers are meant for another woman grows out of her very fondness for her husband.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;If you owned the beauty of Vaiśramaṇa, the pleasing manners of Nalakūbara, if you were like Purandara himself, I should have no desire for you.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 22.41 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Rajimati tells the would-be lover Rathanemi that no amount of beauty or charm will win her.</div>
+  <div class="tieback">The husband’s adornment likewise fails to soften his wife, who reads his flowers as a fault rather than a charm.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;O soul-bride, without your Husband Lord, what good are your decorations?&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 18, Siree Raag, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Nanak teaches that the soul&#x27;s adornments mean nothing unless they are for the Beloved.</div>
+  <div class="tieback">The Kural&#x27;s wife accuses her husband of wearing a garland to show some other woman; Gurbani also asks whom one&#x27;s adornment is for, saying only the Beloved gives it meaning.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In Sophocles’ Women of Trachis, Deianira, afraid that Heracles has come to love the captive Iole, sends him a robe to win back his love, not knowing it is poisoned.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0194" target="_blank" rel="noopener">Sophocles, Trachiniae (paraphrase)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">The tragedy shows how a wife’s jealous fear, centred on clothing and adornment, can spiral out of control.</div>
+  <div class="tieback">The Kural’s scene is the gentle, comic version: an adornment provokes a wife’s suspicion of another woman.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Spinoza defines jealousy as hatred toward a loved object joined with envy of a rival, arising when we imagine the one we love being bound to another as closely as to us.</div>
+  <div class="cite">&mdash; Spinoza, Ethics III, Prop. 35 and Scholium (paraphrase) <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">For Spinoza, jealousy begins in imagination: we picture the beloved united with someone else.</div>
+  <div class="tieback">The wife imagines her husband dressing up for another woman, exactly the imagined rival Spinoza describes.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Othello, the play of the misread handkerchief, is staged at court</div>
+  <div class="rle-meta">1604 &middot; London, England</div>
+  <div class="quote is-paraphrase">William Shakespeare wrote Othello in about 1603 to 1604. The Revels accounts for 1604 to 1605 record a performance of the Moor of Venis by the King&#x27;s Men at the court of King James I, one of the earliest records of the play. In the story the villain Iago uses a handkerchief that Desdemona has innocently lost to persuade her husband Othello that she has given it to another man as a love token.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">The play became one of the most famous studies of jealousy in world literature because it shows how an innocent object can be twisted into false proof of love for someone else.</div>
+  <div class="tieback">Like the wife in this kural who decides that a simple garland must have been worn to impress another woman, Othello reads an innocent handkerchief as a sign meant for a rival.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-132/" target="_blank" rel="noopener">Thirukkural Chapter 132: புலவி நுணுக்கம் / Feigned Anger (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-132.html" target="_blank" rel="noopener">புலவி நுணுக்கம் - அதிகாரம் 132 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3">Harivamsa (Parijataharana episode) <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5"><a href="https://sunnah.com/bukhari:5225" target="_blank" rel="noopener">Sahih al-Bukhari 5225 (Book of Wedlock, chapter on ghaira)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://mechon-mamre.org/p/pt/pt0.htm" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917), Hebrew-English Bible</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0194" target="_blank" rel="noopener">Sophocles, Trachiniae (Women of Trachis)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Ethics, Part IV-V (Baruch Spinoza) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/topic/Othello-by-Shakespeare" target="_blank" rel="noopener">Othello (David Bevington)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://shakespearedocumented.folger.edu/resource/document/account-edmund-tylney-master-revels-listing-plays-performed-year-1604-5" target="_blank" rel="noopener">Account of Edmund Tylney, Master of the Revels, listing plays performed for the year 1604-5 (Alan H. Nelson)</a> <span class="tier">[primary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-1312.html">&larr; Kural 1312</a>
+  <a href="kural-1314.html">Kural 1314 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-132.html">Feigned Anger</a>
+  <a class="skip-btn" href="kural-1321.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

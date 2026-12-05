@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 375 — Fate | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 375</h1>
+<p class="adhikaram"><a href="adhikaram-038.html">Fate</a> &middot; Uzhi &middot; <span class="tamil">ஊழ்</span></p>
+
+<div class="tamil-text">நல்லவை எல்லாஅந் தீயவாம் தீயவும்
+நல்லவாம் செல்வம் செயற்கு.</div>
+<div class="translit">Nallavai ellaaan theeyavaam theeyavum
+Nallavaam selvam seyarku.</div>
+
+<h2 class="section">Meaning</h2>
+<p>When you are trying to get rich, fate can turn every good chance into a bad one, and every bad chance into a good one.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Sometimes you plan a picnic on a sunny day and it rains anyway. Other times you get stuck indoors and end up finding something wonderful. This kural says that when it comes to making money, luck can flip good chances into bad ones and bad chances into good ones.</p>
+
+<h2 class="section">University</h2>
+<p>Commentators take நல்லவை and தீயவை here as circumstances favourable or unfavourable to earning, such as the right time, place, means and partners, rather than moral good and evil. Solomon Pappaiah glosses the kural this way: even with the right time, place and trade, an adverse fate brings loss, and even without them a favourable fate brings profit. The couplet warns against over-confidence in planning, since the same conditions can produce opposite results depending on forces beyond calculation. Across traditions this becomes the theme of reversal: the Qur&#x27;an’s ‘perhaps you hate a thing and it is good for you’, Rabbi Akiva’s night journey, and Boethius’ turning wheel of Fortune.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;That which in the beginning may be just like poison but at the end is just like nectar and which awakens one to self-realization is said to be happiness in the mode of goodness.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad Gita 18.37 (tr. Prabhupada)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The Gita notes that what feels bitter at first can prove sweet in the end, and the reverse.</div>
+  <div class="tieback">It shares the Kural’s theme of reversal: things that seem bad can turn out good.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;And we know that all things work together for good to them that love God, to them who are the called according to his purpose.&rdquo;</div>
+  <div class="cite">&mdash; Romans 8:28 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Paul assures believers that even apparent misfortunes are turned to good by God’s purpose.</div>
+  <div class="tieback">It matches the ‘bad becomes good’ half of the Kural under a higher governing power.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;But perhaps you hate a thing and it is good for you; and perhaps you love a thing and it is bad for you. And Allāh knows, while you know not.&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 2:216 (Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Human judgements of good and bad can be reversed by what God alone knows.</div>
+  <div class="tieback">An almost exact two-way match: the favourable can prove harmful and the unfavourable beneficial.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote is-paraphrase">Rabbi Akiva, turned away from a town, sleeps in a field; wind blows out his lamp, a cat eats his rooster and a lion his donkey. That night an army captures the town, and his lack of light and noise saves him. He teaches that all the Merciful One does is for the good.</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Berakhot.33b" target="_blank" rel="noopener">Babylonian Talmud, Berakhot 60b</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">A string of misfortunes turns out to be what saved his life.</div>
+  <div class="tieback">Circumstances that looked disastrous turn out favourable, which is exactly the Kural’s reversal.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;It may be well with the evil-doer as long as the evil ripens not. But when it does ripen, then the evil-doer sees (the painful results of) his evil deeds. It may be ill with the doer of good as long as the good ripens not. But when it does ripen, then the doer of good sees (the pleasant results of) his good deeds.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 119-120 (tr. Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">Present circumstances can be misleading, because the results of past action ripen later and may reverse them.</div>
+  <div class="tieback">Both texts describe good and bad conditions flipping because of a hidden force that ripens over time.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;The Karman in question brings about an obstruction to the enjoyment, &amp;c., though all other circumstances be favourable.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 33.15, Jacobi&#x27;s footnote (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Explaining the obstructive karma, Jacobi, following the commentators, notes that it blocks enjoyment and gain even when every outward condition is right. Karma can override good circumstances.</div>
+  <div class="tieback">Valluvar says that in getting wealth, fate can turn every favourable circumstance against a person. The Jain gloss makes the same point: obstructive karma defeats gain &#x27;though all other circumstances be favourable&#x27;.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Suffering is the medicine, and pleasure the disease, because where there is pleasure, there is no desire for God.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 469, Raag Aasaa (Asa di Vaar, salok), Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In Asa di Vaar Guru Nanak turns the usual valuation upside down: hardship heals by turning the mind to God, while comfort sickens by making one forget Him.</div>
+  <div class="tieback">The Kural says fate can turn every favourable circumstance unfavourable and every unfavourable one favourable; Guru Nanak shows the same reversal, with good fortune becoming harmful and misfortune becoming a cure.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Croesus asks the Delphic oracle whether to attack Persia and is told that if he does he will destroy a great empire. Taking this as a promise, he attacks, and the empire he destroys is his own.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Hdt.%206.86" target="_blank" rel="noopener">Herodotus, Histories 1.53-1.91</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">What looked like the most favourable sign possible became the cause of his ruin.</div>
+  <div class="tieback">Good omens and good conditions turn bad, the first half of the Kural in dramatic form.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Lady Philosophy tells Boethius that Fortune turns her wheel without pause, and that adverse fortune is often more useful than prosperous fortune, because it reveals true friends and false goods.</div>
+  <div class="cite">&mdash; Boethius, Consolation of Philosophy, Book II (Prose 1-2, 8) <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Boethius shows that good and bad fortune are always turning and can swap their value.</div>
+  <div class="tieback">Like the Kural, it says that favourable and unfavourable circumstances readily change places.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">William Perkin&#x27;s failed quinine experiment produces mauve</div>
+  <div class="rle-meta">1856 &middot; London, England, United Kingdom</div>
+  <div class="quote is-paraphrase">In 1856 the eighteen-year-old chemistry student William Henry Perkin was trying, in a home laboratory in London, to make quinine, the costly anti-malaria drug, from coal-tar chemicals. The experiment failed, but it left a dark residue from which he extracted a brilliant purple substance that could dye silk. He patented it in August 1856 as mauve, the first synthetic dye, set up a factory with his father&#x27;s help, and the success of his dyes made him rich enough to retire from business in his thirties.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Perkin&#x27;s discovery turned coal tar, a waste product, into the raw material of a vast new chemical industry.</div>
+  <div class="tieback">The kural says that in the pursuit of wealth fortune can turn unfavourable circumstances into favourable ones, and Perkin&#x27;s failed attempt at a medicine became the source of his fortune and of the synthetic dye industry.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-38/" target="_blank" rel="noopener">ஊழ் / Fate — Thirukkural Chapter 38 (with Mu. Varadarasan, Solomon Pappaiah, Kalaignar commentaries and G. U. Pope couplets)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-038.html" target="_blank" rel="noopener">ஊழ் — அதிகாரம் 38, திருக்குறள்</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://vedabase.io/en/library/bg/" target="_blank" rel="noopener">Bhagavad-gita As It Is (A.C. Bhaktivedanta Swami Prabhupada)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Berakhot.33b" target="_blank" rel="noopener">Babylonian Talmud, Tractate Berakhot (William Davidson Edition)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Hdt.%206.86" target="_blank" rel="noopener">Herodotus, Histories 6.86 — the story of Glaucus of Sparta and the Delphic oracle</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">The Consolation of Philosophy (Boethius) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/today-in-history/August-26-Teenager-Invents-Purple" target="_blank" rel="noopener">Today in History, August 26: Teenager Invents Purple</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.acs.org/molecule-of-the-week/archive/m/mauveine.html" target="_blank" rel="noopener">Mauveine (Molecule of the Week)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0374.html">&larr; Kural 374</a>
+  <a href="kural-0376.html">Kural 376 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-038.html">Fate</a>
+  <a class="skip-btn" href="kural-0381.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

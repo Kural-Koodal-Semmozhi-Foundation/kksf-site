@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 313 — Not Doing Evil | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 313</h1>
+<p class="adhikaram"><a href="adhikaram-032.html">Not Doing Evil</a> &middot; Innaa Seyyaamai &middot; <span class="tamil">இன்னா செய்யாமை</span></p>
+
+<div class="tamil-text">செய்யாமல் செற்றார்க்கும் இன்னாத செய்தபின்
+உய்யா விழுமந் தரும்.</div>
+<div class="translit">Seyyaamal setraarkkum innaadha seydhapin
+Uyyaa vizhumam tharum.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Even if people hate and hurt you when you did nothing to them, hurting them back will later bring you sorrow you cannot escape.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Suppose someone is mean to you for no reason at all, and you get them back. It might feel fair for a minute, but later you end up feeling awful and stuck in a big fight. The kural says hitting back, even when you didn’t start it, brings trouble you can’t get out of.</p>
+
+<h2 class="section">University</h2>
+<p>This couplet sharpens 312 by removing every excuse: the victim did nothing (seyyaamal) to provoke the enmity (setraar, those who hate). Even so, retaliating yields uyyaa vizhumam, a grief from which there is no escape. Because the chapter belongs to the section on the renunciant, older commentators and Pope’s translation read it as addressed to the ascetic, for whom retaliation undoes the discipline of years; the ‘inescapable sorrow’ is at once moral self-damage and the karmic consequence of the act. The logic is prudential as well as ethical: revenge draws the avenger into the cycle of harm. Greek tragedy dramatises exactly this spiral in the house of Atreus, and the Gospel compresses it into the saying that those who take the sword perish by it.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;If (the punishment falls) not on (the offender) himself, (it falls) on his sons, if not on the sons, (at least) on his grandsons; but an iniquity (once) committed, never fails to produce fruit to him who wrought it.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/hinduism/book/manusmriti-with-the-commentary-of-medhatithi/d/doc199855.html" target="_blank" rel="noopener">Manusmriti 4.173 (trans. G. Bühler)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Manu teaches that a wrong, once done, always bears fruit for the one who did it, even if the result is delayed.</div>
+  <div class="tieback">The Kural’s ‘inescapable sorrow’ is this law applied to retaliation: harm done in revenge is still harm, and its fruit cannot be avoided.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Put up again thy sword into his place: for all they that take the sword shall perish with the sword.&rdquo;</div>
+  <div class="cite">&mdash; Matthew 26:52 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">When Peter strikes one of the men arresting Jesus, Jesus orders him to stop, warning that violence returns on those who use it.</div>
+  <div class="tieback">Peter is retaliating against men who came against an innocent Jesus, the Kural’s exact situation, and Jesus warns that such retaliation brings ruin on the one who strikes.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;The reward of an evil deed is its equivalent. But whoever pardons and seeks reconciliation, then their reward is with Allah.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://quran.com/" target="_blank" rel="noopener">Qur’an 42:40 (trans. Mustafa Khattab, The Clear Quran)</a> <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur’an allows proportionate response to a wrong, but holds up pardon and reconciliation as the better and more rewarded path.</div>
+  <div class="tieback">Both texts steer the wronged person away from retaliation. The Kural warns of the sorrow revenge brings; the Qur’an promises reward for forgiving instead.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Say not thou, I will recompense evil; but wait on the LORD, and he shall save thee.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 20:22 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Proverbs tells the wronged person not to plan revenge but to leave the matter to God.</div>
+  <div class="tieback">Both texts tell the victim of unprovoked harm not to repay it; Proverbs adds that deliverance lies in restraint, not in revenge.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Hatred is never appeased by hatred in this world. By non-hatred alone is hatred appeased. This is a law eternal.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 5 (trans. Acharya Buddharakkhita) <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Buddha teaches that answering hatred with hatred only keeps it alive; only non-hatred ends it.</div>
+  <div class="tieback">The Kural says retaliation traps the avenger in lasting sorrow; the Dhammapada explains why: hatred returned only feeds the cycle.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;When he who is free from desires approached the village, the inhabitants met him on the outside, and attacked him, saying, ‘Get away from here.’ He was struck with a stick, the fist, a lance, hit with a fruit, a clod, a potsherd. … abandoning the care of his body, the Venerable One humbled himself and bore pain, free from desire.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe22/index.htm" target="_blank" rel="noopener">Ācārāṅga Sūtra I, Lecture 8 (&#x27;The Pillow of Righteousness&#x27;), Lesson 3, vv. 7–12 (tr. Hermann Jacobi, SBE 22, 1884; wisdomlib.org numbering)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">During his wanderings in the wild Lāḍha country, Mahāvīra, who had done the villagers no wrong, was beaten, cut and set upon by dogs. He bore it without striking back, &#x27;ceasing to use the stick against living beings.&#x27;</div>
+  <div class="tieback">Valluvar warns against retaliating even against people who hate you without any provocation. Mahāvīra&#x27;s conduct in Lāḍha is the Jain model of exactly that restraint toward unprovoked enemies.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;No one is my enemy, and I am no one&#x27;s enemy.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 671, Raag Dhanaasree, Guru Arjan (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Guru Arjan describes the state reached in the company of the holy: enmity has gone from both sides, because he no longer answers hostility with hostility.</div>
+  <div class="tieback">The Kural warns that striking back even at those who hated us without cause brings sorrow; Guru Arjan describes the freedom of one who has stopped being anyone&#x27;s enemy.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">In the myth behind Aeschylus’ Agamemnon, Thyestes wrongs his brother Atreus, and Atreus takes revenge by serving Thyestes his own children at a feast. The revenge does not end the feud; it plants a curse that brings murder upon murder through the next generations of the house.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0004" target="_blank" rel="noopener">Aeschylus, Agamemnon 1583–1602 (Aegisthus’ account of the feast of Thyestes)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Atreus answers a real wrong with revenge, and the revenge brings disaster on his own family for generations.</div>
+  <div class="tieback">This is the Kural’s ‘inescapable sorrow’ made into a family history: harm returned for harm becomes a curse on the avenger’s own line.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;The best way of avenging thyself is not to become like the wrong doer.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Antoninus/meditations.html" target="_blank" rel="noopener">Marcus Aurelius, Meditations 6.6 (trans. George Long)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Marcus Aurelius advises that the real victory over someone who wrongs you is refusing to become like them.</div>
+  <div class="tieback">Both see revenge as a trap: the Kural warns that it brings inescapable sorrow, and Marcus says it turns you into the very wrongdoer you resent.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Henry II does public penance at Canterbury after Becket&#x27;s murder</div>
+  <div class="rle-meta">29 December 1170 - July 1174 &middot; Canterbury, England</div>
+  <div class="quote is-paraphrase">King Henry II and Archbishop Thomas Becket, once close friends, quarrelled bitterly for years over the rights of the Church, and Becket spent six years in exile. Soon after Becket&#x27;s return, four of Henry&#x27;s knights, reportedly acting on the king&#x27;s angry words although there is no evidence he ordered it, killed the archbishop in Canterbury Cathedral on 29 December 1170. Becket was declared a saint in 1173, and in 1174 Henry walked barefoot through Canterbury, submitted to beatings by bishops and monks, and kept an overnight vigil at the shrine as penance.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-11">[11]</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">The king&#x27;s anger at an opponent who had defied him led to a crime that shocked Europe and left a stain on his reign that he could not escape.</div>
+  <div class="tieback">The kural warns that striking back with harm at those who opposed and hated you brings sorrow that cannot be escaped, and Henry&#x27;s angry outburst against his adversary ended in public humiliation and lasting disgrace.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-32/" target="_blank" rel="noopener">Thirukkural Chapter 32: இன்னாசெய்யாமை / Not doing Evil (Kurals 311-320), with Sivayogi Sivakumar, Mu. Varadarasan, Solomon Pappaiah and Kalaignar commentaries</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-032.html" target="_blank" rel="noopener">இன்னா செய்யாமை - அதிகாரம் 32 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasan, Solomon Pappaiah, Mu. Karunanidhi commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.wisdomlib.org/hinduism/book/manusmriti-with-the-commentary-of-medhatithi/d/doc199855.html" target="_blank" rel="noopener">The Laws of Manu (Manusmṛti), translated by Georg Bühler, Sacred Books of the East vol. 25 (Oxford, 1886)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5"><a href="https://quran.com/" target="_blank" rel="noopener">The Clear Quran, trans. Dr. Mustafa Khattab (verses 3:104, 6:132, 16:97, 64:16, 91:9-10)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://sacred-texts.com/jai/sbe22/index.htm" target="_blank" rel="noopener">Ākārāṅga Sūtra (Acaranga Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0004" target="_blank" rel="noopener">Aeschylus, Agamemnon (Oresteia)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://classics.mit.edu/Antoninus/meditations.html" target="_blank" rel="noopener">Marcus Aurelius, The Meditations (trans. George Long)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.english-heritage.org.uk/members-area/past-lives/henry-ii/" target="_blank" rel="noopener">Past Lives: Henry II, Becket and Dover Castle (Paul Pattison)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-12"><a href="https://www.worldhistory.org/Henry_II_of_England/" target="_blank" rel="noopener">Henry II of England (Mark Cartwright)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0312.html">&larr; Kural 312</a>
+  <a href="kural-0314.html">Kural 314 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-032.html">Not Doing Evil</a>
+  <a class="skip-btn" href="kural-0321.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

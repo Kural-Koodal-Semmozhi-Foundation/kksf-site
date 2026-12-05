@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 1104 — Delight in Union | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 1104</h1>
+<p class="adhikaram"><a href="adhikaram-111.html">Delight in Union</a> &middot; Punarchi Makizhthal &middot; <span class="tamil">புணர்ச்சி மகிழ்தல்</span></p>
+
+<div class="tamil-text">நீங்கின் தெறூஉம் குறுகுங்கால் தண்ணென்னும்
+தீயாண்டுப் பெற்றாள் இவள்.</div>
+<div class="translit">Neengin theruum kurugungaal thannennum
+theeyaandup petraal ival.</div>
+
+<h2 class="section">Meaning</h2>
+<p>If I move away it burns me, and if I come near it cools me. Where did she get such a strange fire?</p>
+
+<h2 class="section">Elementary</h2>
+<p>Have you ever felt grumpy and hot inside when you had to leave someone you love, and calm again as soon as you were back together? The lover says she must own a magic fire: it burns when you go away and feels cool and gentle when you come close. Real fire does the opposite!</p>
+
+<h2 class="section">University</h2>
+<p>The conceit rests on reversing the nature of fire: ordinary fire burns those who come near and leaves those who move away, but this fire teṟūum (தெறூஉம், ‘burns’, with the vowel lengthening called uyiraḷapeṭai for metre) when he leaves (nīṅkiṉ) and taṇ eṉṉum (‘turns cool’) when he draws near (kuṟukuṅkāl). The question tī yāṇṭup peṟṟāḷ (‘from where did she get the fire?’) is wonder rather than inquiry, and every gloss on both source sites (Mu. Varadarasanar, Puliyur Kesikan, Kalaignar) calls it a putumaiyāṉa tī, a ‘new, unheard-of fire’; Solomon Pappaiah adds that she has lit it in his heart. The couplet anticipates the separation chapters of the kaṟpiyal, where absence is described as burning. Pope: ‘Withdraw, it burns; approach, it soothes the pain; / Whence did the maid this wondrous fire obtain?’ Text identical on both source sites.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;’Twas love that caused the burning pain; / ’Tis love that eases it again; / As when, upon a sultry day, / Rain breaks, and washes grief away.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.gutenberg.org/ebooks/16659" target="_blank" rel="noopener">Kalidasa, Shakuntala, Act III (tr. Arthur W. Ryder, 1912)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Overhearing that Shakuntala’s fever comes from love for him, the king says the love that burns is the same love that brings relief like rain.</div>
+  <div class="tieback">This is the Kural’s strange fire: love burns and love cools, depending on whether the lovers are apart or together.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;But if they cannot contain, let them marry: for it is better to marry than to burn.&rdquo;</div>
+  <div class="cite">&mdash; 1 Corinthians 7:9 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Paul advises those who burn with desire to marry, so that union quiets the burning.</div>
+  <div class="tieback">As in the Kural, love burns when lovers are apart and is cooled by union.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote is-paraphrase">Rumi opens the Masnavi with the reed flute that wails because it was cut from its reed-bed, and says that its cry is the fire of love, not mere wind.</div>
+  <div class="cite">&mdash; <a href="https://archive.org/details/RumiMasnaviNicholson" target="_blank" rel="noopener">Jalal al-Din Rumi, Masnavi, Book I, opening verses (tr. R. A. Nicholson)</a> <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The reed’s burning lament comes from separation from its source, and only reunion would quiet it.</div>
+  <div class="tieback">Rumi’s fire of separation is the Kural’s fire that burns when the lover moves away.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;For love is strong as death, Jealousy is cruel as the grave; The flashes thereof are flashes of fire, A very flame of the LORD. Many waters cannot quench love.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/" target="_blank" rel="noopener">Song of Songs 8:6-7 (JPS 1917, via Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Song of Songs calls love a fire so fierce that no flood can put it out.</div>
+  <div class="tieback">The Kural too calls love a fire, though its fire has the strange gift of turning cool at the beloved’s side.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;The eye is aflame. Forms are aflame... Aflame with what? Aflame with the fire of passion, the fire of aversion, the fire of delusion.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/sn/sn35/sn35.028.than.html" target="_blank" rel="noopener">Samyutta Nikaya 35.28, Adittapariyaya Sutta (tr. Thanissaro Bhikkhu)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">In the Fire Sermon the Buddha teaches that every sense burns with passion, and that only disenchantment puts the fire out.</div>
+  <div class="tieback">Buddhism agrees that passion is fire, but it cools that fire by letting go, not by drawing near to the beloved.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;As in a forest, full of fuel, a fire fanned by the wind cannot be extinguished, so the fire (as it were) of the senses of him who eats as he lists; it does not benefit any chaste man.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 32.11 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Mahavira likens the senses of an unrestrained person to a forest fire that cannot be put out.</div>
+  <div class="tieback">Jainism also calls desire a fire, but holds that indulgence only feeds it, while the Kural’s lover finds it cooled by nearness.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;The month of Aasaarh seems burning hot, to those who are not close to their Husband Lord.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 134, Raag Maajh, Barah Maha, Guru Arjan (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In his Barah Maha (song of the twelve months), Guru Arjan says the scorching summer month burns those who are far from their Husband Lord, while those near Him find peace.</div>
+  <div class="tieback">The Kural&#x27;s fire burns when the lover moves away and cools when he comes near; Guru Arjan likewise says separation from the Beloved burns and nearness to Him cools.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Sappho calls Eros glukupikron, ‘sweet-bitter’, the loosener of limbs, an irresistible creature that both delights and pains the lover.</div>
+  <div class="cite">&mdash; <a href="https://en.wikisource.org/wiki/Author:Sappho" target="_blank" rel="noopener">Sappho, fragment 130 (Lobel-Page / Voigt numbering)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">For Sappho love is a single power that gives sweetness and bitterness at once.</div>
+  <div class="tieback">The Kural’s fire that both scorches and cools is the same double nature of love.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">In Plato’s Phaedrus Socrates describes the lover’s soul as throbbing and burning with pain when apart from the beloved, and finding relief from its pangs and a sweet release as soon as it sees the beloved again.</div>
+  <div class="cite">&mdash; Plato, Phaedrus 251c-e (tr. Benjamin Jowett) <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">For Plato the lover’s soul suffers when the beloved is absent and is soothed in the beloved’s presence.</div>
+  <div class="tieback">This is exactly the Kural’s fire that burns at a distance and cools close by.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">June Carter co-writes Ring of Fire</div>
+  <div class="rle-meta">1963 &middot; United States</div>
+  <div class="quote is-paraphrase">June Carter, of the Carter Family of country musicians, co-wrote the song Ring of Fire with Merle Kilgore, picturing love as a burning ring of fire; she wrote it out of her feelings for Johnny Cash and her worries about his troubled life. Her sister Anita Carter recorded it first, and Cash&#x27;s own version, recorded in March 1963 with Mexican-style horns, reached number one on the country chart and stayed there for seven weeks. June Carter and Johnny Cash married in 1968.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">The song became one of the best-known love songs in American popular music, and its writer later married the man it was about.</div>
+  <div class="tieback">The kural marvels at a strange fire that burns when the lover moves away and grows cool when he comes near; June Carter&#x27;s song likewise pictures love itself as a fire, one that burned through the years before she and Cash were finally together.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-111/" target="_blank" rel="noopener">Thirukkural Chapter 111: புணர்ச்சிமகிழ்தல் / Rejoicing in the Embrace (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-111.html" target="_blank" rel="noopener">புணர்ச்சி மகிழ்தல் - அதிகாரம் 111 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.gutenberg.org/ebooks/16659" target="_blank" rel="noopener">Kalidasa, Shakuntala, in Translations of Shakuntala and Other Works, tr. Arthur W. Ryder (1912)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5"><a href="https://archive.org/details/RumiMasnaviNicholson" target="_blank" rel="noopener">Jalal al-Din Rumi, The Mathnawi, Book I, tr. Reynold A. Nicholson (1926)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/sn/sn35/sn35.028.than.html" target="_blank" rel="noopener">Samyutta Nikaya 35.28, Adittapariyaya Sutta: The Fire Sermon, tr. Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://en.wikisource.org/wiki/Author:Sappho" target="_blank" rel="noopener">Sappho, Fragments (Lobel-Page / Voigt numbering), fr. 130</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11">Phaedrus (the charioteer allegory) (Plato) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://countrymusichalloffame.org/hall-of-fame/june-carter-cash" target="_blank" rel="noopener">June Carter Cash</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.fender.com/articles/artists/song-story-johnny-cash-and-ring-of-fire" target="_blank" rel="noopener">Song Story: Johnny Cash and Ring of Fire</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-1103.html">&larr; Kural 1103</a>
+  <a href="kural-1105.html">Kural 1105 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-111.html">Delight in Union</a>
+  <a class="skip-btn" href="kural-1111.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 2 — The Praise of God | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 2</h1>
+<p class="adhikaram"><a href="adhikaram-001.html">The Praise of God</a> &middot; Kadavul Vaazhthu &middot; <span class="tamil">கடவுள் வாழ்த்து</span></p>
+
+<div class="tamil-text">கற்றதனால் ஆய பயனென்கொல் வாலறிவன்
+நற்றாள் தொழாஅர் எனின்.</div>
+<div class="translit">Katradhanaal aaya payan en kol vaal-arivan,
+natraal thozhaaar enin.</div>
+
+<h2 class="section">Meaning</h2>
+<p>What good is all your learning if you do not bow at the feet of God, who knows everything perfectly?</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine acing every test but never once saying thank you to your teacher. This kural says learning without being humble and thankful toward God doesn’t really count for much.</p>
+
+<h2 class="section">University</h2>
+<p>This verse critiques a purely instrumental or accumulative view of education. “Vaal-arivan” (“the one of spotless/pure knowledge”) refers to a transcendent, perfect intelligence — the ground of all true knowing, not a sectarian god. Valluvar’s claim is that erudition divorced from reverence toward that ultimate source is functionally sterile: it produces information without transformation. This is a recurring cross-cultural theme — the distinction between accumulated data and lived, humbling wisdom.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">Distinguishes ‘aparā vidyā’ (lower knowledge: the Vedas, grammar, ritual, etc.) from ‘parā vidyā’ (higher knowledge: that by which the imperishable Self is realized).</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/hinduism/book/mundaka-upanishad-shankara-bhashya/d/doc145096.html" target="_blank" rel="noopener">Mundaka Upanishad 1.2.12–13</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The text says all ordinary book-learning is ‘lower knowledge’ — genuinely useful, but incomplete — unless it’s joined to the ‘higher knowledge’ that leads to realizing ultimate reality.</div>
+  <div class="tieback">Same two-tier idea as the Kural: study by itself is the ‘lower’ half of learning; reverence for the ultimate is what completes it.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Though I... understand all mysteries, and all knowledge... and have not charity, I am nothing.&rdquo;</div>
+  <div class="cite">&mdash; 1 Corinthians 13:2 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Paul says that even total intellectual mastery is worth nothing without love — love is what gives knowledge its value.</div>
+  <div class="tieback">Paul makes the same trade here — knowledge vs. love — as the Kural makes between learning and reverence: one without the other is empty.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;...it is only those who have knowledge among His servants that fear/revere Allah.&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 35:28, Fatir <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">This verse ties real knowledge directly to reverence — the more truly someone understands, the more awe it produces in them.</div>
+  <div class="tieback">Implies the reverse of the Kural’s claim too: knowledge that produces no reverence hasn’t really arrived yet.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;The fear of the LORD is the beginning of wisdom, and the knowledge of the Holy One is understanding.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 9:10 (Tanakh, Mishlei / KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">This proverb makes reverence for God the starting point of wisdom itself, not an optional add-on to it.</div>
+  <div class="tieback">Nearly the Kural’s exact claim in a single line: without reverence, there’s no real wisdom to begin with.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">Describes reciting scripture without living by it as being “like a cowherd who counts the cattle of others” — he tends them all day but owns none.</div>
+  <div class="cite">&mdash; Dhammapada, verses 19–20 <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Buddha compares someone who has memorized scripture but doesn’t practice it to a hired hand who never actually benefits from the cattle he tends.</div>
+  <div class="tieback">Same warning as the Kural: knowledge you haven’t lived out or humbled yourself to isn’t really yours.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Without (right) faith there is no (right) knowledge, without (right) knowledge there is no virtuous conduct, without virtues there is no deliverance, and without deliverance there is no perfection.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 28.30 (tr. Hermann Jacobi, SBE 45, 1895)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">In the Jain &#x27;road to final deliverance&#x27;, mere learning is not yet right knowledge; it becomes so only when grounded in right faith in the truths the Jinas taught.</div>
+  <div class="tieback">Like the Kural, it says learning that is not anchored in reverence for the perfectly-knowing one (for Jains, the omniscient Jina) fails to bear its true fruit.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;You may read and read loads of books; you may read and study vast multitudes of books... O Nanak! Only one thing is of any account: everything else is useless babbling and idle talk in ego.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 467, Raag Asa, Asa di Vaar, Salok Mahala 1, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Guru Nanak piles up images of endless study (cartloads, boatloads, a lifetime of reading) and then says that only one thing counts, the Name of God. Without that, learning is just ego talking.</div>
+  <div class="tieback">Same verdict as the Kural: learning that never bows to the source of wisdom is worth nothing.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Daedalus gives his son Icarus the knowledge and means to fly (wax-and-feather wings) along with a clear warning not to fly too high — Icarus ignores it, the wax melts, and he falls into the sea.</div>
+  <div class="cite">&mdash; Ovid, Metamorphoses, Book VIII (the myth of Daedalus and Icarus) <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Icarus has the same skill his father does, but not the humility to heed the wisdom that was supposed to come with it, and the skill alone destroys him.</div>
+  <div class="tieback">A cautionary version of the Kural’s point: ability or knowledge used without humility toward the wisdom that should guide it ends in ruin.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Socrates claims his only advantage over men reputed wise is that he, unlike them, knows that he does not really know.</div>
+  <div class="cite">&mdash; Plato, Apology (Socrates&#x27; defense) <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Socrates’ wisdom isn’t more facts — it’s the humility to recognize the real limits of what he knows.</div>
+  <div class="tieback">Matches the Kural’s deeper point: real wisdom starts with humility, not with accumulating more facts.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Friar Gregor Mendel&#x27;s pea experiments at St Thomas&#x27;s Abbey</div>
+  <div class="rle-meta">1856-1863 &middot; Brno (Brunn), Moravia, now Czech Republic</div>
+  <div class="quote is-paraphrase">Gregor Mendel, an Augustinian friar at the Abbey of St Thomas in Brno, spent eight growing seasons from 1856 to 1863 breeding and counting pea plants in the abbey garden. His results laid the mathematical foundation of genetics, though their importance was recognised only after his death. The abbey followed the Augustinian motto per scientiam ad sapientiam, from knowledge to wisdom, and its abbot supported Mendel&#x27;s research.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-11">[11]</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">Mendel&#x27;s work shows rigorous learning carried out inside a life of religious vows, in a community that treated knowledge as a road to wisdom rather than an end in itself.</div>
+  <div class="tieback">The kural asks what learning is worth without reverence for the One of pure wisdom; Mendel&#x27;s abbey framed scholarship itself as a path from knowledge toward that wisdom.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-1/" target="_blank" rel="noopener">கடவுள் வாழ்த்து (The Praise of God) — Chapter 1, with commentary by Mu. Varadarajan, Solomon Pappaiah, M. Karunanidhi, and Sivayogi Sivakumar</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/en/kural/adhigaram-001.html" target="_blank" rel="noopener">The Praise of God — Adhigaram 1 (Tamil text, transliteration, English translation, song setting by Pu. A. Muthukrishnan)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.wisdomlib.org/hinduism/book/mundaka-upanishad-shankara-bhashya/d/doc145096.html" target="_blank" rel="noopener">Mundaka Upanishad 1.2.12-13</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, composite of standard English translations <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9">The myth of Daedalus and Icarus <span class="tier">[secondary source]</span></li>
+<li id="cite-10">Apology (Plato (recording Socrates)) <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.smithsonianmag.com/arts-culture/evolution-world-tour-mendels-garden-czech-republic-6088291/" target="_blank" rel="noopener">Evolution World Tour: Mendel&#x27;s Garden, Czech Republic (Beth Py-Lieberman)</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Gregor-Mendel" target="_blank" rel="noopener">Gregor Mendel (Robert Olby)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0001.html">&larr; Kural 1</a>
+  <a href="kural-0003.html">Kural 3 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-001.html">The Praise of God</a>
+  <a class="skip-btn" href="kural-0011.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

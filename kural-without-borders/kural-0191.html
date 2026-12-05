@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 191 — Not Speaking Profitless Words | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 191</h1>
+<p class="adhikaram"><a href="adhikaram-020.html">Not Speaking Profitless Words</a> &middot; Payanila Sollaamai &middot; <span class="tamil">பயனில சொல்லாமை</span></p>
+
+<div class="tamil-text">பல்லார் முனியப் பயனில சொல்லுவான்
+எல்லாரும் எள்ளப் படும்.</div>
+<div class="translit">Pallaar muniyap payanila solluvaan,
+Ellaarum ellap padum.</div>
+
+<h2 class="section">Meaning</h2>
+<p>A person who keeps talking about useless things until many listeners are fed up will be looked down on by everyone.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Imagine someone in class who keeps talking and talking about nothing while everyone is trying to listen to the teacher. Soon nobody wants to sit next to them. This kural says that people who chatter about useless things make everyone tired of them, and then everyone stops respecting them.</p>
+
+<h2 class="section">University</h2>
+<p>The chapter opens with a social rather than a metaphysical sanction: the idle talker is punished by the listening community itself. The verb முனிய (muniya, “to be vexed, to loathe”) names the listeners’ reaction, and எள்ளப்படும் (ellappadum, “will be scorned”) names the outcome, so the couplet traces a causal chain from speech to irritation to contempt. The contrast of பல்லார் (“the many” who hear him) with எல்லாரும் (“everyone”) is deliberate: annoyance starts with the immediate audience but reputation spreads to the whole world. Coming straight after the chapter on backbiting (புறங்கூறாமை), the kural widens the ethics of speech from malicious words to merely empty ones, treating wasted words as a real, if quieter, wrong. Plutarch’s essay on garrulousness makes the same diagnosis, that the chatterer seeks affection and wins hatred.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote">&ldquo;Let him not seek after many words, for that is mere weariness of the tongue.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.swami-krishnananda.org/brdup/brhad_V-01.html" target="_blank" rel="noopener">Brihadaranyaka Upanishad IV.4.21 (trans. F. Max Müller, SBE 15)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">The Upanishad tells the seeker who has found the Self to practise wisdom instead of piling up words, which only tire the tongue.</div>
+  <div class="tieback">Both texts treat piling up words as fruitless. The Kural stresses how it wears on the listeners, and the Upanishad how it wears out the speaker.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;The words of a wise man’s mouth are gracious; but the lips of a fool will swallow up himself. … A fool also is full of words.&rdquo;</div>
+  <div class="cite">&mdash; Ecclesiastes 10:12, 14 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">The Preacher contrasts gracious speech with a fool’s endless words, which end up destroying the fool himself.</div>
+  <div class="tieback">In both texts the babbler is the one who pays: the Kural’s talker ends up scorned, and the Preacher’s fool is swallowed by his own lips.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Allah has hated for you three things: -1. Vain talks, (useless talk) that you talk too much or about others.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sunnah.com/bukhari:1477" target="_blank" rel="noopener">Sahih al-Bukhari 1477 (trans. Muhsin Khan, sunnah.com)</a> <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Prophet lists qīla wa qāla (‘it was said and he said’, meaning idle chatter) first among three things God dislikes for people.</div>
+  <div class="tieback">In the Kural the whole world scorns the idle talker, and in the hadith God himself dislikes idle talk. Both condemn it plainly.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;He that useth many words shall be abhorred; and he that taketh to himself authority therein shall be hated.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.kingjamesbibleonline.org/Ecclesiasticus-Chapter-20/" target="_blank" rel="noopener">Sirach (Ecclesiasticus) 20:8 (KJV Apocrypha)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Ben Sira, a Second-Temple Jewish sage, warns that the person who talks too much will be loathed by those around him.</div>
+  <div class="tieback">This is almost the Kural’s own claim: too many words lead to being abhorred, just as the Kural’s talker is scorned by all.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;They blame those who remain silent, they blame those who speak much, they blame those who speak in moderation. There is none in the world who is not blamed.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 227 (trans. Acharya Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha tells Atula that people criticise everyone, including those who talk too much.</div>
+  <div class="tieback">Both texts say that the heavy talker is criticised. The Buddha, however, adds that the silent are blamed too, which softens the Kural’s sharp contrast.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;As a bitch with sore ears is driven away everywhere, thus a bad, insubordinate, and talkative (pupil) is turned out.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra 1.4 (tr. Hermann Jacobi, SBE 45, 1895)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">The opening lecture of the Uttarādhyayana compares the talkative, unruly pupil to a mangy dog that is chased away from every door.</div>
+  <div class="tieback">Valluvar says the man who keeps up useless talk until his listeners are sick of him ends up scorned by everyone, and the Jain simile shows the talkative pupil driven out wherever he goes.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;O Nanak, speaking insipid words, the body and mind become insipid. He is called the most insipid of the insipid; the most insipid of the insipid is his reputation.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 473, Raag Aasaa (Asa ki Vaar, salok), Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In a salok of Asa ki Vaar, Guru Nanak warns that fikaa (tasteless, graceless) speech hollows out the speaker and leaves him with a reputation as hollow as his words.</div>
+  <div class="tieback">The Kural says the man who keeps pouring out useless talk ends up scorned by everyone; Guru Nanak likewise says the insipid talker becomes known to all by that insipidness.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote">&ldquo;A man of many words, and those unseemly; a monger of sedition, a railer against all who were in authority, who cared not what he said, so that he might set the Achaeans in a laugh.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://classics.mit.edu/Homer/iliad.3.iii.html" target="_blank" rel="noopener">Homer, Iliad 2.212 ff. (trans. Samuel Butler)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Thersites harangues the Greek assembly at Troy. The soldiers are ‘angry and disgusted’, and when Odysseus beats him, the whole army laughs at him.</div>
+  <div class="tieback">This is the Kural in narrative form: a man whose many words disgust the many is scorned by all.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;In the case of babblers … they are hated when they wish to be liked, that they cause annoyance when they wish to please, that they are laughed at when they think they are admired.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_garrulitate*.html" target="_blank" rel="noopener">Plutarch, Moralia, On Talkativeness (De garrulitate) 16, 510c-d (trans. W. C. Helmbold, Loeb)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Plutarch diagnoses garrulousness as a disease whose sufferers get the opposite of what they want from their audience.</div>
+  <div class="tieback">Plutarch’s babbler, like the Kural’s, annoys his listeners and is despised by them.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">The Senate censures Senator Joseph McCarthy</div>
+  <div class="rle-meta">2 December 1954 &middot; Washington, D.C., United States</div>
+  <div class="quote is-paraphrase">In spring 1954 the Army-McCarthy hearings, carried in full on national television, showed Senator Joseph McCarthy badgering witnesses and ignoring procedure and ordinary courtesy, and the Senate Historical Office records that by June he had greatly damaged his image with the American people. The Senate, which its historians describe as weary of his embarrassing antics, then referred a censure resolution to a bipartisan select committee. On 2 December 1954 it voted 67 to 22 to censure him for his conduct towards two Senate committees, and after the vote he lost his power and standing.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">A senator who had dominated the press and the Senate for four years lost his influence once the public had watched him at length and grown tired of him.</div>
+  <div class="tieback">The kural traces a chain from wearying talk to the irritation of the many listeners and then to contempt from everyone, which is close to the path from the televised hearings to the Senate&#x27;s formal censure.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-20/" target="_blank" rel="noopener">Thirukkural Chapter 20: பயனில சொல்லாமை / Against Vain Speaking (Kurals 191-200), with Mu. Varadarasan, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-020.html" target="_blank" rel="noopener">பயனில சொல்லாமை - அதிகாரம் 20 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasan, Solomon Pappaiah, Mu. Karunanidhi commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.swami-krishnananda.org/brdup/brhad_V-01.html" target="_blank" rel="noopener">Bṛhadāraṇyaka Upaniṣad, Chapter 5 (the teaching of the thunder, &#x27;Da Da Da&#x27;)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5"><a href="https://sunnah.com/bukhari:1477" target="_blank" rel="noopener">Sahih al-Bukhari 1477 (Book of Zakat), trans. Muhsin Khan</a> <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.kingjamesbibleonline.org/Ecclesiasticus-Chapter-20/" target="_blank" rel="noopener">Ecclesiasticus (Wisdom of Ben Sira), chapter 20, King James Version Apocrypha</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://classics.mit.edu/Homer/iliad.3.iii.html" target="_blank" rel="noopener">Homer, The Iliad, tr. Samuel Butler</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_garrulitate*.html" target="_blank" rel="noopener">Plutarch, Moralia: De garrulitate (On Talkativeness), trans. W. C. Helmbold, Loeb Classical Library</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.senate.gov/about/powers-procedures/censure/133Joseph_McCarthy.htm" target="_blank" rel="noopener">The Censure Case of Joseph McCarthy of Wisconsin (1954) (Senate Historical Office (adapted from Anne M. Butler and Wendy Wolff))</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.britannica.com/biography/Joseph-McCarthy" target="_blank" rel="noopener">Joseph McCarthy</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0190.html">&larr; Kural 190</a>
+  <a href="kural-0192.html">Kural 192 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-020.html">Not Speaking Profitless Words</a>
+  <a class="skip-btn" href="kural-0201.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

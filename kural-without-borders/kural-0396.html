@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 396 — Learning | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 396</h1>
+<p class="adhikaram"><a href="adhikaram-040.html">Learning</a> &middot; Kalvi &middot; <span class="tamil">கல்வி</span></p>
+
+<div class="tamil-text">தொட்டனைத் தூறும் மணற்கேணி மாந்தர்க்குக்
+கற்றனைத் தூறும் அறிவு.</div>
+<div class="translit">Thottanaith thoorum manarkeni maandharkkuk
+Katranaith thoorum arivu.</div>
+
+<h2 class="section">Meaning</h2>
+<p>A well dug in sand gives more water the deeper it is dug. In the same way, a person’s understanding grows the more they learn.</p>
+
+<h2 class="section">Elementary</h2>
+<p>When you dig a hole at the beach, water starts to seep in, and the deeper you dig, the more water comes. Your mind works the same way: the more you learn, the more wisdom flows out of you.</p>
+
+<h2 class="section">University</h2>
+<p>This is perhaps the most quoted kural of the chapter. It rests on a precise agricultural image from the Tamil landscape: the மணற்கேணி, a shallow well dug in sandy riverbed or soil, where groundwater seeps in more strongly the deeper one digs. The parallel verbs தொட்டனை (&#x27;as much as dug&#x27;) and கற்றனை (&#x27;as much as learned&#x27;) set up an exact proportion, and the shared verb ஊறும் (&#x27;springs, oozes up&#x27;) links the two halves. The point is that wisdom (அறிவு, arivu) is not poured in from outside but springs up from within, released by the labour of study. It also implies that learning has no fixed end, since there is always more water below. Parallels range from Proverbs&#x27; &#x27;wellspring of wisdom&#x27; and the Mishnah&#x27;s &#x27;ever-flowing spring&#x27; to Pope&#x27;s &#x27;Pierian spring&#x27;.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">In the Taittiriya Upanishad, young Bhrigu asks his father Varuna to teach him Brahman. Each time, he is told to go and practise tapas (disciplined inquiry). He comes to understand Brahman step by step as food, breath, mind, understanding, and finally bliss.</div>
+  <div class="cite">&mdash; <a href="https://en.wikisource.org/wiki/Taittiriya_Upanishad" target="_blank" rel="noopener">Taittiriya Upanishad 3.1–3.6 (Bhrigu Valli)</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Bhrigu&#x27;s knowledge deepens in stages. Each round of effort &#x27;digs&#x27; further and reveals a deeper layer of truth.</div>
+  <div class="tieback">Like the Kural&#x27;s sand-well, understanding grows exactly as far as the seeker keeps digging through sustained effort.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;The words of a man&#x27;s mouth are as deep waters, and the wellspring of wisdom as a flowing brook.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 18:4 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">Proverbs pictures wisdom as a spring that keeps flowing, deep water that wells up and never runs dry.</div>
+  <div class="tieback">A strong image match: both texts picture wisdom as water welling up from a deep source.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Say, “If the sea were ink for [writing] the words of my Lord, the sea would be exhausted before the words of my Lord were exhausted, even if We brought the like of it in [continual] supplement.&rdquo;</div>
+  <div class="cite">&mdash; Qur&#x27;an 18:109 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Qur&#x27;an uses an ocean image to show that divine knowledge has no limit. There is always more to learn.</div>
+  <div class="tieback">Like the Kural&#x27;s sand-well, it pictures knowledge as a water source that is never used up.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Rabbi Eleazar ben Arach is like a spring that [ever] gathers force.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Pirkei_Avot" target="_blank" rel="noopener">Pirkei Avot 2:8 (Kulp translation, Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">Rabban Yohanan ben Zakkai praises his disciple as a spring whose flow keeps increasing, in contrast to another disciple who is &#x27;a plastered cistern which loses not a drop&#x27; (retaining learning but not producing new insight).</div>
+  <div class="tieback">A striking parallel: the ideal scholar is an ever-growing spring, just as the Kural&#x27;s learner is a well whose water rises with every bit of digging.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;Wisdom springs from meditation; without meditation wisdom wanes. Having known these two paths of progress and decline, let a man so conduct himself that his wisdom may increase.&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 282 (trans. Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha teaches that wisdom &#x27;springs up&#x27; in proportion to cultivation and dries up when practice stops.</div>
+  <div class="tieback">Like the Kural, wisdom rises in proportion to effort. Here the effort is meditation rather than study.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;By study he destroys the Karman which obstructs right knowledge.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 29.18 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">In Jain doctrine, knowledge is the soul&#x27;s own nature, only covered over by knowledge-obscuring karma (jnanavaraniya). Study wears that covering away, so understanding grows as more of the soul&#x27;s latent knowledge is uncovered.</div>
+  <div class="tieback">Valluvar&#x27;s well in the sand yields water the deeper it is dug, and knowledge wells up in proportion to learning. In the Jain picture, too, knowledge is already present and comes out more fully the more one studies.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;The seeker comes forth, and the debater dies down; I am a sacrifice, a sacrifice to the Guru, the Creator Lord.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 1255, Raag Malaar, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Nanak says that the one who keeps searching grows in spiritual life, while the one who only argues withers away.</div>
+  <div class="tieback">The Kural says understanding wells up in proportion to how deeply one digs into learning; Guru Nanak likewise says that it is the persistent seeker, not the disputer, who comes to flourish.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Hesiod describes the Muses of Mount Helicon bathing in the Hippocrene, the &#x27;Horse&#x27;s Spring&#x27; said to have been struck from the rock by Pegasus&#x27; hoof. Along with the Pierian spring, it became the classical symbol of the source of poetic and intellectual inspiration.</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/HesiodTheogony.html" target="_blank" rel="noopener">Hesiod, Theogony 1–8</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">In Greek myth, wisdom and inspiration flow from sacred springs, and poets &#x27;drink&#x27; from them.</div>
+  <div class="tieback">Like the Kural, it pictures knowledge as water rising from a spring, though Greek myth stresses divine gift more than human digging.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote">&ldquo;A little learning is a dang&#x27;rous thing; / Drink deep, or taste not the Pierian spring: / There shallow draughts intoxicate the brain, / And drinking largely sobers us again.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.poetryfoundation.org/poems/44897/an-essay-on-criticism-part-2" target="_blank" rel="noopener">Alexander Pope, An Essay on Criticism, Part II, lines 215–218 (1711)</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Pope warns that shallow learning breeds arrogance, while deep learning brings sober wisdom. The depth of study decides the quality of understanding.</div>
+  <div class="tieback">An excellent match: like Valluvar, Pope ties the benefit of learning to its depth, using the image of a spring.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Michael Ventris deciphers Linear B</div>
+  <div class="rle-meta">1952 &middot; London, England, United Kingdom</div>
+  <div class="quote is-paraphrase">Michael Ventris became fascinated by the undeciphered Linear B script at the age of 14, after visiting a 1936 London exhibition of finds from Crete and meeting Sir Arthur Evans there. Though he trained as an architect, he kept studying the tablets for years and from 1949 worked intensively on them, using careful analysis of how signs recurred and combined. In June 1952 he announced on British radio that the script recorded a very early form of Greek, a result confirmed with the linguist John Chadwick.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Years of patient study let Ventris see what experts had missed, pushing written Greek back centuries before Homer.</div>
+  <div class="tieback">The kural compares understanding to water in a sand well that rises as one digs deeper, and Ventris&#x27;s insight came only after about sixteen years of steady digging into the problem.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-40/" target="_blank" rel="noopener">Thirukkural Chapter 40: கல்வி / Learning (with commentaries by Mu. Varadarasan, Solomon Pappaiah, Kalaignar, Sivayogi Sivakumar)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/en/kural/adhigaram-040.html" target="_blank" rel="noopener">Learning: Adhigaram 40, Thirukkural</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://en.wikisource.org/wiki/Taittiriya_Upanishad" target="_blank" rel="noopener">Taittiriya Upanishad (Ananda Valli, the graded calculus of bliss, 2.8-2.9)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Pirkei_Avot" target="_blank" rel="noopener">Pirkei Avot (Mishnah Yomit translation by Dr. Joshua Kulp)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.theoi.com/Text/HesiodTheogony.html" target="_blank" rel="noopener">Theogony (Hesiod)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.poetryfoundation.org/poems/44897/an-essay-on-criticism-part-2" target="_blank" rel="noopener">Alexander Pope, An Essay on Criticism: Part 2 (1711)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/topic/Linear-B" target="_blank" rel="noopener">Linear B</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.classics.cam.ac.uk/research/projects/mycep/decipherment/ventris" target="_blank" rel="noopener">The Life of Michael Ventris</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0395.html">&larr; Kural 395</a>
+  <a href="kural-0397.html">Kural 397 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-040.html">Learning</a>
+  <a class="skip-btn" href="kural-0401.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

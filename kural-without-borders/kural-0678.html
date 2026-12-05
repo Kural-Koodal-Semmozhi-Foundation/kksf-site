@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 678 — The Method of Execution | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 678</h1>
+<p class="adhikaram"><a href="adhikaram-068.html">The Method of Execution</a> &middot; Vinai Seyalvakai &middot; <span class="tamil">வினை செயல்வகை</span></p>
+
+<div class="tamil-text">வினையான் வினையாக்கிக் கோடல் நனைகவுள்
+யானையால் யானையாத் தற்று.</div>
+<div class="translit">Vinaiyaan vinaiyaakkik kodal nanaikavul
+Yaanaiyaal yaanaiyaath thatru.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Using one task to get another one done is like using a trained elephant to catch a wild one.</p>
+
+<h2 class="section">Elementary</h2>
+<p>When you go to the shop to buy milk and also post a letter on the way, one trip does two jobs. Long ago, people caught wild elephants by using a tame elephant to lead them in. Smart people let one job help with the next.</p>
+
+<h2 class="section">University</h2>
+<p>Nanaikavul, literally &#x27;wet cheek&#x27;, refers to an elephant in musth, whose temples stream with fluid; such tame elephants were used as decoys to lure and capture wild ones, a practice well attested in Tamil and Sanskrit sources on elephant-keeping. Vinaiyaan vinai aakkik kodal means &#x27;to bring about a (further) task by means of a task&#x27;. Parimelazhagar specifies that the second undertaking should be of the same kind as the first, just as elephant catches elephant, while Mu. Varadarasanar and Kalaignar read it as completing one task while doing another. The older sandhi text reads கோட னனைகவுள் / யானையால் யானையாத் தற்று. The elephant simile gives a vivid image of turning one achievement into the means of the next.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">Rama helps Sugriva win back his throne from Vali, and Sugriva in return sends the monkey armies across the world to find Sita and later to build the bridge to Lanka.</div>
+  <div class="cite">&mdash; <a href="https://www.valmikiramayan.net/" target="_blank" rel="noopener">Valmiki Ramayana, Kishkindha Kanda</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">By completing one undertaking (Sugriva&#x27;s restoration), Rama gains the means for his larger one (the rescue of Sita).</div>
+  <div class="tieback">This is vinaiyaan vinai aakkik kodal on an epic scale: one completed task becomes the tool for the next.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote is-paraphrase">In the parable of the unjust steward, a manager about to lose his post uses his remaining authority over his master&#x27;s accounts to win friends who will take him in later, and Jesus tells his hearers to use worldly wealth to make friends for the future.</div>
+  <div class="cite">&mdash; Luke 16:9 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">In the parable of the shrewd steward, Jesus praises using present resources to secure a future end.</div>
+  <div class="tieback">The steward uses one piece of business to accomplish another, as the Kural&#x27;s elephant is used to catch its fellow.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote is-paraphrase">Joseph, now in charge of Egypt&#x27;s grain stores, uses the distribution of grain to his visiting brothers to bring about their return with his brother Benjamin, and so to reunite his family.</div>
+  <div class="cite">&mdash; Quran 12:58-70 <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Surah Yusuf shows Joseph turning an administrative duty into the means of a deeper purpose.</div>
+  <div class="tieback">Joseph uses one task (supplying grain) to achieve another (restoring his family), which is the Kural&#x27;s method.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;From and within the forest comes the ax to it,&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.sefaria.org/Sanhedrin.39b" target="_blank" rel="noopener">Babylonian Talmud, Sanhedrin 39b (William Davidson trans., Sefaria)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The Talmud cites this popular saying to explain why Obadiah, said to be an Edomite convert, was chosen to prophesy against Edom: the axe handle that fells the tree is cut from the forest itself.</div>
+  <div class="tieback">Like the elephant used to catch an elephant, the forest supplies the tool for its own felling: like is taken by means of like.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">The Buddha teaches that an unskilful thought can be driven out by focusing on a skilful one, as a skilled carpenter knocks out a coarse peg with a fine one.</div>
+  <div class="cite">&mdash; <a href="https://www.accesstoinsight.org/tipitaka/mn/mn.020.than.html" target="_blank" rel="noopener">Majjhima Nikaya 20, Vitakkasanthana Sutta</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">In the Vitakkasanthana Sutta the first method of calming the mind uses one thought to displace another.</div>
+  <div class="tieback">The carpenter&#x27;s peg, like the Kural&#x27;s elephant, is a tool of the same kind used to accomplish the task.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Just as an impassioned elephant who is inflamed by carnal desires, is turned from his way by a female elephant (and is captured and at last killed in battle).&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra 32.89 (tr. Hermann Jacobi, SBE 45, 1895; sacred-texts.com)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">In the lecture on the causes of carelessness, the elephant lured and captured by a decoy female is an image of how attachment to the senses leads a soul to ruin.</div>
+  <div class="tieback">The Jain text knows the same decoy-elephant capture the kural uses, but turns it into a warning about the senses rather than a model of using one undertaking to win another.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;Servant Nanak begs for the dust of the feet of that GurSikh, who himself chants the Naam, and inspires others to chant it.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 306, Raag Gauree, Gauri ki Vaar (salok), Guru Ram Das (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">Guru Ram Das honours the Sikh whose own practice becomes the means of drawing others into the same practice.</div>
+  <div class="tieback">The Kural pictures one achievement used to secure another, like a tamed elephant luring a wild one; the Gurbani image is of one who, having made the Name his own, draws others to it.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Set to clean the vast Augean stables in a single day, Heracles breaches the walls and diverts the rivers Alpheus and Peneus through them, letting one force of nature do the work.</div>
+  <div class="cite">&mdash; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022" target="_blank" rel="noopener">Apollodorus, Library 2.5.5</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Instead of doing the labour by hand, Heracles turns existing powers into his tool.</div>
+  <div class="tieback">Heracles makes one thing (the rivers&#x27; flow) accomplish another (the cleansing), as the Kural&#x27;s hunter uses one elephant to take another.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Francis Bacon writes that nature, to be commanded, must be obeyed: human power over nature comes from using nature&#x27;s own laws and forces.</div>
+  <div class="cite">&mdash; <a href="https://www.gutenberg.org/ebooks/45988" target="_blank" rel="noopener">Francis Bacon, Novum Organum I, aphorism 3</a> <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Bacon&#x27;s programme for science rests on turning natural processes against one another to achieve human ends.</div>
+  <div class="tieback">The idea that nature is mastered by nature matches the Kural&#x27;s elephant-by-elephant image.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">The Great Exhibition&#x27;s profits build the museums of South Kensington</div>
+  <div class="rle-meta">1851 &middot; London, United Kingdom</div>
+  <div class="quote is-paraphrase">The Great Exhibition of 1851, held in the Crystal Palace in Hyde Park, made a surplus of about 186,000 pounds. Prince Albert proposed that the profit be used for educational institutions, and in December 1851 the Royal Commission for the Exhibition of 1851 began buying land in South Kensington. That estate became home to the Victoria and Albert Museum, the Science Museum, the Natural History Museum, Imperial College, the Royal Colleges of Art and Music and the Royal Albert Hall.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">One successful undertaking was deliberately used as the engine for another, and the exhibition of a single summer produced institutions that have lasted more than 170 years.</div>
+  <div class="tieback">The kural says that using one undertaking to achieve another is like using a tamed elephant to capture a wild one, and the Great Exhibition&#x27;s surplus was harnessed to capture a far larger prize in the museums and colleges of South Kensington.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-68/" target="_blank" rel="noopener">Thirukkural Chapter 68: வினைசெயல்வகை / Modes of Action (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="http://thirukkural-thamizh.org/html/A068.html" target="_blank" rel="noopener">68. வினைசெயல்வகை (Thirukkural text, amaichiyal section)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://www.valmikiramayan.net/" target="_blank" rel="noopener">Vālmīki Rāmāyaṇa (Bāla Kāṇḍa: the putrakāmeṣṭi of Daśaratha; Ayodhyā Kāṇḍa: Kausalyā and Rāma)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, composite of standard English translations <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://www.sefaria.org/Sanhedrin.39b" target="_blank" rel="noopener">Babylonian Talmud, Sanhedrin 39b (William Davidson Edition, Koren-Steinsaltz)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.accesstoinsight.org/tipitaka/mn/mn.020.than.html" target="_blank" rel="noopener">Vitakkasanthana Sutta (MN 20), trans. Thanissaro Bhikkhu</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022" target="_blank" rel="noopener">Apollodorus, Bibliotheca (The Library), Book 2 — the labours and apotheosis of Heracles</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.gutenberg.org/ebooks/45988" target="_blank" rel="noopener">Francis Bacon, Novum Organum (1620)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://albert.rct.uk/explore/themes/great-exhibition-of-1851/a-legacy" target="_blank" rel="noopener">Great Exhibition of 1851: A Legacy</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://royalcommission1851.org/uploads/publications/1851_brochure_v15_text_issuuv2-2.pdf" target="_blank" rel="noopener">To increase the means of industrial education (brochure)</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0677.html">&larr; Kural 677</a>
+  <a href="kural-0679.html">Kural 679 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-068.html">The Method of Execution</a>
+  <a class="skip-btn" href="kural-0681.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

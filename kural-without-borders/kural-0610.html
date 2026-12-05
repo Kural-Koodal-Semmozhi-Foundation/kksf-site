@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 610 — Unsluggishness | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 610</h1>
+<p class="adhikaram"><a href="adhikaram-061.html">Unsluggishness</a> &middot; Madiyinmai &middot; <span class="tamil">மடியின்மை</span></p>
+
+<div class="tamil-text">மடியிலா மன்னவன் எய்தும் அடியளந்தான்
+தாஅய தெல்லாம் ஒருங்கு.</div>
+<div class="translit">Madiyilaa mannavan eydhum adiyalandhaan
+Thaaaya thellaam orungu.</div>
+
+<h2 class="section">Meaning</h2>
+<p>A king who is never lazy will win, all at once, the whole world that the god who measured the worlds with his steps walked across.</p>
+
+<h2 class="section">Elementary</h2>
+<p>There is an old story about a god who grew so tall that he crossed the whole world in a few giant steps. This kural says a leader who is never lazy can, by working hard, win everything those giant steps covered. Hard work lets small people take giant steps too.</p>
+
+<h2 class="section">University</h2>
+<p>The chapter closes with a Puranic allusion. அடியளந்தான், ‘he who measured with his foot’, is Vishnu as Vāmana-Trivikrama, the dwarf who asked King Mahābali for three paces of land and then grew to cover earth and heaven. தாஅயது (with அளபெடை, vowel lengthening, of தாயது, ‘what he strode across’) is therefore the whole cosmos. ஒருங்கு, ‘together, at once’, suggests that the energetic king gains all of it at once rather than piece by piece. Parimelazhagar and Varadarasanar read it this way; Kalaignar rationalises the image into a king bringing all he traverses under his footprint. The couplet balances 606: there the idle inherit world-rulers’ wealth and gain nothing, here the tireless king gains the world. The older text has the sandhi-joined form அடியளந்தான் றாஅய தெல்லா மொருங்கு, which differs from the ytamizh reading only in how the words are split.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">In the Bhāgavata Purāṇa, the dwarf Vāmana asks King Bali for three steps of land, then expands into Trivikrama, covering the earth with one stride and the heavens with the second, and leaves no room for the third.</div>
+  <div class="cite">&mdash; <a href="https://vedabase.io/en/library/sb/8/20/" target="_blank" rel="noopener">Bhāgavata Purāṇa 8.20; cf. Rig Veda 1.154</a> <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">This is the episode the Kural alludes to: the whole of creation measured out in Vishnu’s strides, a feat already celebrated in the Rig Veda (1.154).</div>
+  <div class="tieback">The Kural promises the tireless king everything Trivikrama’s stride covered, so the myth itself is the measure of his reward.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;And he said unto him, Well, thou good servant: because thou hast been faithful in a very little, have thou authority over ten cities.&rdquo;</div>
+  <div class="cite">&mdash; Luke 19:17 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">In the parable of the pounds, the servant who worked hard with what he was given is rewarded with rule over cities.</div>
+  <div class="tieback">Diligence rewarded with wide dominion matches the Kural’s tireless king gaining the whole world.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote">&ldquo;Indeed We established him upon the earth, and We gave him to everything a way.&rdquo;</div>
+  <div class="cite">&mdash; Quran 18:84 (Sahih International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">The Quran describes Dhul-Qarnayn, a righteous ruler who travels to the far west and far east and is given the means to everything.</div>
+  <div class="tieback">A tireless ruler whose reach extends across the earth is the Quranic parallel to the Kural’s unsluggish king who gains all the land Vishnu strode.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Seest thou a man diligent in his business? he shall stand before kings; he shall not stand before mean men.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 22:29 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">The proverb promises that diligence raises a person to the highest company and honour.</div>
+  <div class="tieback">Diligence lifting a person to royal honour is the Kural’s point, that freedom from sloth brings the greatest possible gain.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote is-paraphrase">The Dhammapada teaches that the glory of one who is energetic, mindful, pure in conduct, discerning, self-controlled, righteous and heedful steadily increases.</div>
+  <div class="cite">&mdash; Dhammapada 24 <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The verse promises ever-growing renown to the energetic and heedful person.</div>
+  <div class="tieback">Ever-increasing glory for the energetic is the Buddhist counterpart of the Kural’s tireless king gaining everything.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote is-paraphrase">Jain narrative tradition has its own version of the three strides. When the minister Namuci, ruling for a few days, threatened to kill the Jain monks, the ascetic Viṣṇukumāra, brother of King Mahāpadma, came in the form of a dwarf, asked for three paces of ground, and by his ascetic powers grew vast enough to cover the world and defeat Namuci.</div>
+  <div class="cite">&mdash; <a href="https://www.wisdomlib.org/jainism/book/trishashti-shalaka-purusha-caritra" target="_blank" rel="noopener">Hemacandra, Triṣaṣṭiśalākāpuruṣacaritra VI.8 (Mahāpadmacakricaritra), vv. 148-203 (tr. Helen M. Johnson, vol. IV, pp. 99-102); also Vividhatīrthakalpa (Hastināpura-kalpa)</a> <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">In Jain tellings the three strides belong not to a god but to a monk whose powers came from tireless austerity and who used them to protect the community.</div>
+  <div class="tieback">The Kural&#x27;s unsluggish king who gains all that the strider measured has a Jain parallel in the three strides themselves, credited to ascetic striving rather than to Vishnu.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;See the brotherhood of all mankind as the highest order of Yogis; conquer your own mind, and conquer the world.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 6, Japji Sahib (Pauri 28), Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">In Japji, Guru Nanak tells the yogis that the real conquest is of one&#x27;s own mind, and that this is the same as conquering the world.</div>
+  <div class="tieback">The Kural promises the tireless king, all at once, the whole world that Vishnu strode across; Guru Nanak also speaks of winning the whole world, but by mastering the mind rather than by conquest.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Heracles, after completing his twelve labours and a lifetime of ceaseless toil, is taken up to Olympus at his death and made a god, receiving Hebe as his bride.</div>
+  <div class="cite">&mdash; <a href="https://www.theoi.com/Text/HesiodTheogony.html" target="_blank" rel="noopener">Pseudo-Apollodorus, Bibliotheca 2.7.7; Hesiod, Theogony 950-955</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In Greek myth, the hero who never rested from labour is the one mortal rewarded with a place among the immortals.</div>
+  <div class="tieback">Tireless labour earning the heavens parallels the Kural’s tireless king gaining all that a god’s stride covered.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">In The Way to Wealth, Franklin’s Father Abraham quotes Poor Richard that diligence is the mother of good luck and that God gives all things to industry, urging his hearers to plough deep while sluggards sleep.</div>
+  <div class="cite">&mdash; <a href="https://founders.archives.gov/documents/Franklin/01-07-02-0146" target="_blank" rel="noopener">Benjamin Franklin, The Way to Wealth (1758)</a> <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Franklin presents diligence as the source of fortune itself: what looks like luck is the reward of steady work.</div>
+  <div class="tieback">‘God gives all things to industry’ is almost a secular summary of the Kural’s promise to the king without sloth.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Alexander the Great&#x27;s campaigns from Macedonia to India</div>
+  <div class="rle-meta">334-323 BCE &middot; From Macedonia across Asia Minor, Egypt and Persia to the Indus valley</div>
+  <div class="quote is-paraphrase">Alexander, king of Macedon from 336 BCE, crossed into Asia in 334 BCE and defeated the Persians at the Granicus, at Issus in 333 BCE and decisively at Gaugamela in 331 BCE. Marching almost continuously, he took Egypt and the Persian capitals and reached the Indus valley, where he defeated King Porus at the Hydaspes in 326 BCE. When his exhausted troops refused to go further east he turned back, and he died at Babylon in 323 BCE, ruler of an empire stretching from Greece to northwestern India.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-11">[11]</a> <a class="idx" href="#cite-12">[12]</a></div>
+  <div class="explain">In about eleven years of almost ceaseless campaigning, one king brought a greater share of the known world under his rule than anyone before him.</div>
+  <div class="tieback">The kural promises that a king free of sloth will gain all at once the whole world that Vishnu&#x27;s strides covered, and Alexander&#x27;s unresting campaigns are history&#x27;s most famous example of a ruler winning a vast realm in a single lifetime.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-61/" target="_blank" rel="noopener">Thirukkural Chapter 61: மடியின்மை / Unsluggishness (with Mu. Varadarasanar, Solomon Pappaiah, Kalaignar and Sivayogi Sivakumar commentaries)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="http://thirukkural-thamizh.org/html/A061.html" target="_blank" rel="noopener">61. மடியின்மை (சோம்பல் இன்மை) — Thirukkural text</a> <span class="tier">[web source]</span></li>
+<li id="cite-3"><a href="https://vedabase.io/en/library/sb/8/20/" target="_blank" rel="noopener">Śrīmad Bhāgavatam 8.20: Bali Mahārāja Surrenders the Universe (Vāmana becomes Trivikrama)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-7"><a href="https://www.wisdomlib.org/jainism/book/trishashti-shalaka-purusha-caritra" target="_blank" rel="noopener">Triṣaṣṭiśalākāpuruṣacaritra of Hemacandra (Lives of Sixty-Three Illustrious Persons)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.theoi.com/Text/HesiodTheogony.html" target="_blank" rel="noopener">Theogony (Hesiod)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10"><a href="https://founders.archives.gov/documents/Franklin/01-07-02-0146" target="_blank" rel="noopener">Benjamin Franklin, The Way to Wealth (preface to Poor Richard Improved, 1758)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-11"><a href="https://www.britannica.com/biography/Alexander-the-Great" target="_blank" rel="noopener">Alexander the Great</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-12"><a href="https://www.worldhistory.org/timeline/Alexander_the_Great/" target="_blank" rel="noopener">Timeline: Alexander the Great</a> <span class="tier">[secondary source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-0609.html">&larr; Kural 609</a>
+  <a href="kural-0611.html">Kural 611 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-061.html">Unsluggishness</a>
+  <a class="skip-btn" href="kural-0611.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>

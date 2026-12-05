@@ -743,3 +743,19 @@ nav a:hover, nav a.active {
 
 .winner-card strong { display: block; margin: 0.2rem 0; }
 .winner-card .loc { color: var(--text-light); font-size: 0.9rem; }
+
+/* Kural Without Borders promo */
+.kwb-promo { background: var(--bg-card); border-top: 4px solid var(--accent); border-bottom: 1px solid var(--border); padding: 2.25rem 1.5rem; }
+.kwb-inner { max-width: 1000px; margin: 0 auto; display: flex; gap: 2.5rem; align-items: center; justify-content: space-between; }
+.kwb-eyebrow { display: inline-block; background: var(--accent); color: #1a1a1a; font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: .2rem .65rem; border-radius: 999px; margin-bottom: .6rem; }
+.kwb-text h2 { color: var(--primary); font-size: 2rem; margin-bottom: .5rem; }
+.kwb-text p { color: var(--text); line-height: 1.7; margin-bottom: 1.1rem; }
+.btn-kwb { display: inline-block; background: var(--primary); color: #fff; padding: .7rem 1.75rem; border-radius: 6px; font-weight: 600; transition: background .2s, transform .2s; }
+.btn-kwb:hover { background: var(--primary-light); transform: translateY(-2px); color: #fff; }
+.kwb-qr { flex-shrink: 0; text-align: center; color: var(--text-light); font-size: .85rem; border: 1px solid var(--border); border-radius: 10px; padding: .9rem .9rem .6rem; background: #fff; }
+.kwb-qr img { display: block; margin: 0 auto .4rem; }
+@media (max-width: 700px) {
+  .kwb-inner { flex-direction: column; text-align: center; gap: 1.5rem; }
+  .kwb-text h2 { font-size: 1.6rem; }
+  .kwb-qr { display: none; } /* QR is for scanning from a desktop screen; phones use the button */
+}

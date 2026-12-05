@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kural 1264 — Mutual Desire | The Thirukkural</title>
+<style>
+.rle-meta{color:var(--muted);font-size:.9rem;font-style:italic;margin:-.2rem 0 .4rem;}
+:root{--ink:#1f1f1f;--muted:#6b6b6b;--accent:#8a4b00;--paper:#fffdf8;--line:#e8e0d2;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Regular.woff2") format("woff2");font-weight:400;}
+@font-face{font-family:"Noto Sans Tamil";src:url("fonts/NotoSansTamil-Bold.woff2") format("woff2");font-weight:700;}
+*{box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:0 auto;padding:0 1.5rem 5rem;line-height:1.6;}
+.tamil{font-family:"Noto Sans Tamil","Latha",sans-serif;}
+header.site{padding-top:1.5rem;margin-bottom:2rem;}
+header.site .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem;}
+header.site .brand{font-weight:bold;}
+nav.tabs{display:flex;gap:1.75rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;}
+nav.tabs a{color:var(--muted);text-decoration:none;font-size:.95rem;letter-spacing:.02em;}
+nav.tabs a.active{color:var(--accent);font-weight:bold;border-bottom:2px solid var(--accent);padding-bottom:.65rem;margin-bottom:-.67rem;}
+nav.tabs a:hover{color:var(--accent);}
+h1.page-title{color:var(--accent);font-size:1.8rem;margin-bottom:.2rem;}
+h1.kural-num{color:var(--accent);font-size:2rem;margin-bottom:.1rem;}
+.adhikaram{color:var(--muted);font-style:italic;margin-top:0;margin-bottom:2rem;}
+.tamil-text{font-family:"Noto Sans Tamil","Latha",sans-serif;font-size:1.7rem;font-weight:700;text-align:center;margin:1.5rem 0 .5rem;white-space:pre-line;}
+.translit{text-align:center;font-style:italic;color:#444;white-space:pre-line;margin-bottom:2rem;}
+h2.section{color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-top:2.2rem;}
+.crossref{margin:1.4rem 0;padding-bottom:.2rem;}
+.crossref .trad{font-weight:bold;color:var(--accent);font-size:1.05rem;}
+.crossref .quote{font-style:italic;}
+.crossref .quote.is-paraphrase{font-style:normal;color:#333;}
+.crossref .cite{color:var(--muted);font-size:.9rem;margin-bottom:.4rem;}
+.crossref .cite a{color:var(--muted);text-decoration:underline dotted;}
+.crossref .cite a:hover{color:var(--accent);}
+.crossref .cite .idx{color:var(--accent);text-decoration:none;font-weight:bold;margin-left:.15rem;}
+.crossref .explain{margin:.4rem 0;}
+.crossref .tieback{font-style:italic;color:#444;}
+.crossref .suggest{background:#f4ede1;border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem;font-size:.92rem;color:var(--muted);}
+.crossref .suggest a{color:var(--accent);}
+nav.pager{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+nav.pager a{color:var(--accent);text-decoration:none;}
+footer.sources{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer.sources ol{padding-left:1.4rem;}
+footer.sources li{margin-bottom:.4rem;padding-left:.2rem;}
+footer.sources a{color:var(--accent);}
+footer.sources .tier{color:#999;font-size:.8rem;}
+.toc-list{list-style:none;padding:0;}
+.toc-list li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;gap:1rem;align-items:baseline;}
+.toc-list .n{color:var(--accent);font-weight:bold;width:2.2rem;flex-shrink:0;}
+.toc-list a{color:var(--ink);text-decoration:none;}
+.toc-list a:hover{color:var(--accent);text-decoration:underline;}
+.toc-list .tamil-kural{font-family:"Noto Sans Tamil",sans-serif;font-size:1.15rem;line-height:1.5;}
+.prose p{margin:0 0 1.1rem;}
+.prose h3{color:var(--accent);font-size:1.05rem;margin-top:1.8rem;margin-bottom:.4rem;}
+.callout{background:#f4ede1;border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;font-size:.95rem;}
+.home-cards{display:flex;flex-direction:column;gap:.9rem;margin:1.5rem 0;}
+.home-card{border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;}
+.home-card a{color:var(--accent);text-decoration:none;font-weight:bold;}
+.home-card p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+sup.src-ref a{color:var(--accent);text-decoration:none;}
+.text-entry{border-top:2px solid var(--line);padding-top:1.6rem;margin-top:2.2rem;}
+.text-entry:first-of-type{margin-top:1rem;}
+.text-entry h2{color:var(--accent);font-size:1.4rem;margin:0 0 .2rem;}
+.text-entry .meta{color:var(--muted);font-style:italic;font-size:.9rem;margin-bottom:1rem;}
+.text-entry h4{color:#8a4b00;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:1.1rem 0 .3rem;}
+.text-entry p{margin:0 0 .8rem;}
+.text-entry .learn-more{font-size:.85rem;color:var(--muted);margin-top:.6rem;}
+.text-entry .learn-more a{color:var(--accent);}
+
+.search-wrap{margin:1.2rem 0 1.6rem;}
+.search-wrap input{width:100%;font-family:inherit;font-size:1rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.search-count{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.paal-group{margin-top:2.2rem;}
+.paal-group h2{color:var(--accent);font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:.2rem;}
+.paal-group .paal-sub{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:1rem;}
+details.chapter{border-bottom:1px solid var(--line);}
+details.chapter summary{display:flex;align-items:baseline;gap:.8rem;padding:.7rem 0;cursor:pointer;list-style:none;}
+details.chapter summary::-webkit-details-marker{display:none;}
+details.chapter summary .arrow{color:var(--muted);font-size:.75rem;transition:transform .15s;flex-shrink:0;width:.9rem;}
+details.chapter[open] summary .arrow{transform:rotate(90deg);}
+details.chapter summary .cn{color:var(--accent);font-weight:bold;width:2.4rem;flex-shrink:0;}
+details.chapter summary .cnames{flex:1;}
+details.chapter summary .cnames a{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link{color:var(--ink);text-decoration:none;font-weight:bold;}
+details.chapter summary a.cname-link:hover{color:var(--accent);text-decoration:underline;}
+details.chapter summary .cname-plain{font-weight:bold;color:var(--ink);}
+details.chapter summary .tamil-name{font-family:"Noto Sans Tamil",sans-serif;color:var(--muted);font-size:.92rem;margin-left:.5rem;}
+details.chapter summary .soon-badge{font-size:.72rem;color:var(--muted);background:#f4ede1;border-radius:4px;padding:.1rem .4rem;margin-left:.5rem;flex-shrink:0;}
+.chapter-kurals{padding:.2rem 0 1rem 3.2rem;}
+.chapter-kurals .k-row{padding:.3rem 0;font-size:.95rem;}
+.chapter-kurals .k-row a{color:var(--ink);text-decoration:none;}
+.chapter-kurals .k-row a:hover{color:var(--accent);text-decoration:underline;}
+.chapter-kurals .k-row .kn{color:var(--accent);font-weight:bold;margin-right:.5rem;}
+.chapter-kurals .k-row.pending{color:var(--muted);font-style:italic;}
+.chapter-nav{display:flex;justify-content:space-between;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;}
+.chapter-nav a{color:var(--accent);text-decoration:none;}
+.chapter-nav .disabled{color:#bbb;font-style:italic;}
+.skip-btn{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.35rem .8rem;text-decoration:none;}
+.skip-btn:hover{background:var(--accent);color:#fff;}
+.skip-btn.disabled{color:#bbb;border-color:var(--line);pointer-events:none;}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">&larr; Kural Koodal</a><span style="color:var(--muted);font-size:.9rem;">A Cross-Traditional Study Edition</span></div>
+  <nav class="tabs"><a href="index.html" class="">Home</a>
+<a href="kurals.html" class="active">The Kurals</a>
+<a href="history.html" class="">Learn More</a>
+<a href="historical-texts.html" class="">Historical Texts</a></nav>
+</header>
+<h1 class="kural-num">Kural 1264</h1>
+<p class="adhikaram"><a href="adhikaram-127.html">Mutual Desire</a> &middot; Avarvayin Vidhumpal &middot; <span class="tamil">அவர்வயின் விதும்பல்</span></p>
+
+<div class="tamil-text">கூடிய காமம் பிரிந்தார் வரவுள்ளிக்
+கோடுகொ டேறுமென் நெஞ்சு.</div>
+<div class="translit">Kootiya kaamam pirindhaar varavullik
+koaduko daerumen nenju.</div>
+
+<h2 class="section">Meaning</h2>
+<p>Thinking of the return of the one who left, with all the love we shared, my heart climbs from branch to branch to look out for him.</p>
+
+<h2 class="section">Elementary</h2>
+<p>Have you ever climbed a tree to see far away? The lady in this verse feels so excited thinking her husband might be coming home that it is as if her heart climbs up into the treetops, branch after branch, trying to spot him on the road.</p>
+
+<h2 class="section">University</h2>
+<p>The striking image is kōṭu koṭu ēṟum eṉ neñcu, ‘my heart climbs branch upon branch’. Mu. Varadarasanar and Kalaignar take it literally as the heart climbing to the treetop to watch the road; Sivayogi Sivakumar compares it to a creeper that outgrows the pole it climbs; Solomon Pappaiah reads it as the heart, freed of sorrow, spreading branches and growing upward in joy, which is close to Pope’s ‘my heart with rapture swells’. Kūṭiya kāmam pirintār, ‘he who parted from the love we had joined in’, recalls their earlier union. The commentary tradition associated with Parimelazhagar takes the couplet as the heroine’s eager anticipation at news or thought of his coming. Text agrees on ytamizh.com and thirukkural.net.</p>
+
+<h2 class="section">Through the Lens of</h2>
+<div class="crossref">
+  <div class="trad">Hinduism</div>
+  <div class="quote is-paraphrase">In the Gita Govinda, Radha’s companion describes her waiting for Krishna in the forest bower, starting at every rustle and decking the bower in expectation of his coming.</div>
+  <div class="cite">&mdash; Jayadeva, Gita Govinda, Radha’s waiting in the bower (paraphrase) <a class="idx" href="#cite-3">[3]</a></div>
+  <div class="explain">Jayadeva’s Radha lives in a state of eager, restless anticipation of her beloved’s arrival.</div>
+  <div class="tieback">Radha’s restless watching is the same leap of the heart the Kural pictures as climbing branch after branch.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Christianity</div>
+  <div class="quote">&ldquo;Hope deferred maketh the heart sick: but when the desire cometh, it is a tree of life.&rdquo;</div>
+  <div class="cite">&mdash; Proverbs 13:12 (KJV) <a class="idx" href="#cite-4">[4]</a></div>
+  <div class="explain">The proverb sets the sickness of delayed hope against the life that floods back when the desire is fulfilled.</div>
+  <div class="tieback">The heroine’s heart, at the very thought of his return, rises like a tree; the proverb uses the same image for fulfilled desire.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Islam</div>
+  <div class="quote is-paraphrase">As the caravan carrying Joseph’s shirt leaves Egypt, Jacob tells those around him that he perceives the scent of Joseph, even though they think him weak in mind.</div>
+  <div class="cite">&mdash; Qur’an 12:94 (paraphrase of Saheeh International) <a class="idx" href="#cite-5">[5]</a></div>
+  <div class="explain">Before any news arrives, the longing father’s heart already senses that his son is on the way back to him.</div>
+  <div class="tieback">The heroine’s heart likewise runs ahead to meet the returning beloved before he has arrived.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Judaism</div>
+  <div class="quote">&ldquo;Hark! my beloved! behold, he cometh, leaping upon the mountains, skipping upon the hills. My beloved is like a gazelle or a young hart; behold, he standeth behind our wall, he looketh in through the windows, he peereth through the lattice.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://mechon-mamre.org/p/pt/pt0.htm" target="_blank" rel="noopener">Song of Songs 2:8-9 (JPS 1917, via Mechon-Mamre)</a> <a class="idx" href="#cite-6">[6]</a></div>
+  <div class="explain">The bride hears and imagines her beloved’s approach before he has even reached her.</div>
+  <div class="tieback">The heroine’s heart climbing to look out for him is the same eager picture of a lover’s coming.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Buddhism</div>
+  <div class="quote">&ldquo;The craving of one given to heedless living grows like a creeper. Like the monkey seeking fruits in the forest, he leaps from life to life (tasting the fruit of his kamma).&rdquo;</div>
+  <div class="cite">&mdash; Dhammapada 334 (tr. Acharya Buddharakkhita) <a class="idx" href="#cite-7">[7]</a></div>
+  <div class="explain">The Buddha pictures craving as a creeper and a monkey, always climbing and leaping toward the next thing it wants.</div>
+  <div class="tieback">The Kural’s heart climbing branch to branch is almost the same image, though the Kural celebrates the climbing while the Dhammapada warns against it.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Jainism</div>
+  <div class="quote">&ldquo;Cast aside from you all attachments, as the (leaves of) a lotus let drop off the autumnal water, exempt from every attachment, Gautama, be careful all the while!&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttaradhyayana Sutra 10.28 (tr. Hermann Jacobi, SBE 45)</a> <a class="idx" href="#cite-8">[8]</a></div>
+  <div class="explain">Mahavira tells Gautama to let attachments fall away as water runs off a lotus leaf.</div>
+  <div class="tieback">The Kural’s heart reaches up and out toward the beloved; Jain teaching counsels the opposite movement, letting attachment drop away.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Sikhism</div>
+  <div class="quote">&ldquo;O Nanak, the soul-bride is gazing upon Your Path; please listen, O Supreme Soul.&rdquo;</div>
+  <div class="cite">&mdash; <a href="https://www.srigranth.org/" target="_blank" rel="noopener">Guru Granth Sahib, Ang 1107, Raag Tukhaari, Barah Maha, Guru Nanak (tr. Sant Singh Khalsa)</a> <a class="idx" href="#cite-9">[9]</a></div>
+  <div class="explain">In the opening of his Barah Maha (song of the twelve months), Guru Nanak pictures the soul-bride watching the road for her Husband Lord and begging Him to hear her.</div>
+  <div class="tieback">The Kural&#x27;s heart climbs from branch to branch to look out for the returning husband; Guru Nanak&#x27;s soul-bride likewise keeps watch on the road for the Beloved.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Greek Mythology</div>
+  <div class="quote is-paraphrase">Night after night, Hero climbs her tower at Sestos and lights a lamp, watching across the Hellespont for Leander to swim to her.</div>
+  <div class="cite">&mdash; Musaeus, Hero and Leander (paraphrase) <a class="idx" href="#cite-10">[10]</a></div>
+  <div class="explain">Hero’s tower and lamp make her whole being a watch for the beloved’s coming.</div>
+  <div class="tieback">Hero climbs her tower to watch for him; the Kural’s heroine sends her heart up the branches to do the same.</div>
+</div>
+<div class="crossref">
+  <div class="trad">Philosophy</div>
+  <div class="quote is-paraphrase">Spinoza defines hope as an inconstant pleasure arising from the idea of something future or past whose outcome we still doubt.</div>
+  <div class="cite">&mdash; Baruch Spinoza, Ethics III, Definitions of the Affects 12 (paraphrase) <a class="idx" href="#cite-11">[11]</a></div>
+  <div class="explain">Hope, for Spinoza, is a real joy, but an unsteady one, because it depends on something not yet certain.</div>
+  <div class="tieback">The heroine’s heart leaps with exactly this inconstant joy at the mere thought of his return.</div>
+</div>
+<h2 class="section">Real Life Example</h2>
+<div class="crossref real-life">
+  <div class="trad">Alexander Selkirk is rescued after four years marooned</div>
+  <div class="rle-meta">September 1704 - February 1709 &middot; Mas a Tierra, Juan Fernandez Islands (now Chile)</div>
+  <div class="quote is-paraphrase">After a quarrel with his captain in September 1704, the Scottish sailor Alexander Selkirk asked to be put ashore on the uninhabited island of Mas a Tierra, and he regretted the decision as soon as the ship sailed. During more than four years alone, two ships landed, but they were Spanish and he had to hide from their crews. In February 1709 he was picked up by an English ship commanded by Woodes Rogers.</div>
+  <div class="cite">&mdash; Sources: <a class="idx" href="#cite-12">[12]</a> <a class="idx" href="#cite-13">[13]</a></div>
+  <div class="explain">Selkirk&#x27;s long wait for a friendly sail later helped inspire the story of Robinson Crusoe.</div>
+  <div class="tieback">The kural&#x27;s heroine sends her heart climbing from branch to branch to look out for her beloved&#x27;s return; Selkirk&#x27;s years of hope for a rescuing ship are a documented case of such watching.</div>
+</div>
+
+<footer class="sources">
+  <strong>Sources for this page</strong>
+  <ol>
+    <li id="cite-1"><a href="https://www.ytamizh.com/thirukural/chapter-127/" target="_blank" rel="noopener">Thirukkural Chapter 127: அவர்வயின்விதும்பல் / Mutual Desire (with Sivayogi Sivakumar, Mu. Varadarasanar, Solomon Pappaiah and Kalaignar commentaries, and Pope translation)</a> <span class="tier">[web source]</span></li>
+<li id="cite-2"><a href="https://www.thirukkural.net/ta/kural/adhigaram-127.html" target="_blank" rel="noopener">அவர்வயின் விதும்பல் - அதிகாரம் 127 - திருக்குறள் (with Puliyur Kesikan, Mu. Varadarasanar, Solomon Pappaiah, Mu. Karunanidhi glosses)</a> <span class="tier">[web source]</span></li>
+<li id="cite-3">Jayadeva, Gita Govinda <span class="tier">[primary source]</span></li>
+<li id="cite-4">The Holy Bible, King James Version <span class="tier">[primary source]</span></li>
+<li id="cite-5">The Qur&#x27;an, Sahih International translation <span class="tier">[primary source]</span></li>
+<li id="cite-6"><a href="https://mechon-mamre.org/p/pt/pt0.htm" target="_blank" rel="noopener">The Holy Scriptures: A New Translation (JPS 1917), Hebrew-English Bible</a> <span class="tier">[primary source]</span></li>
+<li id="cite-7">The Dhammapada <span class="tier">[primary source]</span></li>
+<li id="cite-8"><a href="https://sacred-texts.com/jai/sbe45/index.htm" target="_blank" rel="noopener">Uttarādhyayana Sūtra (Uttaradhyayana Sutra)</a> <span class="tier">[primary source]</span></li>
+<li id="cite-9"><a href="https://www.srigranth.org/" target="_blank" rel="noopener">Sri Guru Granth Sahib</a> <span class="tier">[primary source]</span></li>
+<li id="cite-10">Musaeus, Hero and Leander <span class="tier">[primary source]</span></li>
+<li id="cite-11">Ethics, Part IV-V (Baruch Spinoza) <span class="tier">[primary source]</span></li>
+<li id="cite-12"><a href="https://www.britannica.com/biography/Alexander-Selkirk" target="_blank" rel="noopener">Alexander Selkirk</a> <span class="tier">[secondary source]</span></li>
+<li id="cite-13"><a href="https://www.undiscoveredscotland.co.uk/usbiography/s/alexanderselkirk.html" target="_blank" rel="noopener">Alexander Selkirk biography</a> <span class="tier">[web source]</span></li>
+  </ol>
+</footer>
+
+<nav class="pager">
+  <a href="kural-1263.html">&larr; Kural 1263</a>
+  <a href="kural-1265.html">Kural 1265 &rarr;</a>
+</nav>
+<nav class="chapter-nav">
+  <a href="adhikaram-127.html">Mutual Desire</a>
+  <a class="skip-btn" href="kural-1271.html">Skip to Next Chapter &rarr;</a>
+</nav>
+</body>
+</html>
