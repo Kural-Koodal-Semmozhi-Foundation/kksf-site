@@ -1,5 +1,5 @@
 # Generates the app icon (Tamil letter அ — the first letter, as in Kural 1 — on the edition's brown)
-# for iOS and Android. Run: python3 apps/icon/make_icons.py
+# for iOS and Android. Run: python3 mobile/icon/make_icons.py
 import os
 from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))

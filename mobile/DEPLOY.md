@@ -1,6 +1,6 @@
 # Deploying the iOS and Android apps
 
-Pipeline: `.github/workflows/deploy-apps.yml` (GitHub Actions). iOS goes to TestFlight, Android to the Play Console internal track. It runs on the 1st of each month and on demand. Run `python3 apps/build_app_data.py` first so the bundled data is current.
+Pipeline: `.github/workflows/deploy-apps.yml` (GitHub Actions). iOS goes to TestFlight, Android to the Play Console internal track. It runs on the 1st of each month and on demand. Run `python3 mobile/build_app_data.py` first so the bundled data is current.
 
 ## One-time setup (needs your accounts)
 1. Put this folder in a GitHub repo (private is fine) and push.

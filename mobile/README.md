@@ -17,7 +17,7 @@ After any change to the content (the research loop does this automatically):
 
 ```
 cd ~/Documents/Thirukkural
-python3 build_data2.py && python3 build_web.py && python3 apps/build_app_data.py
+python3 build_data2.py && python3 build_web.py && python3 mobile/build_app_data.py
 ```
 
 ## Run the iOS app on your iPhone
@@ -25,7 +25,7 @@ python3 build_data2.py && python3 build_web.py && python3 apps/build_app_data.py
 You need a Mac with Xcode (free from the Mac App Store). Running on your own phone is free with a normal Apple ID; publishing to the App Store needs the Apple Developer Program ($99/year).
 
 1. Install XcodeGen once: `brew install xcodegen` (Homebrew: https://brew.sh).
-2. `cd ~/Documents/Thirukkural/apps/ios && xcodegen` — creates `Thirukkural.xcodeproj`.
+2. `cd ~/Documents/Thirukkural/mobile/ios && xcodegen` — creates `Thirukkural.xcodeproj`.
 3. `open Thirukkural.xcodeproj`.
 4. In Xcode: select the Thirukkural target → Signing & Capabilities → tick "Automatically manage signing" → Team: your Apple ID.
 5. Plug in your iPhone (or pick a simulator), press ▶ Run. On the phone, first launch needs Settings → General → VPN & Device Management → trust your developer certificate.
@@ -36,7 +36,7 @@ No XcodeGen? In Xcode choose File → New → Project → iOS App (name "Thirukk
 
 You need Android Studio (free): https://developer.android.com/studio. Publishing to Google Play needs a Play Console account ($25 once).
 
-1. Android Studio → Open → choose `~/Documents/Thirukkural/apps/android`. Let it finish the Gradle sync (it downloads Gradle and the Android SDK the first time; accept any SDK prompts).
+1. Android Studio → Open → choose `~/Documents/Thirukkural/mobile/android`. Let it finish the Gradle sync (it downloads Gradle and the Android SDK the first time; accept any SDK prompts).
 2. On your phone: Settings → About phone → tap Build number 7 times, then Developer options → USB debugging on. Plug it in. (Or use an emulator from Device Manager.)
 3. Press ▶ Run.
 

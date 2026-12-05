@@ -10,7 +10,7 @@ The same content is published four ways from one set of data files:
 |---|---|---|
 | Website (1,477 static HTML pages) | `thirukkural-project/web/` | `build_web.py` |
 | Book (.docx and print PDF) | `thirukkural-project/book/` | `build_book.js`, `finalize_pdf.py` |
-| iOS and Android apps | `apps/` | `apps/build_app_data.py` (see `apps/README.md`) |
+| iOS and Android apps | `mobile/` | `mobile/build_app_data.py` (see `mobile/README.md`) |
 | Data (JSON) | `thirukkural-project/data/` | `build_data2.py` |
 
 ## Folder guide
@@ -26,14 +26,14 @@ The same content is published four ways from one set of data files:
 | `ACCURACY_REPORT.md` | Per-kural accuracy scores and flags |
 | `LOOP_RUNBOOK.md` | How the chapter research loop runs |
 | `*_check.py`, `validate_html.py` | Quality checks run before each build |
-| `deploy/DEPLOY.md`, `.github/workflows/` | App build and store upload pipeline |
+| `mobile/DEPLOY.md`, `.github/workflows/` | App build and store upload pipeline |
 
 ## Rebuilding everything
 
 ```
 python3 build_data2.py          # merge chapter research into thirukkural-project/data
 python3 build_web.py            # regenerate the website
-python3 apps/build_app_data.py  # refresh the data bundled in the apps
+python3 mobile/build_app_data.py  # refresh the data bundled in the apps
 node build_book.js              # regenerate the book .docx
 python3 validate_html.py && python3 removed_check.py
 ```

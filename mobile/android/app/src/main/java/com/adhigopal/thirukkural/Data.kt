@@ -4,7 +4,7 @@ import android.content.Context
 import org.json.JSONArray
 import org.json.JSONObject
 
-// Mirrors apps/build_app_data.py output (assets/thirukkural_data.json).
+// Mirrors mobile/build_app_data.py output (assets/thirukkural_data.json).
 
 data class Tradition(val key: String, val label: String)
 data class Chapter(val n: Int, val ta: String, val tr: String, val en: String, val paal: String, val start: Int, val end: Int)

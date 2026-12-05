@@ -1,6 +1,6 @@
 import Foundation
 
-// Mirrors apps/build_app_data.py output (thirukkural_data.json, bundled in Resources).
+// Mirrors mobile/build_app_data.py output (thirukkural_data.json, bundled in Resources).
 
 struct Tradition: Codable, Hashable {
     let key: String
@@ -92,7 +92,7 @@ final class Store: ObservableObject {
         guard let url = Bundle.main.url(forResource: "thirukkural_data", withExtension: "json"),
               let raw = try? Data(contentsOf: url),
               let decoded = try? JSONDecoder().decode(AppData.self, from: raw) else {
-            fatalError("thirukkural_data.json is missing or invalid — run apps/build_app_data.py")
+            fatalError("thirukkural_data.json is missing or invalid — run mobile/build_app_data.py")
         }
         data = decoded
         kuralByNumber = Dictionary(uniqueKeysWithValues: decoded.kurals.map { ($0.n, $0) })

@@ -3,10 +3,10 @@
 # Sikhism / Real Life Example appear automatically once build_data2.py publishes them).
 #
 # Run from anywhere AFTER build_data2.py and build_web.py:
-#     python3 apps/build_app_data.py
+#     python3 mobile/build_app_data.py
 # Writes:
-#     apps/ios/Thirukkural/Resources/thirukkural_data.json
-#     apps/android/app/src/main/assets/thirukkural_data.json
+#     mobile/ios/Thirukkural/Resources/thirukkural_data.json
+#     mobile/android/app/src/main/assets/thirukkural_data.json
 import json, os, re, datetime, html
 
 APPS = os.path.dirname(os.path.abspath(__file__))
